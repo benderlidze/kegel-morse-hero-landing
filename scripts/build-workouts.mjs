@@ -8,7 +8,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { data, PUBLISH, loadTr, loadGuide, webpSize, programPath, exercisePath, hubPath, prefix } from './lib/workouts-data.mjs';
-import { site, LANGS, hreflangTags, langRow, LANG_MENU } from './i18n/routes.mjs';
+import { site, LANGS, hreflangTags, langRow, LANG_MENU, STUDIO_NAME } from './i18n/routes.mjs';
 import { seoTitle, seoDesc, breadcrumbLd, crumbName } from './lib/seo.mjs';
 import ru from './i18n/ru.mjs';
 import pl from './i18n/pl.mjs';
@@ -91,7 +91,7 @@ function chrome(lang, T) {
 </div></header>`,
     footer: (enPath) => `
 <footer class="site-footer"><div class="footer-inner">
-  <div><a class="brand" href="${base}/"><img src="/assets/logo-96.png" width="96" height="96" loading="lazy" alt="${esc(u.logoAlt)}"><span>Kegel Morse Hero</span></a><p class="copyright">© 2026 Kegel Morse Hero</p>${langRow(enPath, lang)}</div>
+  <div><a class="brand" href="${base}/"><img src="/assets/logo-96.png" width="96" height="96" loading="lazy" alt="${esc(u.logoAlt)}"><span>Kegel Morse Hero</span></a><p class="copyright">© 2026 ${STUDIO_NAME}</p>${langRow(enPath, lang)}</div>
   <nav class="footer-links" aria-label="${esc(u.footerAria)}"><a href="${base}/articles/">${esc(u.nav.articles)}</a><a href="${hubPath(lang)}">${esc(T.navWorkouts)}</a><a href="${base}/features/">${esc(u.nav.features)}</a><a href="${base}/how-to-use/">${esc(u.nav.howto)}</a><a href="${base}/faq/">${esc(u.nav.faq)}</a><a href="${base}/privacy/">${esc(u.nav.privacy)}</a><a href="${base}/about/">${esc(u.nav.about)}</a><a href="${base}/editorial-policy/">${esc(u.nav.editorial)}</a><a href="${base}/medical-disclaimer/">${esc(u.nav.disclaimer)}</a></nav>
 </div></footer>`,
     store,

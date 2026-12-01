@@ -7,14 +7,15 @@ export default {
     nav: { home: `Strona główna`, articles: `Artykuły`, features: `Funkcje`, howto: `Jak korzystać`, faq: `FAQ`, privacy: `Prywatność`, about: `O projekcie`, editorial: `Zasady redakcyjne`, disclaimer: `Zastrzeżenie medyczne` }
   },
   home: {
-    title: `Ćwiczenia Kegla dla mężczyzn – aplikacja na iPhone`,
-    description: `Ćwiczenia Kegla dla mężczyzn w aplikacji na iPhone: timer z podpowiedziami, wibracje, przypomnienia i historia treningów. Bezpłatne pobranie.`,
-    eyebrow: `Trening mięśni dna miednicy`, h1: `Aplikacja do ćwiczeń Kegla`, h1span: `na iPhone`,
-    lede: `Podążaj za rytmem napinania i rozluźniania dzięki wskazówkom wizualnym i haptycznym. Ustaw przypomnienia i śledź swój trening mięśni dna miednicy.`,
-    rhythm: `Wzory alfabetu Morse'a nadają każdej sesji rytm.`, how: `Zobacz, jak to działa`,
-    fine: `Bezpłatne pobranie. Zakupy w aplikacji. Wymaga iOS 17.2 lub nowszego.`, priv: `Prywatne sesje. Bez konta, reklam i śledzenia.`,
+    title: `Ćwiczenia Kegla dla mężczyzn: aplikacja na iPhone i Android`,
+    description: `Kegel Morse Hero to aplikacja do ćwiczeń Kegla dla mężczyzn na iPhone i Android. Napinaj i rozluźniaj w rytmie Morse'a z wibracjami. Bez konta i reklam.`,
+    eyebrow: `Trening mięśni dna miednicy`, h1: `Aplikacja do ćwiczeń Kegla dla mężczyzn`, h1span: `na iPhone i Android`,
+    lede: `Kegel Morse Hero to aplikacja do ćwiczeń Kegla dla mężczyzn na iPhone i Android. Napinasz i rozluźniasz mięśnie w rytmie alfabetu Morse'a: kropki to krótkie skurcze, kreski to dłuższe napięcia, przerwy to odpoczynek. Animowany pierścień i wibracje wyznaczają tempo. Działa offline, bez konta, reklam i śledzenia.`,
+    rhythm: ``, how: `Zobacz, jak to działa`,
+    fine: `Wymaga iOS 17.2 lub nowszego. Plany subskrypcyjne; aktualne ceny w sklepie.`, priv: `Prywatne sesje. Bez konta, reklam i śledzenia.`,
     heroAlt: `Kegel Morse Hero na iPhonie z timerem ćwiczeń i podpowiedziami`,
-    whyTitle: `Dlaczego Kegel Morse Hero?`,
+    whyTitle: `Czym jest Kegel Morse Hero?`,
+    qa: [[`Czy ćwiczenia Kegla pomagają mężczyznom? Co pokazują badania`, `Badania pokazują, że trening mięśni dna miednicy może pomóc części mężczyzn. Badanie randomizowane (Dorey et al.) wykazało lepszą erekcję u wielu mężczyzn z zaburzeniami wzwodu, a badanie z 2014 roku (Pastore) – że trening pomógł wielu mężczyznom z wytryskiem przedwczesnym. Wyniki są różne, a aplikacja niczego nie diagnozuje ani nie leczy.`], [`Jak działa trening z alfabetem Morse'a?`, `Alfabet Morse'a zawiera krótkie sygnały, długie sygnały i pauzy, czyli dokładnie to, czego potrzebuje trening mięśni dna miednicy. Kropka to szybki skurcz, kreska to dłuższe napięcie, a przerwa to pełne rozluźnienie. Animowany pierścień i wibracje podążają za wzorem, więc nie musisz liczyć sekund.`]],
     features: [
       [`Sesje z alfabetem Morse'a`, `Kegel Morse Hero wykorzystuje wzory alfabetu Morse'a, aby wyznaczać fazy napinania i rozluźniania i utrzymać regularność treningu.`],
       [`Podpowiedzi wizualne i haptyczne`, `Animacja pierścienia i wibracje prowadzą każde powtórzenie, także podczas dyskretnych sesji bez patrzenia na ekran.`],
@@ -23,12 +24,12 @@ export default {
       [`Dla początkujących`, `Wybierz prędkość 1x, 2x lub 3x, ćwicz we własnym tempie i stopniowo zwiększaj intensywność.`]
     ],
     factsTitle: `Najważniejsze informacje`,
-    facts: [[`Platforma:`, `iOS i Android`], [`Cena:`, `bezpłatne pobranie, opcjonalna subskrypcja`], [`Działa offline:`, `tak, sesje nie wymagają internetu`], [`Konto:`, `niepotrzebne`], [`Dane:`, `zostają na urządzeniu, bez reklam i śledzenia`], [`Dla kogo:`, `prywatne ćwiczenia Kegla z timerem`]],
+    facts: [[`Platforma:`, `iPhone (iOS 17.2+) i Android`], [`Cena:`, `plany subskrypcyjne (tygodniowy, miesięczny, roczny z bezpłatnym okresem próbnym, dożywotni); aktualne ceny w sklepie`], [`Działa offline:`, `tak, sesje nie wymagają internetu`], [`Konto:`, `niepotrzebne`], [`Dane:`, `zostają na urządzeniu, bez reklam i śledzenia`], [`Dla kogo:`, `prywatne ćwiczenia Kegla z timerem`]],
     actionTitle: `Kegel Morse Hero w akcji`, videoTitle: `Demo aplikacji Kegel Morse Hero`,
     mainAlt: `Główny ekran Kegel Morse Hero z wizualizacją alfabetu Morse'a`, detailAlt: `Ekran treningu Kegel Morse Hero z animacją pierścienia`,
     usefulTitle: `Przydatne artykuły`, allArticles: `Wszystkie artykuły po polsku`,
-    ctaTitle: `Zacznij trenować już dziś`, ctaText: `Kegel Morse Hero można pobrać bezpłatnie, a pierwszą sesję zaczniesz w kilka sekund.`,
-    ldDesc: `Aplikacja do treningu mięśni dna miednicy, która wykorzystuje rytm alfabetu Morse'a do napinania i rozluźniania. Podpowiedzi wizualne, wibracje, własne tracki i dane przechowywane tylko na urządzeniu.`
+    ctaTitle: `Pobierz Kegel Morse Hero – na iPhone i Android`, ctaText: `Zacznij pierwszą sesję w kilka sekund. Aplikacja w modelu subskrypcji; plan roczny ma bezpłatny okres próbny.`,
+    ldDesc: `Aplikacja do ćwiczeń Kegla dla mężczyzn na iPhone i Android. Napinasz i rozluźniasz mięśnie w rytmie alfabetu Morse'a, a animowany pierścień i wibracje wyznaczają tempo. Bez konta, reklam i śledzenia, działa offline. Aplikacja w modelu subskrypcji z okresem próbnym w planie rocznym.`
   },
   hub: {
     title: `Artykuły o ćwiczeniach Kegla dla mężczyzn`,
@@ -119,8 +120,8 @@ export default {
 <ul><li><a href="https://my.clevelandclinic.org/health/treatments/22211-kegel-exercises-for-men" target="_blank" rel="noopener">Cleveland Clinic: Kegel exercises for men</a> (ang.)</li><li><a href="https://www.nbt.nhs.uk/our-services/a-z-services/physiotherapy/physiotherapy-patient-information/pelvic-floor-exercises-men" target="_blank" rel="noopener">North Bristol NHS: Pelvic floor exercises for men</a> (ang.)</li><li><a href="https://www.mayoclinic.org/healthy-lifestyle/mens-health/in-depth/kegel-exercises-for-men/art-20045074" target="_blank" rel="noopener">Mayo Clinic: Kegel exercises for men</a> (ang.)</li><li><a href="https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises" target="_blank" rel="noopener">NIDDK: Kegel exercises</a> (ang.)</li></ul>`
   },
   features: {
-    title: `Funkcje Kegel Morse Hero: trener ćwiczeń Kegla`,
-    description: `Funkcje Kegel Morse Hero: sesje z alfabetem Morse'a, wibracje, własne tracki, przypomnienia i prywatna historia treningów na urządzeniu.`,
+    title: `Funkcje Kegel Morse Hero: tracki, wibracje, przypomnienia`,
+    description: `Jak rytm alfabetu Morse'a, animowany pierścień i wibracje prowadzą każde napięcie i rozluźnienie w Kegel Morse Hero. Własne tracki, przypomnienia, offline.`,
     h1: `Funkcje`, lede: `Wszystko, co oferuje Kegel Morse Hero, by wspierać trening mięśni dna miednicy.`,
     alt1: `Ekran ćwiczeń Kegel Morse Hero`, alt2: `Wybór tracku w Kegel Morse Hero: własne tracki, przypomnienia i historia`,
     faqs: [
@@ -140,12 +141,12 @@ export default {
     ]
   },
   howto: {
-    title: `Jak korzystać z Kegel Morse Hero: instrukcja`,
-    description: `Instrukcja krok po kroku do Kegel Morse Hero: jak wybrać track, ćwiczyć w rytmie Morse'a, korzystać z wibracji i śledzić postępy.`,
+    title: `Jak korzystać z aplikacji do ćwiczeń Kegla: instrukcja`,
+    description: `Naucz się ćwiczeń Kegla z Kegel Morse Hero: znajdź właściwy mięsień, wybierz track Morse'a, podążaj za pierścieniem i wibracjami, ustaw przypomnienia.`,
     h1: `Jak korzystać z Kegel Morse Hero`, lede: `Instrukcja krok po kroku, jak zacząć trening mięśni dna miednicy z wyraźnym rytmem.`,
     steps: [
       [`Najpierw znajdź właściwe mięśnie`, `Delikatnie unieś i napnij mięśnie tak, jak przy zatrzymywaniu strumienia moczu lub powstrzymywaniu gazów, a potem całkowicie je rozluźnij. Brzuch, pośladki i uda powinny pozostać rozluźnione, a oddech normalny. Użyj tego tylko po to, by wyczuć te mięśnie: nie ćwicz, regularnie zatrzymując strumień moczu.`],
-      [`Pobierz i otwórz aplikację`, `Kegel Morse Hero jest dostępna w App Store na iPhone'a i w Google Play na Androida. Nie potrzebujesz konta: otwórz aplikację i od razu możesz zacząć pierwszą sesję.`],
+      [`Pobierz i otwórz aplikację`, `Kegel Morse Hero jest dostępna w App Store na iPhone'a i w Google Play na Androida. Nie potrzebujesz konta: wybierz plan (roczny ma bezpłatny okres próbny) i od razu możesz zacząć pierwszą sesję.`],
       [`Wybierz track z alfabetem Morse'a`, `Dotknij nazwy tracku (na przykład SOS), aby wybrać wbudowany track lub stworzyć własny z dowolnego słowa. Krótkie tracki, takie jak SOS (16 s) lub HERO (20 s), to najłatwiejszy sposób na start.`],
       [`Wybierz prędkość`, `Wybierz 1x, 2x lub 3x. Jeśli dopiero zaczynasz, zacznij od 1x: utrzymania napięcia i przerwy są wtedy najdłuższe, co daje czas, by napinać mięśnie z kontrolą i w pełni się rozluźniać.`],
       [`Przyjmij pozycję`, `Leżenie na plecach z ugiętymi kolanami to najłatwiejsza pozycja na początek, ponieważ mięśnie dna miednicy nie muszą pracować wbrew grawitacji. W miarę poprawy kontroli ćwicz siedząc, a potem stojąc.`],
@@ -157,19 +158,19 @@ export default {
     tips: [`Ćwicz regularnie. Wiele osób dąży do 2–3 krótkich sesji dziennie; regularna praktyka liczy się bardziej niż długie sesje.`, `Jakość jest ważniejsza niż siła: delikatne uniesienie, które możesz kontrolować, jest lepsze niż maksymalne napięcie.`, `Pełne rozluźnienie między sygnałami jest częścią ćwiczenia, a nie przerwą od niego.`, `Oddychaj normalnie. Nigdy nie wstrzymuj oddechu ani nie parc w dół.`, `Korzystaj z wibracji i trybu Zen, by dyskretnie śledzić rytm bez patrzenia na ekran.`, `Zacznij od krótkich tracków na prędkości 1x i stopniowo przechodź do dłuższych tracków, szybszych prędkości i pozycji stojącej.`, `Przerwij ćwiczenia i zgłoś się do lekarza lub fizjoterapeuty dna miednicy, jeśli poczujesz ból, trudniej będzie Ci oddać mocz lub objawy się nasilą.`]
   },
   faq: {
-    title: `Najczęstsze pytania o Kegel Morse Hero`,
-    description: `Odpowiedzi na najczęstsze pytania o Kegel Morse Hero: ćwiczenia mięśni dna miednicy, subskrypcje, praca offline i prywatność.`,
+    title: `Kegel Morse Hero FAQ: cena, prywatność, efekty`,
+    description: `Odpowiedzi o Kegel Morse Hero: jak działają subskrypcje, tryb offline, prywatność, jak często ćwiczyć i po jakim czasie ćwiczenia Kegla działają.`,
     h1: `Najczęstsze pytania`, lede: `Odpowiedzi na częste pytania o Kegel Morse Hero i trening mięśni dna miednicy.`,
     faqs: [
       [`Czym jest Kegel Morse Hero?`, `Kegel Morse Hero to aplikacja na iPhone'a i Androida, która łączy ćwiczenia mięśni dna miednicy (ćwiczenia Kegla) z rytmami alfabetu Morse'a, wskazówkami wizualnymi i wibracjami. Kropki to szybkie napięcia, kreski to dłuższe utrzymanie, a przerwy to odpoczynek.`],
       [`Czym różni się od zwykłego timera do ćwiczeń Kegla?`, `Zwykły timer odlicza w kółko to samo napięcie. Kegel Morse Hero łączy szybkie napięcia i dłuższe utrzymania w rozpoznawalne rytmy, pozwala tworzyć własne tracki z dowolnego słowa, wibruje w rytm każdego sygnału i prowadzi prywatną historię Twoich sesji.`],
       [`Dla kogo są ćwiczenia mięśni dna miednicy?`, `Ćwiczenia te są powszechnie stosowane przez dorosłych w celu kontroli pęcherza, stabilizacji tułowia i zdrowia intymnego: na przykład przez mężczyzn z wyciekiem kilku kropli moczu po mikcji lub z nietrzymaniem moczu po operacji prostaty oraz przez kobiety po porodzie lub w okolicach menopauzy. Jeśli masz objawy, ból lub niedawną operację, przed rozpoczęciem skonsultuj się z lekarzem.`],
-      [`Czy aplikacja jest dla mężczyzn, czy dla kobiet?`, `Dla obu grup. Mięśnie dna miednicy ma każdy, a wskazówki rytmu działają tak samo dla wszystkich. Na stronie znajdziesz poradniki i bezpłatne treningi z ilustracjami dla mężczyzn i dla kobiet.`],
+      [`Czy aplikacja jest dla mężczyzn, czy dla kobiet?`, `Dla obu grup. Mięśnie dna miednicy ma każdy, a wskazówki rytmu działają tak samo dla wszystkich. Na stronie znajdziesz poradniki i treningi z ilustracjami dla mężczyzn i dla kobiet.`],
       [`Jak często warto ćwiczyć?`, `Wiele osób ćwiczy krótkie sesje przez większość dni tygodnia, często dwie lub trzy dziennie. Zacznij od jednego lub dwóch krótkich tracków, zwiększaj obciążenie stopniowo i zachowaj co najmniej jeden lekki dzień lub dzień odpoczynku, jeśli mięśnie są zmęczone lub napięte.`],
       [`Po jakim czasie zauważę różnicę?`, `To bywa różne. Trening mięśni dna miednicy zwykle wymaga kilku tygodni regularnej praktyki, zanim zmiany staną się zauważalne, a wiele uporządkowanych programów trwa około trzech miesięcy. Regularne krótkie sesje liczą się bardziej niż długie.`],
       [`Czy można robić za dużo ćwiczeń Kegla?`, `Tak. Więcej nie znaczy lepiej: ciągłe napinanie może pozostawić mięśnie dna miednicy napięte i zmęczone, a nadmiernie napięte dno miednicy potrzebuje rozluźnienia, a nie dalszego wzmacniania. Jeśli zauważysz ból, parcie na mocz lub trudności z oddawaniem moczu, przerwij ćwiczenia i skonsultuj się ze specjalistą.`],
       [`Czy aplikacja sprawdza, czy ćwiczę poprawnie?`, `Nie. Telefon nie ma czujnika, który mógłby mierzyć mięśnie dna miednicy, więc aplikacja prowadzi wyłącznie rytm. Jeśli nie masz pewności, czy używasz właściwych mięśni, może to ocenić fizjoterapeuta dna miednicy.`],
-      [`Czy Kegel Morse Hero jest bezpłatna?`, `Tak, aplikację można pobrać bezpłatnie. Opcjonalne subskrypcje tygodniowa i roczna oraz jednorazowy zakup dożywotni odblokowują dodatkowe funkcje.`],
+      [`Czy Kegel Morse Hero jest bezpłatna?`, `Nie. Kegel Morse Hero to aplikacja w modelu subskrypcji: możesz ją zainstalować z App Store lub Google Play, ale do treningu potrzebny jest plan: tygodniowy, miesięczny, roczny (z bezpłatnym okresem próbnym) albo jednorazowy zakup dożywotni. Nie ma reklam ani konta. Aktualne ceny widać w sklepie.`],
       [`Jak działają subskrypcje?`, `Subskrypcje odnawiają się automatycznie, chyba że zostaną anulowane co najmniej 24 godziny przed końcem bieżącego okresu. Na iPhonie zarządzasz nimi lub anulujesz je w ustawieniach konta Apple, a na Androidzie w subskrypcjach Google Play.`],
       [`Czy mogę korzystać z aplikacji dyskretnie?`, `Tak. Wibracje pozwalają ćwiczyć bez dźwięku i bez patrzenia na ekran, a tryb Zen ukrywa wszystko oprócz rytmu. Nikt wokół nie zobaczy, że ćwiczysz Kegla.`],
       [`Jakie urządzenia i języki są obsługiwane?`, `iPhone z systemem iOS 17.2 lub nowszym oraz telefony z Androidem przez Google Play. Aplikacja jest dostępna w językach: angielskim, francuskim, niemieckim, japońskim, koreańskim, polskim, rosyjskim, hiszpańskim i ukraińskim.`],
@@ -198,7 +199,7 @@ export default {
   about: {
     title: `O projekcie Kegel Morse Hero`,
     description: `Kto publikuje Kegel Morse Hero i jak prezentowane są aplikacja oraz materiały edukacyjne o mięśniach dna miednicy.`,
-    content: `<p>Kegel Morse Hero to niezależna aplikacja na iPhone'a i Androida oraz serwis edukacyjny stworzone przez Sergei Prostokishyn, niezależnego twórcę aplikacji. Aplikacja wykorzystuje rytm alfabetu Morse'a, wizualne odmierzanie czasu i wskazówki haptyczne, aby standardowe schematy ćwiczeń mięśni dna miednicy były łatwiejsze do wykonania.</p><h2>Dlaczego powstała ta aplikacja</h2><p>Ćwiczenia mięśni dna miednicy są proste, ale większość osób przestaje je wykonywać po kilku tygodniach: liczenie sekund w ciszy jest nudne i łatwo stracić poczucie, kiedy napinać mięśnie, a kiedy się rozluźniać. Alfabet Morse'a zawiera już mieszankę, której potrzebuje trening mięśni dna miednicy: krótkie kropki, długie kreski i pauzy, więc słowo może stać się rytmem, za którym podążasz. Celem jest rutyna, która jest czytelna, prywatna i mniej monotonna, a nie obietnica efektu medycznego.</p><h2>Co aplikacja robi, a czego nie robi</h2><p>Aplikacja prowadzi rytm za pomocą animacji pierścienia i wibracji, oferuje wbudowane i własne tracki, trzy prędkości, przypomnienia oraz historię sesji. Nie mierzy aktywności mięśni, nie diagnozuje ani nie leczy żadnego schorzenia i nie jest wyrobem medycznym. Nie wymaga konta, nie pokazuje reklam, nie zawiera śledzenia, a dane ćwiczeń zostają na Twoim urządzeniu.</p><h2>O artykułach</h2><p>Poradniki na tej stronie są pisane i redagowane przez Sergei Prostokishyn. Każdy artykuł o zdrowiu podaje swoje źródła, takie jak NHS, NIDDK, Mayo Clinic i recenzowane badania w PubMed, oraz datę ostatniej weryfikacji. Wskazanie autora nie oznacza kwalifikacji medycznych, a serwis nie twierdzi, że jego treści zostały zweryfikowane przez lekarza. Gdy nasza własna aplikacja pojawia się w porównaniu, ta relacja jest podana na stronie.</p><h2>Do czego służy ten serwis</h2><p>Artykuły i treningi wyjaśniają technikę ćwiczeń, regularność, częste pytania i ograniczenia dostępnych dowodów. To materiały edukacyjne, a nie diagnoza, leczenie ani zamiennik opieki wykwalifikowanego pracownika ochrony zdrowia.</p><h2>Kontakt</h2><p>W sprawach dotyczących aplikacji lub tej strony skorzystaj z kontaktu do wsparcia na stronie aplikacji w App Store lub Google Play.</p><p>Więcej informacji znajdziesz w naszych <a href="{{BASE}}/editorial-policy/">zasadach redakcyjnych</a> i <a href="{{BASE}}/medical-disclaimer/">zastrzeżeniu medycznym</a>.</p>`
+    content: `<p>Kegel Morse Hero to niezależna aplikacja na iPhone'a i Androida oraz serwis edukacyjny stworzone przez Sergei Prostokishyn, niezależnego twórcę aplikacji, i wydawane przez KMH Apps. Aplikacja wykorzystuje rytm alfabetu Morse'a, wizualne odmierzanie czasu i wskazówki haptyczne, aby standardowe schematy ćwiczeń mięśni dna miednicy były łatwiejsze do wykonania.</p><h2>Dlaczego powstała ta aplikacja</h2><p>Ćwiczenia mięśni dna miednicy są proste, ale większość osób przestaje je wykonywać po kilku tygodniach: liczenie sekund w ciszy jest nudne i łatwo stracić poczucie, kiedy napinać mięśnie, a kiedy się rozluźniać. Alfabet Morse'a zawiera już mieszankę, której potrzebuje trening mięśni dna miednicy: krótkie kropki, długie kreski i pauzy, więc słowo może stać się rytmem, za którym podążasz. Celem jest rutyna, która jest czytelna, prywatna i mniej monotonna, a nie obietnica efektu medycznego.</p><h2>Co aplikacja robi, a czego nie robi</h2><p>Aplikacja prowadzi rytm za pomocą animacji pierścienia i wibracji, oferuje wbudowane i własne tracki, trzy prędkości, przypomnienia oraz historię sesji. Nie mierzy aktywności mięśni, nie diagnozuje ani nie leczy żadnego schorzenia i nie jest wyrobem medycznym. Nie wymaga konta, nie pokazuje reklam, nie zawiera śledzenia, a dane ćwiczeń zostają na Twoim urządzeniu.</p><h2>O artykułach</h2><p>Poradniki na tej stronie są pisane i redagowane przez Sergei Prostokishyn. Każdy artykuł o zdrowiu podaje swoje źródła, takie jak NHS, NIDDK, Mayo Clinic i recenzowane badania w PubMed, oraz datę ostatniej weryfikacji. Wskazanie autora nie oznacza kwalifikacji medycznych, a serwis nie twierdzi, że jego treści zostały zweryfikowane przez lekarza. Gdy nasza własna aplikacja pojawia się w porównaniu, ta relacja jest podana na stronie.</p><h2>Do czego służy ten serwis</h2><p>Artykuły i treningi wyjaśniają technikę ćwiczeń, regularność, częste pytania i ograniczenia dostępnych dowodów. To materiały edukacyjne, a nie diagnoza, leczenie ani zamiennik opieki wykwalifikowanego pracownika ochrony zdrowia.</p><h2>Kontakt</h2><p>W sprawach dotyczących aplikacji lub tej strony skorzystaj z kontaktu do wsparcia na stronie aplikacji w App Store lub Google Play.</p><p>Więcej informacji znajdziesz w naszych <a href="{{BASE}}/editorial-policy/">zasadach redakcyjnych</a> i <a href="{{BASE}}/medical-disclaimer/">zastrzeżeniu medycznym</a>.</p>`
   },
   editorial: {
     title: `Zasady redakcyjne`,

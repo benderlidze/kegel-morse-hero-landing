@@ -7,7 +7,7 @@ slug: meilleure-appli-kegel-gratuite-homme-sans-abonnement
 
 # Meilleure appli de Kegel gratuite pour homme sans abonnement
 
-> **Réponse rapide :** Kegel Trainer PFM Exercises propose le mode gratuit le plus clairement utilisable, mais il offre aussi un abonnement facultatif. Si vous voulez éviter tout paiement récurrent, Squeeze Time propose une mise à niveau unique à 4,99 $ et Squeezy Men est une appli payante à 4,99 $. Kegel Morse Hero propose un accès à vie à 29,99 $ en plus de ses abonnements. Il n'existe aujourd'hui aucune option évidente qui soit à la fois totalement gratuite, complète, conçue pour les hommes et exempte d'offres d'abonnement.
+> **Réponse rapide :** Kegel Trainer PFM Exercises propose le mode gratuit le plus clairement utilisable, mais il offre aussi un abonnement facultatif. Si vous voulez éviter tout paiement récurrent, Squeeze Time propose une mise à niveau unique à 4,99 $ et Squeezy Men est une appli payante à 4,99 $. Kegel Morse Hero, l'appli derrière ce site, n'est pas gratuite non plus : c'est une appli par abonnement (hebdomadaire, mensuel et annuel avec essai gratuit) avec un achat unique à vie facultatif, donc pas la réponse si vous cherchez une appli gratuite ou sans abonnement. Il n'existe aujourd'hui aucune option évidente qui soit à la fois totalement gratuite, complète, conçue pour les hommes et exempte d'offres d'abonnement.
 
 > **Transparence :** Kegel Morse Hero publie ce site et figure dans la liste ci-dessous. Les prix et les fonctionnalités ont été vérifiés sur l'App Store américain le 28 octobre 2026. Les prix varient selon les pays et peuvent changer.
 
@@ -22,7 +22,7 @@ Ce comparatif repose sur les fiches officielles actuelles des boutiques. Nous ne
 | Kegel Trainer PFM Exercises | Oui | Oui, Pro facultatif | Aucune indiquée | Un minuteur simple et gratuit |
 | Squeeze Time for Men | Oui | Aucun abonnement indiqué | Premium à 4,99 $ | Des routines personnalisées sans facturation récurrente |
 | Squeezy Men | Non | Aucun abonnement indiqué | Achat de l'appli à 4,99 $ | Un programme d'inspiration clinique |
-| Kegel Morse Hero | Oui | Oui | Lifetime Premium à 29,99 $ | Des séances guidées par le rythme et les vibrations |
+| Kegel Morse Hero | Non (essai gratuit sur l'abonnement annuel) | Oui | Achat à vie (prix sur la fiche) | Des séances guidées par le rythme et les vibrations |
 
 ## La meilleure option gratuite réellement utilisable : Kegel Trainer PFM Exercises
 
@@ -57,9 +57,9 @@ Squeezy Men est surtout pertinent lorsqu'un kinésithérapeute du périnée vous
 
 ## La place de Kegel Morse Hero
 
-[Kegel Morse Hero](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873) est gratuit à télécharger et utilise des rythmes en code Morse, une animation visuelle et un retour haptique pour guider des contractions courtes et des maintiens plus longs.
+[Kegel Morse Hero](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873) utilise des rythmes en code Morse, une animation visuelle et un retour haptique pour guider des contractions courtes et des maintiens plus longs. Elle n'est pas gratuite : c'est une appli par abonnement, il faut une formule pour s'entraîner.
 
-Il serait inexact de la qualifier d'appli sans abonnement. La fiche américaine actuelle affiche des formules hebdomadaire, mensuelle et annuelle. Elle affiche aussi un achat Lifetime Premium à 29,99 $, qui évite la facturation récurrente après le paiement unique.
+La fiche américaine actuelle affiche des formules hebdomadaire, mensuelle et annuelle (l'annuelle inclut un essai gratuit) ainsi qu'un achat unique à vie, sans paiement récurrent ensuite. Il n'y a ni publicité ni compte. Ce n'est donc pas la réponse si vous cherchez une appli gratuite ou sans aucune offre d'abonnement.
 
 Choisissez-la si le problème principal est que les minuteurs ordinaires deviennent ennuyeux. Ne la choisissez pas parce que vous avez besoin d'un diagnostic, d'un biofeedback ou d'un programme postopératoire défini par un clinicien : elle ne fournit rien de tout cela.
 
@@ -98,7 +98,7 @@ Kegel Trainer PFM Exercises se déclare gratuit à utiliser, avec un abonnement 
 
 ### Quelle appli de Kegel pour homme se paie en une seule fois ?
 
-L'App Store américain affiche actuellement Squeeze Time Premium à 4,99 $, Squeezy Men à 4,99 $ à l'achat et Kegel Morse Hero Lifetime Premium à 29,99 $. Les deux premières fiches n'affichent pas de forfaits récurrents ; Kegel Morse Hero propose aussi des abonnements.
+Le store américain affiche actuellement Squeeze Time Premium à 4,99 $, Squeezy Men à 4,99 $ à l'achat et un achat unique à vie dans Kegel Morse Hero. Les deux premières fiches n'affichent pas de forfaits récurrents ; Kegel Morse Hero n'est pas gratuite et vend aussi des abonnements, consultez son prix sur sa fiche.
 
 ### Un achat à vie équivaut-il à « sans abonnement » ?
 

@@ -1,7 +1,8 @@
 import { readFile, writeFile, mkdir, readdir, rm } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { hreflangTags, localizedPaths, LANGS, LANG_MENU, HOME_GUIDES, ORG_ID, PERSON_ID, ORG_NODE, PERSON_NODE, MERGED_ARTICLES, localizedSlug, MD_TRANSLATIONS } from './i18n/routes.mjs';
+import { hreflangTags, localizedPaths, LANGS, LANG_MENU, HOME_GUIDES, ORG_ID, PERSON_ID, ORG_NODE, PERSON_NODE, STUDIO_NAME, MERGED_ARTICLES, localizedSlug, MD_TRANSLATIONS } from './i18n/routes.mjs';
+import { homeGraph } from './lib/schema.mjs';
 import { articleCtaMarkup } from './lib/markdown.mjs';
 import { seoTitle, seoDesc, breadcrumbLd, crumbName } from './lib/seo.mjs';
 import { gitDates } from './lib/gitdates.mjs';
@@ -155,7 +156,7 @@ const header = (current = 'articles', showDownload = true) => `
 
 const footer = () => `
 <footer class="site-footer"><div class="footer-inner">
-  <div><a class="brand" href="/"><img src="/assets/logo-96.png" width="96" height="96" loading="lazy" alt="Kegel Morse Hero logo"><span>Kegel Morse Hero</span></a><p class="copyright">© 2026 Kegel Morse Hero</p><p class="lang-row" style="display:flex;flex-wrap:wrap;gap:.35rem .9rem;margin:.6rem 0 0;font-size:.85rem">${Object.entries(LANGS).map(([l, v]) => `<a href="/${l}/" hreflang="${l}" lang="${l}">${v.name}</a>`).join('')}<a href="/languages/">All languages</a></p></div>
+  <div><a class="brand" href="/"><img src="/assets/logo-96.png" width="96" height="96" loading="lazy" alt="Kegel Morse Hero logo"><span>Kegel Morse Hero</span></a><p class="copyright">© 2026 ${STUDIO_NAME}</p><p class="lang-row" style="display:flex;flex-wrap:wrap;gap:.35rem .9rem;margin:.6rem 0 0;font-size:.85rem">${Object.entries(LANGS).map(([l, v]) => `<a href="/${l}/" hreflang="${l}" lang="${l}">${v.name}</a>`).join('')}<a href="/languages/">All languages</a></p></div>
   <nav class="footer-links" aria-label="Footer navigation"><a href="/articles/">Articles</a><a href="/workouts/">Workouts</a><a href="/features.html">Features</a><a href="/how-to-use.html">How to use</a><a href="/faq.html">FAQ</a><a href="/privacy.html">Privacy</a><a href="/about/">About</a><a href="/editorial-policy/">Editorial policy</a><a href="/medical-disclaimer/">Medical disclaimer</a></nav>
 </div></footer>`;
 
@@ -306,12 +307,13 @@ await mkdir(contentDir, { recursive: true });
 
 // --- Home page ---
 const homeJsonLd = [
-  { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Kegel Morse Hero', alternateName: 'Kegel Morse Hero: Pelvic Floor', operatingSystem: 'iOS 17.2 or later, Android', applicationCategory: 'HealthApplication', applicationSubCategory: 'Fitness', datePublished: '2026-04-15', author: { '@type': 'Person', name: 'Sergei Prostokishyn' }, description: 'Kegel Morse Hero is an iOS pelvic floor training app that uses Morse code rhythms for squeeze and relax timing. Includes visual guidance, haptic feedback, custom tracks, and local-only data storage.', url: `${site}/`, downloadUrl: appStore, installUrl: appStore, sameAs: [appStore, playStore], isAccessibleForFree: true, featureList: ['Visual ring animation for squeeze and relax timing', 'Haptic feedback during exercises', 'Built-in and custom Morse code tracks', 'Zen mode for focused sessions', 'Session history and calendar progress view', 'Signal reminders', 'Google Drive backup and CSV export', '1x, 2x, 3x speed settings', 'Offline sessions with no internet required'], offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock' }, publisher: { '@type': 'Organization', name: 'Kegel Morse Hero', url: `${site}/` }, screenshot: [`${site}/assets/screenshot-hero.png`, `${site}/assets/screenshot-main.png`, `${site}/assets/screenshot-features.png`], image: `${site}/assets/logo.png`, inLanguage: 'en' },
-  { '@context': 'https://schema.org', ...ORG_NODE },
-  { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Kegel Morse Hero', url: `${site}/` },
-  { '@context': 'https://schema.org', '@type': 'VideoObject', name: 'Kegel Morse Hero app demo', description: 'Demo of the Kegel Morse Hero iOS app showing Morse code guided pelvic floor training with visual ring animation and haptic feedback.', thumbnailUrl: 'https://i.ytimg.com/vi/VtgtSG_DCYI/hqdefault.jpg', uploadDate: '2026-04-20T03:45:21-07:00', contentUrl: 'https://www.youtube.com/watch?v=VtgtSG_DCYI', embedUrl: 'https://www.youtube.com/embed/VtgtSG_DCYI', publisher: { '@type': 'Organization', name: 'Kegel Morse Hero', logo: { '@type': 'ImageObject', url: `${site}/assets/logo.png` } } }
+  homeGraph({ pagePath: '/' }),
+  { '@context': 'https://schema.org', '@type': 'VideoObject', name: 'Kegel Morse Hero app demo', description: 'Demo of the Kegel Morse Hero app showing Morse code guided pelvic floor training with visual ring animation and haptic feedback.', thumbnailUrl: 'https://i.ytimg.com/vi/VtgtSG_DCYI/hqdefault.jpg', uploadDate: '2026-04-20T03:45:21-07:00', contentUrl: 'https://www.youtube.com/watch?v=VtgtSG_DCYI', embedUrl: 'https://www.youtube.com/embed/VtgtSG_DCYI', publisher: { '@id': ORG_ID } }
 ].map((obj) => `<script type="application/ld+json">${JSON.stringify(obj).replace(/</g, '\\u003c')}</script>`).join('');
 
+// Date shown as "Updated" on the home page and used as <lastmod> for pages whose text changed in this release. Bump it with every content release.
+const SITE_UPDATED = '2026-12-01';
+const SITE_UPDATED_LABEL = 'December 1, 2026';
 const homeFeatures = [
   ['Morse Code Guided Sessions', 'Kegel Morse Hero uses Morse patterns to time squeeze and relax phases for consistent training.'],
   ['Visual + Haptic Timing', 'A ring animation and haptic feedback guide each rep, including discreet eyes-free sessions.'],
@@ -319,6 +321,12 @@ const homeFeatures = [
   ['Built-in + Custom Tracks', 'Use ready-made tracks like SOS and HERO, or create your own Morse patterns.'],
   ['Progress Tracking', 'Session history and calendar view help you track consistency over time.'],
   ['Beginner Friendly', 'Choose 1x, 2x, or 3x speed and train at your own pace, then scale intensity gradually.']
+];
+
+// Question-style sections for the home page (studies are linked in "Popular guides" below).
+const homeQa = [
+  ['Do Kegels help men? What studies show', 'Studies show that pelvic floor training can help some men. A randomized trial (Dorey et al.) found better erections in many men with erectile dysfunction, and a 2014 study (Pastore) found it helped many men with lifelong premature ejaculation. Results vary, and an app cannot diagnose or treat any condition.'],
+  ['How does Morse code training work?', 'Morse code already mixes short signals, long signals and pauses, which is the mix pelvic floor training needs. A dot is a quick squeeze, a dash is a longer hold, and a gap is full relaxation. The ring animation and haptic cues follow the pattern, so you can train without counting seconds.']
 ];
 
 // Popular guides on the home page (list in i18n/routes.mjs): strongest internal-link signal for crawling the key articles.
@@ -329,8 +337,8 @@ const homeGuideCards = HOME_GUIDES.map((slug, i) => {
 }).join('\n');
 
 const homeHtml = `${documentHead({
-  title: 'Kegel App & Pelvic Floor Timer | Kegel Morse Hero',
-  description: 'Build your Kegel routine with a private iPhone app: guided timing, haptic cues, reminders, and session history. Free download with in-app purchases.',
+  title: 'Kegel App for Men: Morse Code Pelvic Floor Trainer',
+  description: 'Kegel Morse Hero is a Kegel trainer app for men on iPhone and Android. Squeeze and relax to Morse code rhythms with haptic cues. No account, no ads.',
   canonical: `${site}/`,
   extraMeta: '<meta name="apple-itunes-app" content="app-id=6761460873">',
   jsonLd: homeJsonLd
@@ -338,27 +346,28 @@ const homeHtml = `${documentHead({
 <main id="main">
 <section class="home-hero"><div class="home-hero-inner">
   <div class="home-hero-copy"><p class="eyebrow">Pelvic floor training</p>
-  <h1>Kegel Exercise App <span>for iPhone</span></h1>
-  <p class="lede">Follow squeeze-and-relax timing with visual and haptic cues. Set reminders and keep track of your pelvic floor routine.</p>
-  <p class="home-rhythm">Morse code patterns give each session a rhythm to follow.</p>
+  <h1>Kegel Trainer App for Men <span>on iPhone and Android</span></h1>
+  <p class="lede">Kegel Morse Hero is a Kegel trainer app for men on iPhone and Android. You squeeze and relax to Morse code rhythms: dots are short squeezes, dashes are longer holds, gaps are rest. A ring animation and haptic cues keep time. It works offline, with no account, ads or tracking.</p>
   <div class="cta-row">${storeButtons()}<a class="home-how-link" href="/how-to-use.html">See how it works</a></div>
-  <p class="fine-print">Free download. In-app purchases. Requires iOS 17.2 or later.</p>
-  <p class="home-privacy">Private exercise sessions. No account, ads, or tracking.</p></div>
+  <p class="fine-print">Requires iOS 17.2 or later. Subscription plans; see the store page for current prices.</p>
+  <p class="home-privacy">Private exercise sessions. No account, ads, or tracking.</p>
+  <p class="fine-print">Updated: <time datetime="${SITE_UPDATED}">${SITE_UPDATED_LABEL}</time></p></div>
   <div class="home-hero-preview"><img class="shot" src="/assets/screenshot-hero.webp" alt="Kegel Morse Hero on iPhone showing its guided exercise timer" width="884" height="1920" fetchpriority="high" decoding="async"></div>
 </div></section>
-<section class="feature-section on-surface"><div class="feature-section-inner center-heading"><h2 class="section-heading">Why choose Kegel Morse Hero?</h2>
+<section class="feature-section on-surface"><div class="feature-section-inner center-heading"><h2 class="section-heading">What is Kegel Morse Hero?</h2>
 <div class="feature-grid">${homeFeatures.map(([h, p]) => `<div class="feature-tile"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('')}</div>
 </div></section>
+<section class="feature-section center-heading"><div class="qa-list">${homeQa.map(([q, a]) => `<div class="qa-item"><h2>${esc(q)}</h2><p>${esc(a)}</p></div>`).join('')}</div></section>
 <section class="blog-shell home-guides" aria-labelledby="popular-guides"><h2 class="section-heading" id="popular-guides">Popular guides</h2><div class="article-grid">${homeGuideCards}</div><p class="home-guides-all"><a href="/articles/">See all ${articles.length} guides</a></p></section>
 <section class="feature-section center-heading"><h2 class="section-heading">Quick facts for app comparison</h2>
-<div class="fact-grid"><p><strong>Platform:</strong> iOS and Android</p><p><strong>Price:</strong> Free download, optional subscription</p><p><strong>Works offline:</strong> Yes, for exercise sessions</p><p><strong>Account required:</strong> No</p><p><strong>Data policy:</strong> Local-first, no ads, no tracking</p><p><strong>Best for:</strong> Guided timing and private Kegel training</p></div>
+<div class="fact-grid"><p><strong>Platform:</strong> iPhone (iOS 17.2+) and Android</p><p><strong>Price:</strong> Subscription plans (weekly, monthly, annual with a free trial, lifetime); current prices in the store listing</p><p><strong>Works offline:</strong> Yes, for exercise sessions</p><p><strong>Account required:</strong> No</p><p><strong>Data policy:</strong> Local-first, no ads, no tracking</p><p><strong>Best for:</strong> Guided timing and private Kegel training</p></div>
 </section>
 <section class="feature-section center-heading"><h2 class="section-heading">See Kegel Morse Hero in action</h2>
 <div class="home-media"><div class="video-frame"><button class="yt-lite" type="button" data-yt="VtgtSG_DCYI" aria-label="Kegel Morse Hero app demo"><img src="https://i.ytimg.com/vi/VtgtSG_DCYI/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button><script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.yt-lite');if(!b)return;var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-yt')+'?autoplay=1&playsinline=1';f.title=b.getAttribute('aria-label');f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;b.replaceWith(f)});</script></div>
 <img class="shot" src="/assets/screenshot-main.webp" alt="Kegel Morse Hero main exercise screen with Morse code visualization" width="590" height="1280" loading="lazy" decoding="async">
 <img class="shot" src="/assets/screenshot-detail.webp" alt="Kegel Morse Hero detailed training view with ring animation" width="884" height="1920" loading="lazy" decoding="async"></div>
 </section>
-<section class="cta-banner"><div class="cta-banner-inner"><h2>Start training today</h2><p>Kegel Morse Hero is free to download and you can start your first session in seconds.</p><div class="cta-row">${storeButtons('on-cyan')}</div></div></section>
+<section class="cta-banner"><div class="cta-banner-inner"><h2>Download Kegel Morse Hero — on iPhone and Android</h2><p>Start your first session in seconds. Subscription app; the annual plan includes a free trial.</p><div class="cta-row">${storeButtons('on-cyan')}</div></div></section>
 </main>${footer()}</body></html>`;
 await writeFile(path.join(root, 'index.html'), homeHtml, 'utf8');
 
@@ -379,8 +388,8 @@ const featureFaqs = [
   ['What the app does not do', 'The app guides timing; it does not measure muscle activity, because a phone has no sensor for that. If you are unsure whether you are contracting the right muscles, a pelvic floor physiotherapist can check. Kegel Morse Hero is not a medical device and does not diagnose or treat any condition.']
 ];
 const featuresHtml = `${documentHead({
-  title: 'Features - Kegel Morse Hero Pelvic Floor Trainer',
-  description: 'Explore Kegel Morse Hero features: Morse code guided sessions, haptic feedback, custom tracks, reminders, and private local-first progress tracking.',
+  title: 'Kegel Morse Hero Features: Morse Tracks, Haptics, Reminders',
+  description: 'Kegel Morse Hero: how the Morse code rhythm, ring animation and haptic cues guide each squeeze and relax. Custom tracks, reminders, offline, private.',
   canonical: `${site}/features.html`, type: 'article', image: `${site}/assets/screenshot-features.png`,
   extraMeta: '<meta name="apple-itunes-app" content="app-id=6761460873">'
 })}<body>${header('features')}
@@ -394,7 +403,7 @@ await writeFile(path.join(root, 'features.html'), featuresHtml, 'utf8');
 // --- How to use page ---
 const steps = [
   ['Find the right muscles first', 'Gently lift and squeeze as if you were stopping the flow of urine or holding in gas, then let go completely. Your belly, buttocks and thighs should stay relaxed and your breathing normal. Use this only to learn the feeling: do not practice by stopping your urine flow regularly.'],
-  ['Download and open the app', 'Kegel Morse Hero is available on the App Store for iPhone and on Google Play for Android. No account is needed: open the app and you can start your first session straight away.'],
+  ['Download and open the app', 'Kegel Morse Hero is available on the App Store for iPhone and on Google Play for Android. No account is needed: choose a plan (the annual plan has a free trial) and you can start your first session straight away.'],
   ['Select a Morse code track', 'Tap the track name (for example, SOS) to choose a built-in track or create your own from any word. Short tracks such as SOS (16 s) or HERO (20 s) are the easiest way to begin.'],
   ['Choose your speed', 'Select 1x, 2x or 3x. Start with 1x if you are new: holds and rests are longest, which gives you time to squeeze with control and relax fully.'],
   ['Get into position', 'Lying on your back with your knees bent is the easiest position to start, because the pelvic floor does not have to work against gravity. As control improves, train sitting and then standing.'],
@@ -403,8 +412,8 @@ const steps = [
   ['Set a reminder and review your progress', 'Turn on reminders for a time that fits your day, and use the calendar and history to see how consistent you have been over the past weeks.']
 ];
 const howToHtml = `${documentHead({
-  title: 'How To Use - Kegel Morse Hero Pelvic Floor Trainer',
-  description: 'Step-by-step guide for Kegel Morse Hero. Learn how to choose tracks, train with Morse timing, use haptics, and track Kegel exercise progress.',
+  title: 'How to Use a Kegel Trainer App: Step-by-Step Guide',
+  description: 'Learn to do Kegels with Kegel Morse Hero: find the right muscle, pick a Morse track, follow the ring and haptics, set reminders and track sessions.',
   canonical: `${site}/how-to-use.html`, type: 'article', image: `${site}/assets/screenshot-main.png`,
   extraMeta: '<meta name="apple-itunes-app" content="app-id=6761460873">'
 })}<body>${header('how-to-use')}
@@ -417,15 +426,15 @@ await writeFile(path.join(root, 'how-to-use.html'), howToHtml, 'utf8');
 
 // --- FAQ page ---
 const faqs = [
-  ['What is Kegel Morse Hero?', 'Kegel Morse Hero is an app for iPhone and Android that combines pelvic floor (Kegel) exercises with Morse code rhythms, visual timing guidance and haptic cues. Dots are quick squeezes, dashes are longer holds and the gaps are rest.'],
+  ['What is Kegel Morse Hero?', 'Kegel Morse Hero is a Kegel trainer app for men (and women) on iPhone and Android that combines pelvic floor (Kegel) exercises with Morse code rhythms, visual timing guidance and haptic cues. Dots are quick squeezes, dashes are longer holds and the gaps are rest.'],
   ['How is it different from a regular Kegel timer?', 'A plain timer counts the same squeeze over and over. Kegel Morse Hero mixes quick squeezes and longer holds in recognizable rhythms, lets you make your own tracks from any word, vibrates in time with every signal and keeps a private history of your sessions.'],
   ['Who are pelvic floor exercises for?', 'Pelvic floor exercises are commonly used by adults for bladder control, core stability and intimate wellness: for example men with dribbling after urination or leakage after prostate surgery, and women after childbirth or around menopause. Consult a healthcare professional before starting if you have symptoms, pain or recent surgery.'],
-  ['Is the app for men or women?', 'Both. Everyone has a pelvic floor, and the timing guidance works the same way for everyone. The website has guides and free workouts with pictures for men and for women.'],
+  ['Is the app for men or women?', 'Both. Everyone has a pelvic floor, and the timing guidance works the same way for everyone. The website has guides and workouts with pictures for men and for women.'],
   ['How often should I train?', 'Many people do short sessions on most days of the week, often two or three a day. Start with one or two short tracks, build up gradually and keep at least one easy or rest day if your muscles feel tired or tense.'],
   ['How long until I notice a difference?', 'It varies. Pelvic floor training usually takes several weeks of consistent practice before changes are noticeable, and many structured programs run for about three months. Regular short sessions matter more than long ones.'],
   ['Can I do too many Kegels?', 'Yes. More is not better: constant squeezing can leave the pelvic floor tense and tired, and an overactive pelvic floor needs relaxation rather than more strengthening. If you notice pain, urgency or difficulty passing urine, stop and get checked.'],
   ['Does the app check whether I am doing it correctly?', 'No. A phone has no sensor that can measure pelvic floor muscles, so the app guides timing only. If you are unsure whether you are using the right muscles, a pelvic floor physiotherapist can assess you.'],
-  ['Is Kegel Morse Hero free?', 'Yes, the app is free to download. Optional weekly and annual subscriptions and a one-time lifetime purchase unlock additional features.'],
+  ['Is Kegel Morse Hero free?', 'No. Kegel Morse Hero is a subscription app: you can install it from the App Store or Google Play, but training requires a plan, either weekly, monthly, annual (with a free trial) or a one-time lifetime purchase. There are no ads and no account. Current prices are shown in the store listing.'],
   ['How do subscriptions work?', 'Subscriptions auto-renew unless canceled at least 24 hours before the end of the current period. On iPhone, manage or cancel them in your Apple account settings; on Android, in Google Play subscriptions.'],
   ['Can I use it discreetly?', 'Yes. Haptic cues let you train without sound or watching the screen, and Zen Mode hides everything except the timing. Nobody around you can see a Kegel.'],
   ['Which devices and languages are supported?', 'iPhone with iOS 17.2 or later, and Android phones via Google Play. The app is available in English, French, German, Japanese, Korean, Polish, Russian, Spanish and Ukrainian.'],
@@ -437,8 +446,8 @@ const faqs = [
 ];
 const faqJsonLd = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }).replace(/</g, '\\u003c')}</script>`;
 const faqHtml = `${documentHead({
-  title: 'FAQ - Kegel Morse Hero Pelvic Floor Trainer',
-  description: 'Frequently asked questions about Kegel Morse Hero, pelvic floor exercise guidance, subscriptions, offline use, and privacy.',
+  title: 'Kegel Morse Hero FAQ: Pricing, Privacy, Results',
+  description: 'Answers about Kegel Morse Hero: how subscriptions work, offline use, privacy, how often to train and how long Kegels take to work for men.',
   canonical: `${site}/faq.html`, type: 'article', image: `${site}/assets/screenshot-main.png`,
   extraMeta: '<meta name="apple-itunes-app" content="app-id=6761460873">', jsonLd: faqJsonLd
 })}<body>${header('faq')}
@@ -471,10 +480,10 @@ await writeFile(path.join(root, 'privacy.html'), privacyHtml, 'utf8');
 const trustPages = [
   {
     slug: 'about',
-    updated: ['2026-11-22', 'November 22, 2026'],
+    updated: [SITE_UPDATED, SITE_UPDATED_LABEL],
     title: 'About Kegel Morse Hero',
     description: 'Learn who publishes Kegel Morse Hero and how the app and its pelvic floor education are presented.',
-    content: `<p>Kegel Morse Hero is an independent app for iPhone and Android and an educational website created by Sergei Prostokishyn, an independent app developer. The app uses Morse-code rhythms, visual timing and haptic cues to make standard pelvic floor exercise patterns easier to follow.</p><h2>Why the app exists</h2><p>Pelvic floor exercises are simple, but most people stop doing them within weeks: counting seconds in silence is boring, and it is easy to lose track of when to squeeze and when to relax. Morse code already contains the mix that pelvic floor training needs, short dots, long dashes and pauses, so a word can become a rhythm to follow. The goal is a routine that is clear, private and less monotonous, not a promise of a medical result.</p><h2>What the app does and does not do</h2><p>The app guides timing with a ring animation and vibration, offers built-in and custom tracks, three speeds, reminders and a session history. It does not measure muscle activity, diagnose or treat any condition, and it is not a medical device. It requires no account, shows no ads, contains no tracking, and keeps exercise data on your device.</p><h2>About the articles</h2><p>The guides on this site are written and edited by Sergei Prostokishyn. Each health article links its sources, such as NHS, NIDDK, Mayo Clinic and peer-reviewed studies on PubMed, and shows the date it was last reviewed. Author attribution does not represent a medical credential, and the site does not claim that its content has been reviewed by a clinician. When our own app appears in a comparison, that relationship is stated on the page.</p><h2>What this site is for</h2><p>The articles and workouts explain exercise technique, consistency, common questions and the limits of the available evidence. They are educational resources, not diagnosis, treatment or a substitute for care from a qualified healthcare professional.</p><h2>Contact</h2><p>For questions about the app or this website, use the support contact in the app listing on the App Store or Google Play.</p><p>Read our <a href="/editorial-policy/">editorial policy</a> and <a href="/medical-disclaimer/">medical disclaimer</a> for more detail.</p>`
+    content: `<p>Kegel Morse Hero is an independent app for iPhone and Android and an educational website created by Sergei Prostokishyn, an independent app developer, and published by KMH Apps. The app uses Morse-code rhythms, visual timing and haptic cues to make standard pelvic floor exercise patterns easier to follow.</p><h2>Why the app exists</h2><p>Pelvic floor exercises are simple, but most people stop doing them within weeks: counting seconds in silence is boring, and it is easy to lose track of when to squeeze and when to relax. Morse code already contains the mix that pelvic floor training needs, short dots, long dashes and pauses, so a word can become a rhythm to follow. The goal is a routine that is clear, private and less monotonous, not a promise of a medical result.</p><h2>What the app does and does not do</h2><p>The app guides timing with a ring animation and vibration, offers built-in and custom tracks, three speeds, reminders and a session history. It does not measure muscle activity, diagnose or treat any condition, and it is not a medical device. It requires no account, shows no ads, contains no tracking, and keeps exercise data on your device.</p><h2>About the articles</h2><p>The guides on this site are written and edited by Sergei Prostokishyn. Each health article links its sources, such as NHS, NIDDK, Mayo Clinic and peer-reviewed studies on PubMed, and shows the date it was last reviewed. Author attribution does not represent a medical credential, and the site does not claim that its content has been reviewed by a clinician. When our own app appears in a comparison, that relationship is stated on the page.</p><h2>What this site is for</h2><p>The articles and workouts explain exercise technique, consistency, common questions and the limits of the available evidence. They are educational resources, not diagnosis, treatment or a substitute for care from a qualified healthcare professional.</p><h2>Contact</h2><p>For questions about the app or this website, use the support contact in the app listing on the App Store or Google Play.</p><p>Read our <a href="/editorial-policy/">editorial policy</a> and <a href="/medical-disclaimer/">medical disclaimer</a> for more detail.</p>`
   },
   {
     slug: 'editorial-policy',
@@ -503,18 +512,22 @@ const languagesHtml = `${documentHead({ title: 'Languages | Kegel Morse Hero', d
 await mkdir(path.join(root, 'languages'), { recursive: true });
 await writeFile(path.join(root, 'languages', 'index.html'), languagesHtml, 'utf8');
 
+// Hub lastmod = newest child page (a hub changes whenever one of its guides is added or re-reviewed).
+const HUB_LASTMOD = articles.reduce((max, a) => (a.last_reviewed > max ? a.last_reviewed : max), '2026-01-01');
+// llms.txt / llms-full.txt are not pages: they are intentionally NOT listed in the sitemap.
 const staticUrls = [
-  ['/', '1.0', 'weekly', '2026-11-22'], ['/features.html', '.8', 'monthly', '2026-11-22'], ['/how-to-use.html', '.8', 'monthly', '2026-11-22'], ['/faq.html', '.7', 'monthly', '2026-11-22'], ['/privacy.html', '.4', 'yearly', '2026-07-09'],
-  ['/articles/', '.9', 'weekly', '2026-08-04'], ['/about/', '.5', 'yearly', '2026-11-22'], ['/editorial-policy/', '.5', 'yearly', '2026-08-04'], ['/medical-disclaimer/', '.5', 'yearly', '2026-08-04'], ['/llms.txt', '.6', 'monthly', '2026-08-04'], ['/llms-full.txt', '.5', 'monthly', '2026-08-04']
+  ['/', '1.0', 'weekly', SITE_UPDATED], ['/features.html', '.8', 'monthly', SITE_UPDATED], ['/how-to-use.html', '.8', 'monthly', SITE_UPDATED], ['/faq.html', '.7', 'monthly', SITE_UPDATED], ['/privacy.html', '.4', 'yearly', '2026-07-09'],
+  ['/articles/', '.9', 'weekly', HUB_LASTMOD], ['/about/', '.5', 'yearly', SITE_UPDATED], ['/editorial-policy/', '.5', 'yearly', '2026-08-04'], ['/medical-disclaimer/', '.5', 'yearly', '2026-08-04']
 ];
 // Localized pages are built by scripts/build-ru.mjs and scripts/build-i18n.mjs (plus hand-written Russian article).
-// lastmod: translated articles from git (real change date); home/features/how-to/faq/about rewritten 2026-11-22.
+// lastmod: translated articles from git (real change date); home/features/how-to/faq/about = SITE_UPDATED; article hubs = newest article.
 const localizedArticleDates = {};
 for (const article of articles) for (const [lang, t] of Object.entries(MD_TRANSLATIONS[article.slug] || {})) localizedArticleDates[`/${lang}/articles/${t.slug}/`] = gitDates(t.file).last;
 const REWRITTEN = /^\/[a-z]{2}\/(features\/|how-to-use\/|faq\/|about\/)?$/;
+const HUB = /^\/[a-z]{2}\/articles\/$/;
 const WORKOUTS_UPDATED = JSON.parse(await readFile(path.join(root, 'content', 'workouts', 'workouts.json'), 'utf8')).updated;
 const ruUrls = localizedPaths().map((p) => [p, /\/articles\/.+\//.test(p) ? '.8' : '.6', 'monthly',
-  localizedArticleDates[p] || (/\/workouts\//.test(p) ? WORKOUTS_UPDATED : REWRITTEN.test(p) ? '2026-11-22' : '2026-10-18')]);
+  localizedArticleDates[p] || (/\/workouts\//.test(p) ? WORKOUTS_UPDATED : REWRITTEN.test(p) ? SITE_UPDATED : HUB.test(p) ? HUB_LASTMOD : '2026-10-18')]);
 // /workouts/ pages: scripts/build-workouts.mjs writes content/workouts/urls.json (empty unless "publish": true)
 let workoutUrls = [];
 try { workoutUrls = JSON.parse(await readFile(path.join(root, 'content', 'workouts', 'urls.json'), 'utf8')); } catch {}

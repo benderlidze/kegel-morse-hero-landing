@@ -58,7 +58,7 @@ Prosta pięciominutowa sesja:
 
 Wykonuj to raz lub dwa razy dziennie, przechodząc w kolejnych tygodniach od pozycji leżącej do siedzącej i stojącej, jak w naszym [4-tygodniowym planie ćwiczeń Kegla, by dłużej wytrzymać w łóżku](https://kegelmorsehero.com/articles/kegel-exercises-to-last-longer-in-bed/). Gdy 1x wydaje się łatwe i precyzyjne, spróbuj 2x lub 3x dla szybszych napięć. Ustaw codzienne przypomnienie i co tydzień sprawdzaj historię sesji.
 
-Aplikacja działa offline, nie wymaga konta i nie ma reklam ani śledzenia. Jest dostępna na iPhone'a (iOS 17.2 i nowszy) oraz na Androida, można ją pobrać za darmo, z opcjonalnymi planami płatnymi.
+Aplikacja działa offline, nie wymaga konta i nie ma reklam ani śledzenia. Jest dostępna na iPhone'a (iOS 17.2 lub nowszy) i Androida jako aplikacja w modelu subskrypcji: tygodniowej, miesięcznej, rocznej z bezpłatnym okresem próbnym lub dożywotniej.
 
 ## Uczciwe alternatywy
 
@@ -97,7 +97,7 @@ Zrównoważona rutyna łączy wolne przytrzymania, szybkie napięcia i pełne ro
 
 ### Czy jest darmowa aplikacja do ćwiczeń Kegla dla mężczyzn?
 
-Niektóre aplikacje, w tym Kegel Morse Hero, można pobrać za darmo, z opcjonalnymi planami płatnymi. Zanim się zdecydujesz, sprawdź na ekranie zakupu, co jest bezpłatne.
+Niektóre aplikacje mają używalny poziom bezpłatny, na przykład Kegel Trainer PFM Exercises (sprawdź jego aktualny opis). Kegel Morse Hero nie jest darmowa: to aplikacja w modelu subskrypcji, a bezpłatny okres próbny ma tylko plan roczny. Zanim się zdecydujesz, sprawdź ekran zakupu.
 
 *Ten artykuł ma charakter ogólnoedukacyjny i nie stanowi porady medycznej. Jeśli masz ból, objawy ze strony układu moczowego lub utrzymujące się obawy dotyczące wytrysku, zgłoś się do urologa, specjalisty medycyny seksualnej lub fizjoterapeuty dna miednicy.*
 

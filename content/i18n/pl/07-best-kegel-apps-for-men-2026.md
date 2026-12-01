@@ -23,7 +23,7 @@ Funkcje i opisy w amerykańskim App Store sprawdzono 4 sierpnia 2026 roku. Ceny 
 |---|---|---|---|
 | Squeezy Men | Programów zleconych przez lekarza i pooperacyjnych | Raczej funkcjonalna niż wciągająca | Płatna aplikacja |
 | Kegel Trainer PFM Exercises | Krótkich ogólnych sesji i dyskretnych wskazówek | Nie jest przeznaczona tylko dla mężczyzn | Bezpłatna z opcjonalną subskrypcją Pro |
-| Kegel Morse Hero | Rytmu, nowości i prywatnych sesji z wibracjami | Mniej klinicznej personalizacji | Bezpłatne pobranie z płatnymi opcjami |
+| Kegel Morse Hero | Rytmu, nowości i prywatnych sesji z wibracjami | Mniej klinicznej personalizacji | Subskrypcja: tygodniowa, miesięczna, roczna z okresem próbnym, dożywotnia |
 | Squeeze Time for Men | Własnych ćwiczeń, statystyk i przypomnień | Mniej skupiona klinicznie | Bezpłatne pobranie z ulepszeniem |
 | Dr. Kegel | Szerokiego, uporządkowanego programu zdrowia mężczyzn | Dużo subskrypcji i mocnych deklaracji w opisie | Bezpłatne pobranie z subskrypcją |
 
@@ -196,7 +196,7 @@ Przeczytaj [Czy można robić za dużo ćwiczeń Kegla?](https://kegelmorsehero.
 
 ### Jaka jest najlepsza bezpłatna aplikacja do ćwiczeń Kegla dla mężczyzn?
 
-Kegel Trainer PFM Exercises oferuje używalne bezpłatne pobranie z opcjonalnymi funkcjami Pro. Kegel Morse Hero także można pobrać bezpłatnie, z płatnym poziomem. Przed decyzją sprawdź aktualny ekran płatności, bo ceny mogą się zmieniać.
+Kegel Trainer PFM Exercises oferuje używalne bezpłatne pobranie z opcjonalnymi funkcjami Pro. Kegel Morse Hero działa w modelu subskrypcji (tygodniowa, miesięczna, roczna z okresem próbnym, dożywotnia), więc nie jest opcją darmową. Przed decyzją sprawdź aktualny ekran płatności, bo ceny mogą się zmieniać.
 
 ### Jaka jest najlepsza aplikacja do ćwiczeń Kegla po operacji prostaty?
 

@@ -5,10 +5,11 @@ import { writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readFileSync } from 'node:fs';
-import { site, LANGS, ARTICLE_SLUGS, EN_ARTICLE, EN_ARTICLES, MD_TRANSLATIONS, HAND_BUILT_ARTICLE, homeGuideLinks, ORG_ID, PERSON_ID, ORG_NODE, PERSON_NODE, AUTHOR_NAME, alternatesFor, hreflangTags, langRow, LANG_MENU } from './i18n/routes.mjs';
+import { site, LANGS, ARTICLE_SLUGS, EN_ARTICLE, EN_ARTICLES, MD_TRANSLATIONS, HAND_BUILT_ARTICLE, homeGuideLinks, ORG_ID, PERSON_ID, ORG_NODE, PERSON_NODE, STUDIO_NAME, AUTHOR_NAME, alternatesFor, hreflangTags, langRow, LANG_MENU } from './i18n/routes.mjs';
 import { articleCtaMarkup, createRenderer, parseFrontMatter } from './lib/markdown.mjs';
 import { seoTitle, seoDesc, breadcrumbLd, crumbName } from './lib/seo.mjs';
 import { gitDates } from './lib/gitdates.mjs';
+import { homeGraph } from './lib/schema.mjs';
 const SMART_BANNER = '<meta name="apple-itunes-app" content="app-id=6761460873">';
 import uiExtra from './i18n/ui-extra.mjs';
 import { loadTr as loadWorkoutsTr, PUBLISH as WORKOUTS_PUBLISHED, hubPath as workoutsHub } from './lib/workouts-data.mjs';
@@ -74,7 +75,7 @@ ${jsonLd}${canonical === `${site}${base}/` || jsonLd.includes('BreadcrumbList') 
 </div></header>`;
   const footer = (enPath) => `
 <footer class="site-footer"><div class="footer-inner">
-  <div><a class="brand" href="${base}/"><img src="/assets/logo-96.png" width="96" height="96" loading="lazy" alt="${esc(u.logoAlt)}"><span>Kegel Morse Hero</span></a><p class="copyright">© 2026 Kegel Morse Hero</p>${langRow(enPath, code)}</div>
+  <div><a class="brand" href="${base}/"><img src="/assets/logo-96.png" width="96" height="96" loading="lazy" alt="${esc(u.logoAlt)}"><span>Kegel Morse Hero</span></a><p class="copyright">© 2026 ${STUDIO_NAME}</p>${langRow(enPath, code)}</div>
   <nav class="footer-links" aria-label="${esc(u.footerAria)}"><a href="${base}/articles/">${esc(u.nav.articles)}</a>${wk ? `<a href="${workoutsHub(code)}">${esc(wk)}</a>` : ''}<a href="${base}/features/">${esc(u.nav.features)}</a><a href="${base}/how-to-use/">${esc(u.nav.howto)}</a><a href="${base}/faq/">${esc(u.nav.faq)}</a><a href="${base}/privacy/">${esc(u.nav.privacy)}</a><a href="${base}/about/">${esc(u.nav.about)}</a><a href="${base}/editorial-policy/">${esc(u.nav.editorial)}</a><a href="${base}/medical-disclaimer/">${esc(u.nav.disclaimer)}</a></nav>
 </div></footer>`;
 
@@ -85,14 +86,14 @@ ${jsonLd}${canonical === `${site}${base}/` || jsonLd.includes('BreadcrumbList') 
   if (!L.mdOnly) {
   // --- Home ---
   const H = L.home;
-  const homeLd = ld({ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Kegel Morse Hero', alternateName: 'Kegel Morse Hero: Pelvic Floor', operatingSystem: 'iOS 17.2 or later, Android', applicationCategory: 'HealthApplication', applicationSubCategory: 'Fitness', author: { '@type': 'Person', name: 'Sergei Prostokishyn' }, description: H.ldDesc, url: `${site}${base}/`, downloadUrl: appStore, installUrl: appStore, isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock' }, publisher: { '@type': 'Organization', name: 'Kegel Morse Hero', url: `${site}/` }, image: `${site}/assets/logo.png`, inLanguage: code });
+  const homeLd = ld(homeGraph({ pagePath: `${base}/`, description: H.ldDesc, lang: code }));
   await write(code, `${head({ title: H.title, description: H.description, path: `${base}/`, enPath: '/', extraMeta: itunes, jsonLd: homeLd })}<body>${header('home', '/')}
 <main id="main">
 <section class="home-hero"><div class="home-hero-inner">
   <div class="home-hero-copy"><p class="eyebrow">${esc(H.eyebrow)}</p>
   <h1>${esc(H.h1)} <span>${esc(H.h1span)}</span></h1>
   <p class="lede">${esc(H.lede)}</p>
-  <p class="home-rhythm">${esc(H.rhythm)}</p>
+  ${H.rhythm ? `<p class="home-rhythm">${esc(H.rhythm)}</p>` : ''}
   <div class="cta-row">${storeButtons()}<a class="home-how-link" href="${base}/how-to-use/">${esc(H.how)}</a></div>
   <p class="fine-print">${esc(H.fine)}</p>
   <p class="home-privacy">${esc(H.priv)}</p></div>
@@ -101,6 +102,7 @@ ${jsonLd}${canonical === `${site}${base}/` || jsonLd.includes('BreadcrumbList') 
 <section class="feature-section on-surface"><div class="feature-section-inner center-heading"><h2 class="section-heading">${esc(H.whyTitle)}</h2>
 <div class="feature-grid">${H.features.map(([h, p]) => `<div class="feature-tile"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('')}</div>
 </div></section>
+${H.qa ? `<section class="feature-section center-heading">${qa(H.qa)}</section>` : ''}
 <section class="feature-section center-heading"><h2 class="section-heading">${esc(H.factsTitle)}</h2>
 <div class="fact-grid">${H.facts.map(([k, v]) => `<p><strong>${esc(k)}</strong> ${esc(v)}</p>`).join('')}</div>
 </section>

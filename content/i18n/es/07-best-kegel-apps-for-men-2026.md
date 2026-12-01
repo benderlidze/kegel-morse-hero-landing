@@ -23,7 +23,7 @@ Las funciones y las fichas de la App Store de EE. UU. se comprobaron el 4 de ago
 |---|---|---|---|
 | Squeezy Men | Programas indicados por un profesional y posoperatorios | Más funcional que divertida | App de pago |
 | Kegel Trainer PFM Exercises | Sesiones generales cortas y señales discretas | No es específica para hombres | Gratis con suscripción Pro opcional |
-| Kegel Morse Hero | Ritmo, novedad y sesiones privadas con vibración | Menos personalización clínica | Descarga gratuita con opciones de pago |
+| Kegel Morse Hero | Ritmo, novedad y sesiones privadas con vibración | Menos personalización clínica | Suscripción: semanal, mensual, anual con prueba, vitalicia |
 | Squeeze Time for Men | Ejercicios personalizados, estadísticas y recordatorios | Menos enfoque clínico | Descarga gratuita con mejora |
 | Dr. Kegel | Programa amplio y estructurado de salud masculina | Mucha suscripción y texto de tienda con afirmaciones fuertes | Descarga gratuita con suscripción |
 
@@ -196,7 +196,7 @@ Lee [¿Se pueden hacer demasiados ejercicios de Kegel?](https://kegelmorsehero.c
 
 ### ¿Cuál es la mejor app de Kegel gratuita para hombres?
 
-Kegel Trainer PFM Exercises ofrece una descarga gratuita utilizable con funciones Pro opcionales. Kegel Morse Hero también se descarga gratis, con un nivel de pago. Comprueba la pantalla de pago actual antes de decidir, porque los precios pueden cambiar.
+Kegel Trainer PFM Exercises ofrece una descarga gratuita utilizable con funciones Pro opcionales. Kegel Morse Hero es una app de suscripción (semanal, mensual, anual con prueba, vitalicia), así que no es una opción gratuita. Comprueba la pantalla de pago actual antes de decidir, porque los precios pueden cambiar.
 
 ### ¿Cuál es la mejor app de Kegel tras una cirugía de próstata?
 

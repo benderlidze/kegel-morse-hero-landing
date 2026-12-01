@@ -58,7 +58,7 @@ Eine einfache Fünf-Minuten-Einheit:
 
 Mache das ein- oder zweimal täglich und gehe im Lauf der Wochen vom Liegen zum Sitzen und Stehen über, wie in unserem [4-Wochen-Plan mit Kegel-Übungen, um im Bett länger durchzuhalten](https://kegelmorsehero.com/articles/kegel-exercises-to-last-longer-in-bed/). Wenn sich 1-fache Geschwindigkeit leicht und präzise anfühlt, probiere 2-fach oder 3-fach für schnellere Kontraktionen. Stelle eine tägliche Erinnerung ein und prüfe wöchentlich den Sitzungsverlauf.
 
-Die App funktioniert offline, braucht kein Konto und hat weder Werbung noch Tracking. Sie ist für iPhone (iOS 17.2 und neuer) und Android erhältlich, kostenlos herunterzuladen, mit optionalen kostenpflichtigen Plänen.
+Die App funktioniert offline, braucht kein Konto und hat weder Werbung noch Tracking. Sie ist für iPhone (iOS 17.2 und neuer) und Android erhältlich, als Abo-App: wöchentlich, monatlich, jährlich mit kostenloser Testphase oder als Lifetime-Kauf.
 
 ## Ehrliche Alternativen
 
@@ -97,7 +97,7 @@ Ein ausgewogenes Training mischt langsame Haltephasen, schnelle Kontraktionen un
 
 ### Gibt es eine kostenlose Kegel-App für Männer?
 
-Manche Apps, darunter Kegel Morse Hero, sind kostenlos herunterzuladen und bieten optionale kostenpflichtige Pläne. Prüfe im Kaufbildschirm, was kostenlos ist, bevor du dich entscheidest.
+Manche Apps haben eine nutzbare kostenlose Stufe, zum Beispiel Kegel Trainer PFM Exercises (prüfe den aktuellen Eintrag). Kegel Morse Hero ist nicht kostenlos: Es ist eine Abo-App, und nur der Jahresplan hat eine kostenlose Testphase. Prüfe im Kaufbildschirm, was du bekommst, bevor du dich entscheidest.
 
 *Dieser Artikel dient der allgemeinen Information und ist keine medizinische Beratung. Bei Schmerzen, Beschwerden beim Wasserlassen oder anhaltenden Sorgen wegen der Ejakulation wende dich an eine urologische Praxis, an Sexualmedizin oder an Physiotherapie mit Schwerpunkt Beckenboden.*
 

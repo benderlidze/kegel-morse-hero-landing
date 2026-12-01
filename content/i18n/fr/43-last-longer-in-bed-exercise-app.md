@@ -58,7 +58,7 @@ Une séance simple de cinq minutes :
 
 Faites cela une ou deux fois par jour, en passant de la position allongée à assise puis debout au fil des semaines, comme dans notre [programme de 4 semaines d’exercices de Kegel pour durer plus longtemps au lit](https://kegelmorsehero.com/articles/kegel-exercises-to-last-longer-in-bed/). Quand 1x vous semble facile et précis, essayez 2x ou 3x pour des contractions plus rapides. Réglez un rappel quotidien et consultez l’historique des séances chaque semaine.
 
-L’appli fonctionne hors ligne, ne demande aucun compte et n’a ni publicité ni suivi. Elle est disponible sur iPhone (iOS 17.2 et ultérieur) et sur Android, gratuite à télécharger, avec des abonnements payants facultatifs.
+L’appli fonctionne hors ligne, ne demande aucun compte et n’a ni publicité ni suivi. Elle est disponible sur iPhone (iOS 17.2 et ultérieur) et sur Android, par abonnement : hebdomadaire, mensuel, annuel avec essai gratuit ou à vie.
 
 ## Des alternatives honnêtes
 
@@ -97,7 +97,7 @@ Une routine équilibrée associe tenues lentes, contractions rapides et relâche
 
 ### Existe-t-il une appli de Kegel gratuite pour homme ?
 
-Certaines applis, dont Kegel Morse Hero, sont gratuites à télécharger avec des abonnements payants facultatifs. Regardez l’écran d’achat pour voir ce qui est gratuit avant de vous engager.
+Certaines applis ont un niveau gratuit utilisable, comme Kegel Trainer PFM Exercises (consultez sa fiche actuelle). Kegel Morse Hero n’est pas gratuite : c’est une appli par abonnement, et seul l’abonnement annuel inclut un essai gratuit. Regardez l’écran d’achat pour voir ce que vous obtenez avant de vous engager.
 
 *Cet article est une information générale et ne constitue pas un avis médical. En cas de douleur, de symptômes urinaires ou de préoccupations persistantes concernant l’éjaculation, consultez un urologue, un spécialiste de médecine sexuelle ou un kinésithérapeute du périnée.*
 

@@ -1,7 +1,7 @@
 ---
 title: "Do Kegels Help With Premature Ejaculation? What Research Says"
-meta_title: "Do Kegels Help Premature Ejaculation?"
-meta_description: "Small studies and reviews suggest pelvic floor rehabilitation may help some men with premature ejaculation, but evidence and protocols remain limited."
+meta_title: "Do Kegels Help Premature Ejaculation? What Studies Show"
+meta_description: "Studies show pelvic floor training helped many men with lifelong premature ejaculation (Pastore 2014). Read what it did, what it can't, and a plan."
 slug: "/articles/do-kegels-help-premature-ejaculation/"
 canonical: "https://kegelmorsehero.com/articles/do-kegels-help-premature-ejaculation/"
 primary_keyword: "do kegels help with premature ejaculation"
@@ -11,7 +11,7 @@ secondary_keywords:
   - "male pelvic floor ejaculatory control"
   - "premature ejaculation exercise evidence"
 author: "Sergei Prostokishyn"
-last_reviewed: "2026-08-04"
+last_reviewed: "2026-12-01"
 content_status: "editorially ready; medical review recommended"
 schema_type: "Article"
 category_slug: "science"

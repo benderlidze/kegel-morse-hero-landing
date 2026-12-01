@@ -12,7 +12,7 @@ secondary_keywords:
   - "kegel app for men free"
   - "pc muscle trainer"
 author: "Sergei Prostokishyn"
-last_reviewed: "2026-11-23"
+last_reviewed: "2026-12-01"
 content_status: "editorially ready; medical review recommended"
 schema_type: "Article"
 category_slug: "apps"
@@ -73,7 +73,7 @@ A simple five-minute session:
 
 Do this once or twice a day, moving from lying down to sitting and standing over the weeks, as in our [4-week plan of Kegel exercises to last longer in bed](https://kegelmorsehero.com/articles/kegel-exercises-to-last-longer-in-bed/). When 1x feels easy and precise, try 2x or 3x for faster squeezes. Set a daily reminder and check session history weekly.
 
-The app works offline, needs no account, and has no ads or tracking. It is available for iPhone (iOS 17.2 and later) and Android, free to download, with optional paid plans.
+The app works offline, needs no account, and has no ads or tracking. It is available for iPhone (iOS 17.2 and later) and Android as a subscription app: weekly, monthly, annual with a free trial, or lifetime.
 
 ## Honest Alternatives
 
@@ -112,7 +112,7 @@ A balanced routine mixes slow holds, quick squeezes, and full relaxation, with r
 
 ### Is there a free Kegel app for men?
 
-Some apps, including Kegel Morse Hero, are free to download with optional paid plans. Check the purchase screen to see what is free before you commit.
+Some apps offer a usable free tier, such as Kegel Trainer PFM Exercises; check its current listing. Kegel Morse Hero is not free: it is a subscription app, and only the annual plan has a free trial. Check the purchase screen to see what you get before you commit.
 
 *This article is for general education and is not medical advice. If you have pain, urinary symptoms, or ongoing concerns about ejaculation, see a urologist, sexual medicine clinician or pelvic floor physical therapist.*
 
