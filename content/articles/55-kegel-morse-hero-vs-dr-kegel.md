@@ -16,7 +16,7 @@ content_status: "editorially ready; medical review recommended"
 schema_type: "Article"
 category_slug: "apps"
 category_label: "Apps & Gear"
-cover_image: "best-kegel-apps-for-men.webp"
+cover_image: "kegel-morse-hero-vs-dr-kegel.webp"
 localization: "en-only"
 ---
 
