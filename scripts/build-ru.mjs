@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { hreflangTags, langRow, LANG_MENU, homeGuideLinks, STUDIO_NAME } from './i18n/routes.mjs';
 import { homeGraph } from './lib/schema.mjs';
+import { tagAppStoreLinks, ctForPath } from './lib/appstore.mjs';
 import { seoTitle, seoDesc, breadcrumbLd, crumbName } from './lib/seo.mjs';
 const SMART_BANNER = '<meta name="apple-itunes-app" content="app-id=6761460873">';
 import { loadTr as loadWorkoutsTr, PUBLISH as WORKOUTS_PUBLISHED, hubPath as workoutsHub } from './lib/workouts-data.mjs';
@@ -63,7 +64,7 @@ const footer = { toString: () => footerHtml(currentEn) };
 async function write(pagePath, html) {
   const dir = path.join(root, pagePath);
   await mkdir(dir, { recursive: true });
-  await writeFile(path.join(dir, 'index.html'), html, 'utf8');
+  await writeFile(path.join(dir, 'index.html'), tagAppStoreLinks(html, ctForPath(pagePath)), 'utf8'); // campaign tracking: scripts/lib/appstore.mjs
 }
 
 const ld = (obj) => `<script type="application/ld+json">${JSON.stringify(obj).replace(/</g, '\\u003c')}</script>`;

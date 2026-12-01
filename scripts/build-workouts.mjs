@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { data, PUBLISH, loadTr, loadGuide, webpSize, programPath, exercisePath, hubPath, prefix } from './lib/workouts-data.mjs';
 import { site, LANGS, hreflangTags, langRow, LANG_MENU, STUDIO_NAME } from './i18n/routes.mjs';
 import { seoTitle, seoDesc, breadcrumbLd, crumbName } from './lib/seo.mjs';
+import { tagAppStoreLinks, ctForPath } from './lib/appstore.mjs';
 import ru from './i18n/ru.mjs';
 import pl from './i18n/pl.mjs';
 import de from './i18n/de.mjs';
@@ -267,7 +268,7 @@ ${groups}
   const out = async (urlPath, html) => {
     const dir = path.join(root, urlPath);
     await mkdir(dir, { recursive: true });
-    await writeFile(path.join(dir, 'index.html'), html, 'utf8');
+    await writeFile(path.join(dir, 'index.html'), tagAppStoreLinks(html, ctForPath(urlPath)), 'utf8'); // campaign tracking: scripts/lib/appstore.mjs
   };
   await out(hubHref, hubPage());
   for (const p of data.programs) await out(programPath(lang, p.slug), programPage(p));

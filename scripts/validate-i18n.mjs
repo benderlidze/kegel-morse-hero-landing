@@ -7,6 +7,7 @@ const languages = Object.keys(LANGS);
 const expectedAlternates = languages.length + 2; // English, every locale, and x-default.
 
 const fail = (message) => errors.push(message);
+let enOnly = 0;
 
 for (const article of EN_ARTICLES) {
   const enFile = path.join('articles', article.slug, 'index.html');
@@ -16,6 +17,13 @@ for (const article of EN_ARTICLES) {
   }
 
   const enHtml = readFileSync(enFile, 'utf8');
+  // English-only articles (front matter `localization: "en-only"`, new 2026-12-01) have no translations yet: no hreflang, no locale routes.
+  if (article.localization === 'en-only') {
+    enOnly += 1;
+    if (/rel="alternate" hreflang=/.test(enHtml)) fail(`${enFile}: en-only article must not declare hreflang alternates`);
+    if (languages.some((language) => localizedSlug(article.slug, language))) fail(`${enFile}: marked en-only but a translation exists; remove localization`);
+    continue;
+  }
   const alternateCount = (enHtml.match(/rel="alternate" hreflang=/g) || []).length;
   if (alternateCount !== expectedAlternates) {
     fail(`${enFile}: expected ${expectedAlternates} hreflang links, found ${alternateCount}`);
@@ -79,6 +87,7 @@ if (errors.length) {
   process.exit(1);
 }
 
-const localizedCount = languages.length * EN_ARTICLES.length;
+const localizedCount = languages.length * (EN_ARTICLES.length - enOnly);
 console.log(`Validated ${localizedCount}/${localizedCount} localized article routes across ${languages.length} languages.`);
+if (enOnly) console.log(`Skipped ${enOnly} English-only articles (localization: en-only).`);
 console.log('Checked source metadata, H1s, encoding, generated pages, canonicals, hreflang, and localized internal links.');

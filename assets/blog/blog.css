@@ -273,3 +273,23 @@ img { max-width: 100%; }
 .yt-play { position: absolute; left: 50%; top: 50%; width: 68px; height: 48px; transform: translate(-50%, -50%); background: rgba(0,0,0,.7); border-radius: 14px; transition: background .2s ease; }
 .yt-play::before { content: ""; position: absolute; left: 27px; top: 14px; border-style: solid; border-width: 10px 0 10px 17px; border-color: transparent transparent transparent #fff; }
 .yt-lite:hover .yt-play, .yt-lite:focus-visible .yt-play { background: #e00; }
+
+/* --- Article download blocks: compact block after the intro + sticky bottom bar on mobile --- */
+.dl-inline { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .9rem 1.4rem; margin: 0 0 2.2rem; padding: 1.1rem 1.25rem; border: 1px solid rgba(49,215,231,.35); border-radius: 1rem; background: linear-gradient(145deg,var(--surface),#0c1417); }
+.dl-inline-text { flex: 1 1 18rem; margin: 0 !important; color: var(--muted); font-size: .88rem !important; line-height: 1.55; }
+.dl-inline-text strong { color: var(--text); }
+.dl-inline .store-btns { justify-content: flex-start; flex: 0 0 auto; gap: .6rem; }
+.dl-inline .store-btn { padding: .6rem 1rem; border-radius: .75rem; }
+.dl-inline .store-btn svg { width: 22px; height: 22px; }
+.dl-inline .store-btn .store-name { font-size: .92rem; }
+.dl-bar { display: none; }
+@media (max-width: 768px) {
+  body.has-dl-bar { padding-bottom: calc(4.6rem + env(safe-area-inset-bottom, 0px)); }
+  .dl-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: flex; gap: .6rem; padding: .6rem 16px calc(.6rem + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--line); background: rgba(7,10,11,.94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+  .dl-bar-btn { flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 46px; padding: .55rem .8rem; border: 1px solid var(--line); border-radius: .8rem; background: var(--surface); color: var(--text); font: 750 .9rem Sora,sans-serif; text-decoration: none; }
+  .dl-bar-btn svg { width: 20px; height: 20px; fill: currentColor; flex-shrink: 0; }
+  .dl-bar-apple { border-color: #fff; background: #fff; color: #06323d; }
+  .dl-bar-btn:hover { color: inherit; }
+  .dl-inline .store-btns { width: 100%; }
+  .dl-inline .store-btn { flex: 1 1 9rem; justify-content: center; }
+}

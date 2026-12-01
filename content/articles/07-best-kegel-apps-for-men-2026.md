@@ -1,7 +1,7 @@
 ---
 title: "Best Kegel Apps for Men in 2026: An Honest Comparison"
-meta_title: "Best Kegel Apps for Men (2026): 5 Compared Honestly"
-meta_description: "Compare five Kegel apps for men by structure, discretion, reminders, pricing, and clinical usefulness. Includes an ownership disclosure."
+meta_title: "Best Kegel Apps for Men (2026): 8 Compared Honestly"
+meta_description: "Compare eight Kegel apps for men by structure, discretion, reminders, price model and clinical usefulness. Includes an ownership disclosure."
 slug: "/articles/best-kegel-apps-for-men/"
 canonical: "https://kegelmorsehero.com/articles/best-kegel-apps-for-men/"
 primary_keyword: "best kegel apps for men"
@@ -21,25 +21,28 @@ cover_image: "best-kegel-apps-for-men.webp"
 
 # Best Kegel Apps for Men in 2026: An Honest Comparison
 
-> **Quick answer:** Squeezy Men is the strongest clinical-program option; Kegel Trainer is a simple general timer; Kegel Morse Hero is designed for rhythm and adherence; Squeeze Time emphasizes customization; Dr. Kegel offers a broader subscription program.
+> **Quick answer:** Squeezy Men is the strongest clinician-program option; Kegel Trainer is a simple general timer; Kegel Morse Hero is built for rhythm and adherence; Squeeze Time emphasizes customization; Dr. Kegel and Kegel Men offer broad guided programs; The Coach is a coaching program; HOLD focuses on lasting longer.
 
-> **Ownership disclosure:** I am the developer of Kegel Morse Hero, one of the apps reviewed below. I have not ranked it first.
+> **Ownership disclosure:** I am the developer of Kegel Morse Hero, one of the apps reviewed below. It is the first row of the table because it is our app, not because it is the best choice for everyone. The sections below are ordered by who each app suits, and each says who should skip it.
 
 The best Kegel app depends on the problem you are trying to solve.
 
 If a clinician has given you a specific rehabilitation program, choose an app that can reproduce it. If you already know the exercise but keep quitting, choose the app you will actually open after week two.
 
-Features and US App Store listings were checked on August 4, 2026. Prices and subscription offers can change by country, promotion, and account.
+Listings for Squeezy Men, Kegel Trainer, Squeeze Time and Dr. Kegel were checked on August 4, 2026 (Dr. Kegel prices again on October 28 and December 1). Listings for Kegel Men, The Coach and HOLD were checked on December 1, 2026. Prices and subscription offers can change by country, promotion, and account.
 
 ## Which App Is Best for Which User?
 
 | App | Best for | Main weakness | Pricing model shown in listing |
 |---|---|---|---|
+| **Kegel Morse Hero** ([App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873) · [Google Play](https://play.google.com/store/apps/details?id=com.serhii.KegelMorseHero)) | Rhythm, novelty, and private haptic sessions | Less clinical customization; very few ratings so far | Subscription: weekly, monthly, annual with trial, lifetime |
 | Squeezy Men | Clinician-set and post-surgical programs | Functional rather than playful | Paid app |
 | Kegel Trainer PFM Exercises | Short general sessions and discreet cues | Not male-specific | Free with optional Pro subscription |
-| Kegel Morse Hero | Rhythm, novelty, and private haptic sessions | Less clinical customization | Subscription: weekly, monthly, annual with trial, lifetime |
 | Squeeze Time for Men | Custom exercises, statistics, and reminders | Less clinically focused | Free download with upgrade |
 | Dr. Kegel | Broad structured men’s wellness program | Subscription-heavy and claim-heavy store copy | Free download with subscription |
+| Kegel Men: Men’s Health | Quiz-based plan plus fitness and breathing extras | Many purchase offers; broad privacy label | Free download with in-app purchases |
+| The Coach: Mens Health & Kegel | Coach-style programs beyond Kegels | Pelvic floor is only part of the content | Free download with subscription programs |
+| HOLD: Last Longer Kegels | Short daily workouts focused on lasting longer | English only; little beyond the workout | Free download; HOLD Unlimited subscription |
 
 
 ## 1. Squeezy Men: Best for a Clinician-Set Program
@@ -168,6 +171,52 @@ Choose it if you want a broad program and do not mind paying for a subscription.
 
 Skip it if you only need a clean contraction-and-rest timer. The app contains far more than pelvic floor timing, and its store copy makes strong performance claims that should not be treated as personal medical predictions.
 
+## 6. Kegel Men: Best for a Quiz-Built Plan With Extras
+
+[Kegel Men: Men’s Health](https://apps.apple.com/us/app/kegel-men-mens-health/id1629602915) builds a plan from a short quiz and adds fitness routines, breathing exercises, habit challenges and articles.
+
+The [US listing](https://apps.apple.com/us/app/kegel-men-mens-health/id1629602915) shows about 4.6 stars from roughly 10,000 ratings, 11 languages, and a free download with many in-app purchase offers.
+
+### Who should choose it?
+
+Choose it if you want a plan set up for you and will use the extra content. It has one of the larger rating bases in this list.
+
+### Who should skip it?
+
+Skip it if you want one clear price or minimal data collection: the listing shows many purchase products, and its privacy label lists purchases, identifiers and usage data among data used to track you. Read the full [Kegel Men app review](/articles/kegel-men-app-review/).
+
+## 7. The Coach: Mens Health & Kegel: Best for a Coaching Program
+
+[The Coach](https://apps.apple.com/us/app/the-coach-mens-health-kegel/id1497286047) is less a Kegel timer than a men’s wellness program. Its [listing](https://apps.apple.com/us/app/the-coach-mens-health-kegel/id1497286047) describes an 8-week Last Longer protocol, a 12-week program, and a long-term testosterone program with workouts, nutrition and guided breathing, and it mentions pelvic floor exercises inside them.
+
+It shows about 4.8 stars from roughly 6,100 ratings and weekly, monthly and annual subscriptions.
+
+### Who should choose it?
+
+Choose it if you want a structured, coach-style program for lasting longer or general men’s wellness and are comfortable with a subscription.
+
+### Who should skip it?
+
+Skip it if you only want to train the pelvic floor with a timer. The listing also mentions access to supplements, which is a commercial element you may not want. Its privacy label lists sensitive info among data used to track you.
+
+## 8. HOLD: Last Longer Kegels: Best for a Single Goal
+
+[HOLD](https://apps.apple.com/us/app/hold-last-longer-kegels/id6745149501) is built around one goal. Its [listing](https://apps.apple.com/us/app/hold-last-longer-kegels/id6745149501) describes a daily workout of five minutes at most, tracking of stamina and strength over time, and education on lasting longer, and says the full version requires a subscription.
+
+It shows about 4.8 stars from roughly 900 ratings, English only, and iOS 17.5 or later.
+
+### Who should choose it?
+
+Choose it if lasting longer in bed is the specific reason you are doing Kegels and you want a short, focused routine. Studies show pelvic floor training helped many men with premature ejaculation (Pastore 2014), but no app can promise that result.
+
+### Who should skip it?
+
+Skip it if you want a general-purpose timer, a language other than English, or a lower-commitment price: the listing shows several HOLD Unlimited subscriptions. See also [Last Longer in Bed Exercise App](/articles/last-longer-in-bed-exercise-app/).
+
+## Head-to-Head Pages
+
+If you are choosing between two specific apps, read [Kegel Morse Hero vs Dr. Kegel](/articles/kegel-morse-hero-vs-dr-kegel/), the [Dr. Kegel app review](/articles/dr-kegel-app-review/) or the [Kegel Men app review](/articles/kegel-men-app-review/).
+
 ## What Criteria Matter More Than the App Store Rating?
 
 ### Can You Follow the Routine Without Looking?
@@ -211,7 +260,7 @@ Read [Can You Do Too Many Kegels?](https://kegelmorsehero.com/articles/can-you-d
 
 ### What is the best free Kegel app for men?
 
-Kegel Trainer PFM Exercises offers a usable free download with optional Pro features. Kegel Morse Hero is a subscription app (weekly, monthly, annual with a free trial, lifetime), so it is not a free option. Check the current paywall before committing because pricing can change.
+Kegel Trainer PFM Exercises offers a usable free download with optional Pro features. Kegel Morse Hero, Dr. Kegel, Kegel Men, The Coach and HOLD are all subscription-based despite free downloads, so none of them is a free option. Check the current paywall before committing because pricing can change.
 
 ### What is the best Kegel app after prostate surgery?
 
@@ -220,6 +269,10 @@ Squeezy Men is the strongest fit in this list because it was designed by men’s
 ### Do Kegel apps know whether I am squeezing correctly?
 
 No. A phone timer can guide timing but cannot directly measure the pelvic floor. Hardware biofeedback and professional assessment can provide more information.
+
+### Which Kegel app is best for lasting longer?
+
+HOLD and The Coach are the two apps here that market themselves around lasting longer. Studies show pelvic floor training helped many men with premature ejaculation (Pastore 2014), but the studies tested supervised programs, not apps, so treat any app claim as marketing and see [Kegel Exercises to Last Longer in Bed](/articles/kegel-exercises-to-last-longer-in-bed/).
 
 ### Are Kegel subscriptions worth it?
 
@@ -235,3 +288,7 @@ Only when the added structure or content keeps you consistent. A subscription is
 - [Kegel Morse Hero — Google Play](https://play.google.com/store/apps/details?id=com.serhii.KegelMorseHero)
 - [Squeeze Time for Men — US App Store](https://apps.apple.com/us/app/squeeze-time-for-men-kegel/id1395804535)
 - [Dr. Kegel — US App Store](https://apps.apple.com/us/app/dr-kegel-for-mens-health/id1470065487)
+- [Kegel Men: Men’s Health — US App Store](https://apps.apple.com/us/app/kegel-men-mens-health/id1629602915)
+- [The Coach: Mens Health & Kegel — US App Store](https://apps.apple.com/us/app/the-coach-mens-health-kegel/id1497286047)
+- [HOLD: Last Longer Kegels — US App Store](https://apps.apple.com/us/app/hold-last-longer-kegels/id6745149501)
+- [Pastore et al.: Pelvic floor muscle rehabilitation for lifelong premature ejaculation](https://pmc.ncbi.nlm.nih.gov/articles/PMC4003840/)

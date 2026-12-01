@@ -6,6 +6,7 @@ import { homeGraph } from './lib/schema.mjs';
 import { articleCtaMarkup } from './lib/markdown.mjs';
 import { seoTitle, seoDesc, breadcrumbLd, crumbName } from './lib/seo.mjs';
 import { gitDates } from './lib/gitdates.mjs';
+import { tagAppStoreLinks, withCampaign, ctForPath } from './lib/appstore.mjs';
 const SMART_BANNER = '<meta name="apple-itunes-app" content="app-id=6761460873">';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -18,6 +19,20 @@ const playGlyph = '<svg viewBox="0 0 24 24"><path d="M3.6 1.8c-.3.2-.5.6-.5 1.1v
 const appleGlyph = '<svg viewBox="0 0 24 24"><path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.09-.46 1.6-1.534 3.16-.918 1.35-1.866 2.7-3.36 2.72-1.466.03-1.937-.87-3.61-.87-1.673 0-2.197.84-3.583.9-1.444.05-2.55-1.46-3.475-2.81-1.89-2.74-3.34-7.74-1.4-11.12.964-1.66 2.687-2.71 4.555-2.74 1.435-.03 2.79.97 3.671.97.88 0 2.539-1.2 4.275-1.02.726.03 2.756.295 4.057 2.225-.105.066-2.422 1.418-2.395 4.236.03 3.378 2.965 4.5 3.001 4.51z"/></svg>';
 const storeButton = (variant = '') => `<a class="store-btn${variant ? ` ${variant}` : ''}" href="${appStore}" target="_blank" rel="noopener">${appleGlyph}<span class="store-label"><span class="store-eyebrow">Download on the</span><span class="store-name">App Store</span></span></a>`;
 const storeButtons = (variant = '') => `<span class="store-btns">${storeButton(variant)}<a class="store-btn${variant ? ` ${variant}` : ''}" href="${playStore}" target="_blank" rel="noopener">${playGlyph}<span class="store-label"><span class="store-eyebrow">Get it on</span><span class="store-name">Google Play</span></span></a></span>`;
+// Download blocks for article pages: a compact block after the intro (before the first H2) and a sticky bottom bar on mobile (CSS shows it at <=768px).
+// Their links carry their own campaign names (<slug>-intro, <slug>-bar); every other store link on the page gets ct=<slug> from tagAppStoreLinks().
+const storeLinks = (ct) => ({
+  apple: `<a class="store-btn" href="${withCampaign(appStore, ct)}" target="_blank" rel="noopener">${appleGlyph}<span class="store-label"><span class="store-eyebrow">Download on the</span><span class="store-name">App Store</span></span></a>`,
+  play: `<a class="store-btn" href="${playStore}" target="_blank" rel="noopener">${playGlyph}<span class="store-label"><span class="store-eyebrow">Get it on</span><span class="store-name">Google Play</span></span></a>`
+});
+const introDownload = (slug) => { const l = storeLinks(`${slug}-intro`); return `<div class="dl-inline" role="complementary" aria-label="Download Kegel Morse Hero"><p class="dl-inline-text"><strong>Kegel Morse Hero</strong> turns Kegels into Morse-code rhythms with haptic cues. Private, offline, no account or ads. Subscription app for iPhone and Android.</p><span class="store-btns">${l.apple}${l.play}</span></div>`; };
+const stickyDownload = (slug) => `<div class="dl-bar" role="complementary" aria-label="Download Kegel Morse Hero"><a class="dl-bar-btn dl-bar-apple" href="${withCampaign(appStore, `${slug}-bar`)}" target="_blank" rel="noopener">${appleGlyph}<span>App Store</span></a><a class="dl-bar-btn dl-bar-play" href="${playStore}" target="_blank" rel="noopener">${playGlyph}<span>Google Play</span></a></div>`;
+const withIntroDownload = (html, slug) => {
+  const firstH2 = html.indexOf('<h2');
+  if (firstH2 < 0 || html.slice(0, firstH2).includes('class="article-cta"')) return html; // no section break, or a CTA already sits in the intro
+  return `${html.slice(0, firstH2)}${introDownload(slug)}
+${html.slice(firstH2)}`;
+};
 const articlePromo = () => articleCtaMarkup({
   appStore,
   playStore,
@@ -233,6 +248,7 @@ const categoryIds = [...new Set(articles.map((a) => a.categoryId))];
 for (let index = 0; index < articles.length; index += 1) {
   const article = articles[index];
   const rendered = markdown(article.body);
+  rendered.html = withIntroDownload(rendered.html, article.slug);
   const cover = coverFor(article);
   const ogImage = article.cover_image ? `${site}${cover}` : `${site}/assets/og-image.png`;
   const categoryLabel = CATEGORIES[article.categoryId].label;
@@ -252,16 +268,16 @@ for (let index = 0; index < articles.length; index += 1) {
   const articleCta = showAppPromo && !rendered.html.includes('class="article-cta"')
     ? `<div class="article-end-cta-shell">${articlePromo()}</div>`
     : '';
-  const html = `${documentHead({ title: article.meta_title, description: article.meta_description, canonical: article.canonical, type: 'article', modified: article.last_reviewed, jsonLd, image: article.cover_image ? ogImage : undefined })}<body>${header('articles', showAppPromo)}
+  const html = `${documentHead({ title: article.meta_title, description: article.meta_description, canonical: article.canonical, type: 'article', modified: article.last_reviewed, jsonLd, image: article.cover_image ? ogImage : undefined })}<body class="has-dl-bar">${header('articles', showAppPromo)}
 <main id="main"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/articles/">Articles</a></li><li><a href="/articles/#${article.categoryId}">${esc(categoryLabel)}</a></li><li aria-current="page">${esc(article.h1)}</li></ol></nav>
 <header class="article-hero"><div class="article-hero-inner"><p class="eyebrow">${esc(categoryLabel)}</p><h1>${esc(article.h1)}</h1><div class="article-meta"><span>Reviewed <time datetime="${article.last_reviewed}">${new Date(`${article.last_reviewed}T00:00:00Z`).toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'})}</time></span><span>By <a href="/about/" rel="author">${esc(article.author)}</a></span><span>${article.file.startsWith('07-') ? 'Comparison guide' : 'Evidence-aware guide'}</span></div></div><img class="article-cover" src="${cover}" width="400" height="220" alt="" loading="eager"></header>
 <div class="article-layout"><article class="article-body">${rendered.html}</article><aside class="toc" aria-label="On this page"><p>On this page</p><ol>${toc}</ol></aside></div>
 ${articleCta}
 <section class="related" aria-labelledby="related-title"><h2 class="section-heading" id="related-title">Keep reading</h2><div class="related-grid"><a href="/articles/${previous.slug}/"><span>Previous guide</span><strong>${esc(previous.h1)}</strong></a><a href="/articles/${next.slug}/"><span>Next guide</span><strong>${esc(next.h1)}</strong></a></div></section>
-<div class="disclaimer-shell"><p class="medical-disclaimer"><strong>Medical disclaimer:</strong> This article is for education only and is not medical advice, diagnosis, or treatment. Stop if exercise causes pain or worsening symptoms, and consult a qualified healthcare professional for personal guidance. <a href="/medical-disclaimer/">Read the full disclaimer.</a></p></div></main>${footer()}</body></html>`;
+<div class="disclaimer-shell"><p class="medical-disclaimer"><strong>Medical disclaimer:</strong> This article is for education only and is not medical advice, diagnosis, or treatment. Stop if exercise causes pain or worsening symptoms, and consult a qualified healthcare professional for personal guidance. <a href="/medical-disclaimer/">Read the full disclaimer.</a></p></div></main>${footer()}${stickyDownload(article.slug)}</body></html>`;
   const outputDir = path.join(articlesDir, article.slug);
   await mkdir(outputDir, { recursive: true });
-  await writeFile(path.join(outputDir, 'index.html'), html, 'utf8');
+  await writeFile(path.join(outputDir, 'index.html'), tagAppStoreLinks(html, article.slug), 'utf8');
 }
 
 // Article hub: category chips + grid of cards with cover art, filterable client-side with no JS
@@ -279,7 +295,7 @@ const indexDescription = 'Evidence-aware guides to pelvic floor training, bladde
 const collectionLd = `<script type="application/ld+json">${JSON.stringify({ '@context':'https://schema.org','@type':'CollectionPage',name:'Pelvic Floor Training Guides',description:indexDescription,url:`${site}/articles/`,hasPart:articles.map((a)=>({'@type':'Article',headline:a.h1,url:a.canonical})) }).replace(/</g,'\\u003c')}</script>`;
 const filterScript = `<script>(function(){var chips=document.querySelectorAll('.chip'),cards=document.querySelectorAll('.article-card');function apply(f){chips.forEach(function(c){c.classList.toggle('is-active',c.dataset.filter===f)});cards.forEach(function(c){c.hidden=f!=='all'&&c.dataset.category!==f})}chips.forEach(function(c){c.addEventListener('click',function(){apply(c.dataset.filter);history.replaceState(null,'',c.dataset.filter==='all'?location.pathname:'#'+c.dataset.filter)})});var initial=(location.hash||'').replace('#','');apply(initial&&document.getElementById(initial)?initial:'all')})();</script>`;
 const indexHtml = `${documentHead({ title: 'Pelvic Floor and Sexual Health Guides | Kegel Morse Hero', description: indexDescription, canonical: `${site}/articles/`, jsonLd: collectionLd })}<body>${header('articles')}<main id="main"><section class="blog-hero"><div class="hero-inner"><p class="eyebrow">The signal journal</p><h1>Clear guidance for a stronger routine.</h1><p class="lede">Practical, evidence-aware articles about pelvic floor, bladder, and sexual health—without inflated promises or awkward jargon.</p><div class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div></section><section class="blog-shell" aria-labelledby="guides"><h2 class="section-heading" id="guides">All guides</h2><div class="chip-row" role="tablist" aria-label="Filter articles by category">${chips}</div><div class="article-grid">${cards}</div></section></main>${footer()}${filterScript}</body></html>`;
-await writeFile(path.join(articlesDir, 'index.html'), indexHtml, 'utf8');
+await writeFile(path.join(articlesDir, 'index.html'), tagAppStoreLinks(indexHtml, ctForPath('/articles/')), 'utf8');
 
 // Legacy /blog/* pages 301-redirect (via meta refresh + canonical, since this is a static host)
 // to their new /articles/* home, and /blog/ itself redirects to the new hub.
@@ -369,7 +385,7 @@ const homeHtml = `${documentHead({
 </section>
 <section class="cta-banner"><div class="cta-banner-inner"><h2>Download Kegel Morse Hero — on iPhone and Android</h2><p>Start your first session in seconds. Subscription app; the annual plan includes a free trial.</p><div class="cta-row">${storeButtons('on-cyan')}</div></div></section>
 </main>${footer()}</body></html>`;
-await writeFile(path.join(root, 'index.html'), homeHtml, 'utf8');
+await writeFile(path.join(root, 'index.html'), tagAppStoreLinks(homeHtml, ctForPath('/')), 'utf8');
 
 // --- Features page ---
 const featureFaqs = [
@@ -398,7 +414,7 @@ const featuresHtml = `${documentHead({
 <div class="qa-list">${featureFaqs.map(([h, p]) => `<div class="qa-item"><h2>${esc(h)}</h2><p>${esc(p)}</p></div>`).join('')}</div>
 <div class="center-cta">${storeButtons()}</div>
 </section></main>${footer()}</body></html>`;
-await writeFile(path.join(root, 'features.html'), featuresHtml, 'utf8');
+await writeFile(path.join(root, 'features.html'), tagAppStoreLinks(featuresHtml, ctForPath('/features.html')), 'utf8');
 
 // --- How to use page ---
 const steps = [
@@ -422,7 +438,7 @@ const howToHtml = `${documentHead({
 <div class="tips-box"><h2>Tips for effective training</h2><ul><li>Train consistently. Many people aim for 2 to 3 short sessions per day; regular practice matters more than long sessions.</li><li>Quality beats force: a gentle lift you can control is better than a maximum squeeze.</li><li>Relaxing fully between signals is part of the exercise, not a break from it.</li><li>Breathe normally. Never hold your breath or push down.</li><li>Use haptic feedback and Zen Mode for discreet, eyes-free guidance.</li><li>Start with short tracks at 1x speed and move to longer tracks, faster speeds and standing positions gradually.</li><li>Stop and get checked by a doctor or pelvic floor physiotherapist if you feel pain, find it harder to pass urine, or symptoms get worse.</li></ul></div>
 <div class="center-cta">${storeButtons()}</div>
 </section></main>${footer()}</body></html>`;
-await writeFile(path.join(root, 'how-to-use.html'), howToHtml, 'utf8');
+await writeFile(path.join(root, 'how-to-use.html'), tagAppStoreLinks(howToHtml, ctForPath('/how-to-use.html')), 'utf8');
 
 // --- FAQ page ---
 const faqs = [
@@ -455,7 +471,7 @@ const faqHtml = `${documentHead({
 <div class="qa-list">${faqs.map(([q, a]) => `<div class="qa-item"><h2>${esc(q)}</h2><p>${esc(a)}</p></div>`).join('')}</div>
 <div class="center-cta">${storeButtons()}</div>
 </section></main>${footer()}</body></html>`;
-await writeFile(path.join(root, 'faq.html'), faqHtml, 'utf8');
+await writeFile(path.join(root, 'faq.html'), tagAppStoreLinks(faqHtml, ctForPath('/faq.html')), 'utf8');
 
 // --- Privacy page ---
 const privacySections = [
@@ -475,7 +491,7 @@ const privacyHtml = `${documentHead({
 <main id="main" class="content-page"><p class="eyebrow">Kegel Morse Hero</p><h1>Privacy Policy</h1><p class="lede">Last updated: April 17, 2026</p>
 ${privacySections.map(([h, p]) => `<section><h2>${esc(h)}</h2><p>${h === 'Contact' ? p : esc(p)}</p></section>`).join('')}
 </main>${footer()}</body></html>`;
-await writeFile(path.join(root, 'privacy.html'), privacyHtml, 'utf8');
+await writeFile(path.join(root, 'privacy.html'), tagAppStoreLinks(privacyHtml, ctForPath('/privacy.html')), 'utf8');
 
 const trustPages = [
   {
@@ -503,14 +519,14 @@ for (const page of trustPages) {
   const html = `${documentHead({ title: `${page.title} | Kegel Morse Hero`, description: page.description, canonical })}<body>${header('other')}<main id="main" class="trust-page"><p class="eyebrow">Kegel Morse Hero</p><h1>${page.title}</h1>${page.content}<p class="article-meta">Last updated <time datetime="${(page.updated || ['2026-08-04'])[0]}">${(page.updated || [0, 'August 4, 2026'])[1]}</time></p></main>${footer()}</body></html>`;
   const outputDir = path.join(root, page.slug);
   await mkdir(outputDir, { recursive: true });
-  await writeFile(path.join(outputDir, 'index.html'), html, 'utf8');
+  await writeFile(path.join(outputDir, 'index.html'), tagAppStoreLinks(html, ctForPath(`/${page.slug}/`)), 'utf8');
 }
 
 // --- Languages hub (crawlable list of every language version) ---
 const langItems = Object.entries(LANGS).map(([l, v]) => `<li><a href="/${l}/" hreflang="${l}" lang="${l}"><strong>${v.name}</strong></a> — <a href="/${l}/articles/" hreflang="${l}" lang="${l}">/${l}/articles/</a></li>`).join('');
 const languagesHtml = `${documentHead({ title: 'Languages | Kegel Morse Hero', description: 'Kegel Morse Hero in your language: Russian, Polish, German, Spanish, French and Ukrainian versions of the site and articles.', canonical: `${site}/languages/`, noindex: true })}<body>${header('other')}<main id="main" class="trust-page"><p class="eyebrow">Kegel Morse Hero</p><h1>Languages</h1><p>The site and the main guides are available in several languages. English is the original version.</p><ul>${langItems}</ul><p><a href="/">English</a> · <a href="/articles/">English articles</a></p></main>${footer()}</body></html>`;
 await mkdir(path.join(root, 'languages'), { recursive: true });
-await writeFile(path.join(root, 'languages', 'index.html'), languagesHtml, 'utf8');
+await writeFile(path.join(root, 'languages', 'index.html'), tagAppStoreLinks(languagesHtml, ctForPath('/languages/')), 'utf8');
 
 // Hub lastmod = newest child page (a hub changes whenever one of its guides is added or re-reviewed).
 const HUB_LASTMOD = articles.reduce((max, a) => (a.last_reviewed > max ? a.last_reviewed : max), '2026-01-01');
