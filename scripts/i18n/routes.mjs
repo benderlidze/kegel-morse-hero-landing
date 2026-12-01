@@ -3,6 +3,7 @@
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isPublished } from '../lib/publish.mjs';
 import { data as workoutsData, PUBLISH as WORKOUTS_PUBLISHED, loadTr as loadWorkoutsTr, programPath, exercisePath, hubPath } from '../lib/workouts-data.mjs';
 
 export const site = 'https://kegelmorsehero.com';
@@ -42,10 +43,11 @@ const frontMatter = (file) => {
 };
 
 // English source articles in order (content/articles/NN-*.md).
+// Only articles that are already published (publish_date <= today, see lib/publish.mjs); scheduled ones are not built yet.
 export const EN_ARTICLES = readdirSync(path.join(root, 'content', 'articles')).filter((f) => /^\d{2}-.*\.md$/.test(f)).sort().map((file) => {
   const data = frontMatter(path.join(root, 'content', 'articles', file));
   return { ...data, file, slug: data.slug.replace(/^\/articles\//, '').replace(/\/$/, '') };
-});
+}).filter(isPublished);
 
 // Translated markdown articles: content/i18n/<lang>/*.md with front matter "en: <english slug>" and "slug: <localized slug>".
 export const MD_TRANSLATIONS = {}; // enSlug -> { lang: { slug, file } }

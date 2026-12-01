@@ -6,6 +6,8 @@ import { homeGraph } from './lib/schema.mjs';
 import { articleCtaMarkup } from './lib/markdown.mjs';
 import { seoTitle, seoDesc, breadcrumbLd, crumbName } from './lib/seo.mjs';
 import { gitDates } from './lib/gitdates.mjs';
+import { TODAY, isPublished, unlinkUnpublished } from './lib/publish.mjs';
+import { existsSync } from 'node:fs';
 import { tagAppStoreLinks, withCampaign, ctForPath } from './lib/appstore.mjs';
 const SMART_BANNER = '<meta name="apple-itunes-app" content="app-id=6761460873">';
 
@@ -74,7 +76,7 @@ function parseFrontMatter(source) {
 
 function inline(source) {
   const tokens = [];
-  let value = source.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, href) => {
+  let value = unlinkUnpublished(source, unpublishedSlugs).replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, href) => {
     let url = href;
     if (/apps\.apple\.com\/.+id6761460873/.test(url)) url = appStore;
     if (url.startsWith(site)) url = url.slice(site.length) || '/';
@@ -234,14 +236,23 @@ await mkdir(articlesDir, { recursive: true });
 
 const files = (await readdir(contentDir)).filter((file) => /^\d{2}-.*\.md$/.test(file)).sort();
 const articles = [];
+// Date gate (scripts/lib/publish.mjs): articles whose publish_date is still in the future are not built at all.
+// Links to them from published articles are rendered as plain text (see inline()).
+const unpublishedSlugs = new Set();
 for (const file of files) {
   const source = await readFile(path.join(contentDir, file), 'utf8');
   const parsed = parseFrontMatter(source);
   const slug = parsed.data.slug.replace(/^\/articles\//, '').replace(/\/$/, '');
+  if (!isPublished(parsed.data)) { unpublishedSlugs.add(slug); continue; }
   const h1 = parsed.body.match(/^#\s+(.+)$/m)?.[1] || parsed.data.title;
   const categoryId = CATEGORIES[parsed.data.category_slug] ? parsed.data.category_slug : 'technique';
-  articles.push({ ...parsed.data, slug, h1, body: parsed.body, file, categoryId });
+  // No cover file yet -> drop cover_image so the generated SVG cover (and the default og:image) is used instead of a broken <img>.
+  const cover_image = parsed.data.cover_image && existsSync(path.join(root, 'assets', 'articles', parsed.data.cover_image)) ? parsed.data.cover_image : '';
+  // Sitemap lastmod: a freshly published article counts as changed on its publish date (so `indexnow --since` finds it).
+  const lastmod = parsed.data.publish_date > parsed.data.last_reviewed ? parsed.data.publish_date : parsed.data.last_reviewed;
+  articles.push({ ...parsed.data, cover_image, lastmod, slug, h1, body: parsed.body, file, categoryId });
 }
+console.log(`Publication date ${TODAY}: ${articles.length} articles built, ${unpublishedSlugs.size} scheduled for later.`);
 
 const categoryIds = [...new Set(articles.map((a) => a.categoryId))];
 
@@ -529,7 +540,7 @@ await mkdir(path.join(root, 'languages'), { recursive: true });
 await writeFile(path.join(root, 'languages', 'index.html'), tagAppStoreLinks(languagesHtml, ctForPath('/languages/')), 'utf8');
 
 // Hub lastmod = newest child page (a hub changes whenever one of its guides is added or re-reviewed).
-const HUB_LASTMOD = articles.reduce((max, a) => (a.last_reviewed > max ? a.last_reviewed : max), '2026-01-01');
+const HUB_LASTMOD = articles.reduce((max, a) => ((a.lastmod || a.last_reviewed) > max ? (a.lastmod || a.last_reviewed) : max), '2026-01-01');
 // llms.txt / llms-full.txt are not pages: they are intentionally NOT listed in the sitemap.
 const staticUrls = [
   ['/', '1.0', 'weekly', SITE_UPDATED], ['/features.html', '.8', 'monthly', SITE_UPDATED], ['/how-to-use.html', '.8', 'monthly', SITE_UPDATED], ['/faq.html', '.7', 'monthly', SITE_UPDATED], ['/privacy.html', '.4', 'yearly', '2026-07-09'],
@@ -547,7 +558,7 @@ const ruUrls = localizedPaths().map((p) => [p, /\/articles\/.+\//.test(p) ? '.8'
 // /workouts/ pages: scripts/build-workouts.mjs writes content/workouts/urls.json (empty unless "publish": true)
 let workoutUrls = [];
 try { workoutUrls = JSON.parse(await readFile(path.join(root, 'content', 'workouts', 'urls.json'), 'utf8')); } catch {}
-const sitemapEntries = [...staticUrls, ...workoutUrls, ...articles.map((article) => [`/articles/${article.slug}/`, '.8', 'monthly', article.last_reviewed]), ...ruUrls];
+const sitemapEntries = [...staticUrls, ...workoutUrls, ...articles.map((article) => [`/articles/${article.slug}/`, '.8', 'monthly', article.lastmod || article.last_reviewed]), ...ruUrls];
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapEntries.map(([url, priority, frequency, modified]) => `  <url><loc>${site}${url}</loc><lastmod>${modified}</lastmod><changefreq>${frequency}</changefreq><priority>${priority}</priority></url>`).join('\n')}\n</urlset>\n`;
 
 // --- Keep llms.txt / llms-full.txt in sync with the current article set for AI crawlers ---
@@ -568,7 +579,7 @@ for (const file of ['llms.txt', 'llms-full.txt']) {
   }
   // llms-full.txt: full Markdown text of every English guide, so AI assistants can quote them without crawling 41 pages.
   if (text.includes('<!-- fulltext:start -->')) {
-    const fullText = articles.map((a) => `## ${a.h1}\nURL: ${a.canonical}\nLast reviewed: ${a.last_reviewed}\n\n${a.body.replace(/^#\s+.+\n+/m, '').trim()}`).join('\n\n---\n\n');
+    const fullText = articles.map((a) => `## ${a.h1}\nURL: ${a.canonical}\nLast reviewed: ${a.last_reviewed}\n\n${unlinkUnpublished(a.body, unpublishedSlugs).replace(/^#\s+.+\n+/m, '').trim()}`).join('\n\n---\n\n');
     text = text.replace(/<!-- fulltext:start -->[\s\S]*<!-- fulltext:end -->/, () => `<!-- fulltext:start -->\n${fullText}\n<!-- fulltext:end -->`);
   }
   await writeFile(filePath, text, 'utf8');

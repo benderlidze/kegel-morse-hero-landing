@@ -1,11 +1,27 @@
 import { readFile, readdir, access } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isPublished, TODAY } from './lib/publish.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const contentDir = path.join(root, 'content', 'articles');
 const errors = [];
-const files = (await readdir(contentDir)).filter((file) => /^\d{2}-.*\.md$/.test(file)).sort();
+const allFiles = (await readdir(contentDir)).filter((file) => /^\d{2}-.*\.md$/.test(file)).sort();
+// Date gate (scripts/lib/publish.mjs): scheduled articles must NOT exist in the build output; the rest are validated as usual.
+const files = [];
+const scheduled = [];
+for (const file of allFiles) {
+  const markdown = await readFile(path.join(contentDir, file), 'utf8');
+  const data = { publish_date: markdown.match(/^publish_date:\s*["']?([^"'\r\n]+)/m)?.[1] };
+  (isPublished(data) ? files : scheduled).push(file);
+}
+for (const file of scheduled) {
+  const markdown = await readFile(path.join(contentDir, file), 'utf8');
+  const slug = markdown.match(/^slug:\s*["']?\/articles\/([^"'\r\n]+)/m)?.[1]?.replace(/\/$/, '');
+  for (const dir of ['articles', 'blog']) {
+    try { await access(path.join(root, dir, slug, 'index.html')); errors.push(`${file}: scheduled for later but /${dir}/${slug}/ was built`); } catch {}
+  }
+}
 
 const resolveInternal = (href) => {
   const clean = href.split('#')[0].split('?')[0];
@@ -64,10 +80,16 @@ for (const file of files) {
 }
 
 const sitemap = await readFile(path.join(root, 'sitemap.xml'), 'utf8');
+const llmsText = (await readFile(path.join(root, 'llms.txt'), 'utf8')) + (await readFile(path.join(root, 'llms-full.txt'), 'utf8'));
 for (const file of files) {
   const markdown = await readFile(path.join(contentDir, file), 'utf8');
   const canonical = markdown.match(/^canonical:\s*["']?([^"'\r\n]+)/m)?.[1];
   if (!sitemap.includes(`<loc>${canonical}</loc>`)) errors.push(`${file}: absent from sitemap`);
+}
+
+for (const file of scheduled) {
+  const canonical = (await readFile(path.join(contentDir, file), 'utf8')).match(/^canonical:\s*["']?([^"'\r\n]+)/m)?.[1];
+  if (canonical && (sitemap.includes(canonical) || llmsText.includes(canonical))) errors.push(`${file}: scheduled for later but listed in sitemap.xml or llms.txt`);
 }
 
 try {
@@ -83,5 +105,6 @@ if (errors.length) {
   console.error(errors.join('\n'));
   process.exitCode = 1;
 } else {
+  console.log(`Publication date ${TODAY}: ${scheduled.length} scheduled articles correctly absent.`);
   console.log(`Validated ${files.length} article pages: metadata, categories, headings, sources, disclaimers, internal links, legacy redirects, sitemap, and JSON-LD.`);
 }
