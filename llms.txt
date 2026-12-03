@@ -2,7 +2,7 @@
 
 > Kegel Morse Hero is a Kegel / pelvic floor trainer app for iPhone and Android, made for men (also used by women). You squeeze and relax to Morse code rhythms while a ring animation and haptic cues keep time. No account, no ads, no tracking, works offline. Published by KMH Apps (Sergei Prostokishyn).
 
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 ## Key facts
 - Platforms: iPhone (iOS 17.2+) and Android
