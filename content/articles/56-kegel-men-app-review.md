@@ -143,7 +143,7 @@ About 4.6 stars from roughly 10,000 US ratings at the time of checking. Ratings 
 
 ### Does Kegel Men help with erectile dysfunction or premature ejaculation?
 
-Studies show pelvic floor training helped many men in trials: Dorey 2005 for erectile dysfunction and Pastore 2014 for premature ejaculation. Those used supervised programs, and no app can promise the same result. See [Kegels for Erectile Dysfunction](/articles/kegels-erectile-dysfunction/) and [Do Kegels Help Premature Ejaculation?](/articles/do-kegels-help-premature-ejaculation/).
+Studies show pelvic floor training helped many men in trials: Dorey 2004 for erectile dysfunction and Pastore 2014 for premature ejaculation. Those used supervised programs, and no app can promise the same result. See [Kegels for Erectile Dysfunction](/articles/kegels-erectile-dysfunction/) and [Do Kegels Help Premature Ejaculation?](/articles/do-kegels-help-premature-ejaculation/).
 
 ### Can I cancel Kegel Men through Apple?
 

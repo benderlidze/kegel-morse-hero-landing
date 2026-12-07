@@ -107,7 +107,7 @@ Cons:
 
 ## What About ED, Premature Ejaculation and Lasting Longer?
 
-Many people compare these apps because of those goals. Studies show that supervised pelvic floor training helped many men in two trials: Dorey 2005 for erectile dysfunction and Pastore 2014 for lifelong premature ejaculation. Those programs were built and supervised by clinicians over weeks to months.
+Many people compare these apps because of those goals. Studies show that supervised pelvic floor training helped many men in two trials: Dorey 2004 for erectile dysfunction and Pastore 2014 for lifelong premature ejaculation. Those programs were built and supervised by clinicians over weeks to months.
 
 An app can help you follow a routine consistently, which is the part most people fail at. It cannot diagnose the cause of your symptoms or guarantee an outcome, and that applies to both apps here. Read [Kegels for Erectile Dysfunction](/articles/kegels-erectile-dysfunction/), [Do Kegels Help Premature Ejaculation?](/articles/do-kegels-help-premature-ejaculation/) and [Kegel Exercises to Last Longer in Bed](/articles/kegel-exercises-to-last-longer-in-bed/) for what the evidence does and does not show.
 
