@@ -125,7 +125,7 @@ It is probably not worth it if you:
 | Privacy label | Lists purchases, identifiers and usage data among tracking data | Listing says no data collected |
 | Best for | A broad, guided men's wellness routine | A private, rhythm-based Kegel timer |
 
-Kegel Morse Hero is our app, so weigh that comparison with care. For a side-by-side with a different competitor, see [Kegel Morse Hero vs Dr. Kegel](/articles/kegel-morse-hero-vs-dr-kegel/). For the wider market, read [Best Kegel Apps for Men in 2026](/articles/best-kegel-apps-for-men/).
+Kegel Morse Hero is our app, so weigh that comparison with care. For a side-by-side with a different competitor, see [Kegel Morse Hero vs Dr. Kegel](/articles/kegel-morse-hero-vs-dr-kegel/). For the wider market, read [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/).
 
 ## Frequently Asked Questions
 

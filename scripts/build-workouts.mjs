@@ -170,6 +170,9 @@ ${jsonLd}${breadcrumbLd([[C.home, `${site}${homeHref}`], [T.navWorkouts, `${site
     ].filter(Boolean).join('\n');
   };
 
+  // Optional "exercise + Kegel" block near the top of an exercise page (guide.combo: { h2, intro, steps[], note, cta }).
+  const comboHtml = (c) => (c ? `<section class="wk-how wk-combo"><h2>${esc(c.h2)}</h2><p>${esc(c.intro)}</p><ol class="wk-cues">${c.steps.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>${c.note ? `<p class="wk-tip">${esc(c.note)}</p>` : ''}<p>${esc(c.cta)}</p>${C.store}</section>` : '');
+
   function programPage(p0) {
     const p = prog(p0), ch = p0.character, path_ = programPath(lang, p0.slug), enPath = programPath('en', p0.slug);
     const items = p0.items.map((id) => [id, ex(id)]);
@@ -222,7 +225,7 @@ ${safety}
     const e = ex(id), path_ = exercisePath(lang, id), enPath = exercisePath('en', id);
     const g = loadGuide(lang, id);
     const short = lang === 'en' ? `${e.short.charAt(0).toLowerCase()}${e.short.slice(1)}` : e.short;
-    const title = fill(T.exerciseTitle, { name: e.name });
+    const title = g?.title || fill(T.exerciseTitle, { name: e.name }); // optional per-guide SEO title (guide.title)
     const description = g?.description || fill(T.exerciseDesc, { name: e.name, short });
     const ldJson = (obj) => `<script type="application/ld+json">${JSON.stringify(obj).replace(/</g, '\\u003c')}</script>`;
     const jsonLd = ldJson({
@@ -236,10 +239,10 @@ ${safety}
     return `${head({ title: `${title} | Kegel Morse Hero`, description, path: path_, enPath, jsonLd, crumb: e.name, image: src(id, 'anatomy') })}<body>${hdr(enPath)}
 ${crumbs(e.name)}
 <main id="main" class="wk">
-<header class="wk-hero"><p class="eyebrow">${esc(fill(T.exerciseEyebrow, { reps: e.reps }))}</p><h1>${esc(fill(T.exerciseH1, { name: e.name }))}</h1><p class="lede">${esc(e.short)}.</p></header>
+<header class="wk-hero"><p class="eyebrow">${esc(fill(T.exerciseEyebrow, { reps: e.reps }))}</p><h1>${esc(g?.h1 || fill(T.exerciseH1, { name: e.name }))}</h1><p class="lede">${esc(e.short)}.</p></header>
 <figure class="wk-figure big">${img(id, e, 'anatomy', false)}${e.single ? '' : `<figcaption><span>${esc(T.start)}</span><span>${esc(T.finish)}</span></figcaption>`}</figure>
 ${works(e)}
-${g?.intro ? `<p class="wk-guide-intro">${esc(g.intro)}</p>` : ''}
+${g?.intro ? `<p class="wk-guide-intro">${esc(g.intro)}</p>` : ''}${comboHtml(g?.combo)}
 <section class="wk-how"><h2>${esc(T.howToDo)}</h2><ol class="wk-cues">${e.cues.map((c) => `<li>${esc(c)}</li>`).join('')}</ol><p class="wk-slide-reps">${esc(e.reps)}</p>
 ${g?.mistakes?.length ? '' : mistake(e)}
 ${tip(e)}</section>
@@ -282,8 +285,9 @@ for (const l of langs) total += await buildLang(l);
 
 // URL list for the sitemap (build-blog.mjs reads it; localized URLs come from scripts/i18n/routes.mjs)
 const enUrl = (id) => exercisePath('en', id);
+// guide.updated (content/workouts/guides/en/<id>.json) = per-page lastmod, else data.updated
 const sitemapUrls = PUBLISH ? [['/workouts/', '.8', 'weekly', data.updated],
   ...data.programs.map((p) => [programPath('en', p.slug), '.7', 'monthly', data.updated]),
-  ...Object.keys(data.exercises).map((id) => [enUrl(id), '.6', 'monthly', data.updated])] : [];
+  ...Object.keys(data.exercises).map((id) => [enUrl(id), '.6', 'monthly', loadGuide('en', id)?.updated || data.updated])] : [];
 await writeFile(path.join(root, 'content', 'workouts', 'urls.json'), JSON.stringify(sitemapUrls) + '\n', 'utf8');
 console.log(`Built /workouts/: ${total} pages in ${langs.join(', ')}${PUBLISH ? '' : ' (noindex prototype, not in sitemap)'}.`);

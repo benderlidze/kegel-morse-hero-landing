@@ -58,7 +58,7 @@ Kegel Morse Hero fits you if:
 - You would rather pay once than renew, since a lifetime purchase exists.
 - You want to build your own sessions: any word or short phrase becomes a custom Morse track.
 
-It is a poor fit if you want a program that adapts for you, progress graphs, educational stories, biofeedback or clinical supervision. For those, see [Best Kegel Apps for Men in 2026](/articles/best-kegel-apps-for-men/).
+It is a poor fit if you want a program that adapts for you, progress graphs, educational stories, biofeedback or clinical supervision. For those, see [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/).
 
 ## Who Is Dr. Kegel Better For?
 
@@ -117,7 +117,7 @@ An app can help you follow a routine consistently, which is the part most people
 2. Do you want a simple rhythm trainer you control yourself? Pick Kegel Morse Hero.
 3. Do you hate subscriptions? Check whether a one-time purchase fits you: Kegel Morse Hero has a lifetime option, and Dr. Kegel's listing shows none.
 4. Do you care most about privacy labels? Compare both labels on the store page before installing.
-5. Still unsure? Look at other options in [Best Kegel Apps for Men in 2026](/articles/best-kegel-apps-for-men/).
+5. Still unsure? Look at other options in [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/).
 
 ## Frequently Asked Questions
 
