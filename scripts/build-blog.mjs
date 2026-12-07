@@ -367,7 +367,7 @@ const homeHtml = `${documentHead({
   title: 'Kegel Morse Hero: Kegel Trainer App for Men (iPhone)',
   description: 'Kegel Morse Hero is a Kegel trainer app for men on iPhone and Android. Squeeze and relax to Morse code rhythms with haptic cues. No account, no ads.',
   canonical: `${site}/`,
-  extraMeta: '<meta name="apple-itunes-app" content="app-id=6761460873">',
+  extraMeta: '<meta name="apple-itunes-app" content="app-id=6761460873"><meta name="p:domain_verify" content="7c68af9607497cec6004fb102ba41649"/>',
   jsonLd: homeJsonLd
 })}<body>${header('home')}
 <main id="main">
