@@ -1,15 +1,21 @@
 ---
 en: dr-kegel-app-review
-meta_title: "Dr.-Kegel-App im Test: Lohnt sich das Abo?"
-meta_description: "Unabhängiger Blick auf Funktionen, aktuelle Abo-Preise, Datenschutz-Label, Stärken und Grenzen von Dr. Kegel, bevor du 2026 bezahlst."
+meta_title: "Dr.-Kegel-App im Test: Kosten & seriös? (2026)"
+meta_description: "Ist Dr. Kegel seriös? Eine echte, gut bewertete App, aber alle Funktionen kosten Abo: ab 4,99 $/Woche. Preise, Vor- und Nachteile, Alternativen."
 slug: dr-kegel-app-test
 ---
 
-# Dr.-Kegel-App im Test: Lohnt sich das Abo?
+# Dr.-Kegel-App im Test: Seriös und sein Geld wert?
+
+> **Kurz gesagt (Stand Dezember 2026):** Dr. Kegel ist eine echte, etablierte App, aber ein Abo-Produkt: Laut US-App-Store-Eintrag erfordern alle Funktionen ein aktives Abo.
+> **Preis:** Der US-Eintrag zeigt 4,99 $ pro Woche, 9,99 $ für eine Woche mit 7-tägiger Testphase, 12,99 $ oder 19,99 $ pro Monat, 29,99 $ für 3 Monate und Jahresangebote von 29,99 $ bis 59,99 $. Preise laut App Store am 7. Dezember 2026; maßgeblich ist der Preis im Kaufdialog.
+> **Ist sie seriös?** Ja, in dem Sinn, dass sie eine funktionierende, breit genutzte App ist: rund 48.000 US-Bewertungen mit 4,8 Sternen. Bewertungen sind kein medizinischer Beleg, und die Aussage „84 % berichteten Verbesserungen“ stammt aus einer Umfrage des Anbieters, nicht aus einer unabhängigen Studie.
+> **Für wen sie passt:** Wer ein geführtes, schrittweises Männergesundheitsprogramm mit Zusatzinhalten möchte und wiederkehrende Zahlungen akzeptiert. **Für wen weniger:** Wer nur einen Kegel-Timer braucht oder einen Einmalkauf bevorzugt.
+> **Alternative:** [Kegel Morse Hero](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873) (unsere App) ist ein kleiner, fokussierter Trainer, der Anspannen und Entspannen mit Morse-Rhythmen und Haptik taktet, ohne Konto und ohne Werbung. Auch sie ist kostenpflichtig (Abo: wöchentlich, monatlich, jährlich mit Testphase, oder einmaliger Lifetime-Kauf). Schau dir deshalb zuerst den [direkten Vergleich](/articles/kegel-morse-hero-vs-dr-kegel/) an.
 
 > **Fazit:** Dr. Kegel kann sich lohnen, wenn du ein ausgefeiltes, breit angelegtes Wellness-Programm für Männer suchst und die zusätzlichen Inhalte auch nutzt. Schwer zu rechtfertigen ist es, wenn du nur einen Kegel-Timer brauchst, eine fachlich eingestellte Routine möchtest oder wiederkehrende Zahlungen nicht magst. Laut dem offiziellen Eintrag erfordern alle Funktionen ein aktives Abo.
 
-> **Hinweis zum Wettbewerb:** Dieser Test wird vom Entwickler von Kegel Morse Hero veröffentlicht, einer konkurrierenden App. Damit sich der Vergleich nachprüfen lässt, stammen die Tatsachenangaben und Preise unten aus dem offiziellen US-App-Store-Eintrag von Dr. Kegel, geprüft am 28. Oktober 2026. Das kostenpflichtige Programm haben wir für diesen Test nicht installiert.
+> **Hinweis zum Wettbewerb:** Dieser Test wird vom Entwickler von Kegel Morse Hero veröffentlicht, einer konkurrierenden App. Damit sich der Vergleich nachprüfen lässt, stammen die Tatsachenangaben und Preise unten aus dem offiziellen US-App-Store-Eintrag von Dr. Kegel, geprüft am 28. Oktober und erneut am 7. Dezember 2026. Das kostenpflichtige Programm haben wir für diesen Test nicht installiert.
 
 Dr. Kegel ist mehr als ein Kontraktions-Timer. Die App verbindet einen fortschreitenden Beckenbodenplan mit Leistenübungen, Fortschrittsmessung, Material zum mentalen Wohlbefinden, täglichen Alltagsaufgaben und einer Bibliothek mit kurzen Wissensbeiträgen.
 
@@ -58,7 +64,7 @@ Wer Fortschrittsgrafiken, Challenges, Wissensinhalte und allgemeine Wellness-Inh
 
 ### Sie hat viel öffentliche Erfahrung vorzuweisen
 
-Der US-App-Store zeigt derzeit rund 47.000 Bewertungen und einen Durchschnitt von 4,8 Sternen. Eine Bewertung kann keine medizinische Wirksamkeit belegen, zeigt aber, dass das Produkt in großem Umfang genutzt und beurteilt wurde.
+Der US-App-Store zeigt derzeit rund 48.000 Bewertungen und einen Durchschnitt von 4,8 Sternen. Eine Bewertung kann keine medizinische Wirksamkeit belegen, zeigt aber, dass das Produkt in großem Umfang genutzt und beurteilt wurde.
 
 ## Was du vor dem Abschluss bedenken solltest
 
@@ -110,7 +116,7 @@ Sie lohnt sich wahrscheinlich nicht, wenn du:
 | Abo erforderlich | Ja, laut Eintrag | Je nach App |
 | Am besten für | Ein breites Tagesprogramm | Timing einer bekannten Routine |
 
-Wenn du vor allem wiederkehrende Gebühren vermeiden willst, lies [Beste kostenlose Kegel-Apps für Männer ohne Abo](/articles/best-free-kegel-app-for-men-no-subscription/). Für den größeren Markt empfehlen wir [Die besten Kegel-Apps für Männer 2026](/articles/best-kegel-apps-for-men/).
+Wenn du vor allem wiederkehrende Gebühren vermeiden willst, lies [Beste kostenlose Kegel-Apps für Männer ohne Abo](/articles/best-free-kegel-app-for-men-no-subscription/). Für den größeren Markt empfehlen wir [Die besten Kegel-Apps für Männer 2027](/articles/best-kegel-apps-for-men/).
 
 ## Häufige Fragen
 

@@ -68,15 +68,14 @@ export const ORG_SAME_AS = [
   'https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873',
   'https://play.google.com/store/apps/details?id=com.serhii.KegelMorseHero',
   'https://www.tiktok.com/@kegelmorsehero',
-  'https://www.threads.net/@kegel_morse_hero_app',
-  'https://x.com/SergiuszBuilds',
+  'https://www.threads.com/@kegel_morse_hero_app',
   'https://bsky.app/profile/kegelmorsehero.com',
   'https://kegelmorsehero.tumblr.com/'
 ]; // no YouTube channel URL is known yet: add it here when the channel exists (never a placeholder)
 // The publisher is the studio "KMH Apps" (visible in the footer as "© 2026 KMH Apps" and on /about/); the product keeps the name Kegel Morse Hero.
 export const STUDIO_NAME = 'KMH Apps';
 export const ORG_NODE = { '@type': 'Organization', '@id': ORG_ID, name: STUDIO_NAME, alternateName: 'Kegel Morse Hero', url: `${site}/`, logo: { '@type': 'ImageObject', url: `${site}/assets/logo.png`, width: 300, height: 300 }, founder: { '@id': PERSON_ID }, sameAs: ORG_SAME_AS };
-export const PERSON_NODE = { '@type': 'Person', '@id': PERSON_ID, name: AUTHOR_NAME, url: `${site}/about/`, jobTitle: 'Independent iOS developer', worksFor: { '@id': ORG_ID }, sameAs: ['https://x.com/SergiuszBuilds', 'https://www.threads.net/@sergio_mrpl'] };
+export const PERSON_NODE = { '@type': 'Person', '@id': PERSON_ID, name: AUTHOR_NAME, url: `${site}/about/`, jobTitle: 'Independent iOS developer', worksFor: { '@id': ORG_ID }, sameAs: ['https://x.com/SergiuszBuilds', 'https://www.threads.com/@sergio_mrpl'] };
 
 // Key guides linked from every home page (EN + translations). Home links are the strongest crawl signal we control.
 export const HOME_GUIDES = ['kegel-exercises-to-last-longer-in-bed', 'increase-male-sensitivity', 'reverse-kegels-for-men', 'do-kegels-help-premature-ejaculation', 'kegels-erectile-dysfunction', 'kegels-after-prostate-surgery', 'dribbling-after-peeing-men', 'how-many-kegels-a-day-for-men', 'best-kegel-apps-for-men', 'am-i-doing-kegels-wrong'];
