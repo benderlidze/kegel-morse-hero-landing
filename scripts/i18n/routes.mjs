@@ -74,7 +74,7 @@ export const ORG_SAME_AS = [
 ]; // no YouTube channel URL is known yet: add it here when the channel exists (never a placeholder)
 // The publisher is the studio "KMH Apps" (visible in the footer as "© 2026 KMH Apps" and on /about/); the product keeps the name Kegel Morse Hero.
 export const STUDIO_NAME = 'KMH Apps';
-export const ORG_NODE = { '@type': 'Organization', '@id': ORG_ID, name: STUDIO_NAME, alternateName: 'Kegel Morse Hero', url: `${site}/`, logo: { '@type': 'ImageObject', url: `${site}/assets/logo.png`, width: 300, height: 300 }, founder: { '@id': PERSON_ID }, sameAs: ORG_SAME_AS };
+export const ORG_NODE = { '@type': 'Organization', '@id': ORG_ID, name: 'Kegel Morse Hero', alternateName: [STUDIO_NAME], url: `${site}/`, logo: { '@type': 'ImageObject', url: `${site}/assets/logo.png`, width: 300, height: 300 }, founder: { '@id': PERSON_ID }, sameAs: ORG_SAME_AS };
 export const PERSON_NODE = { '@type': 'Person', '@id': PERSON_ID, name: AUTHOR_NAME, url: `${site}/about/`, jobTitle: 'Independent iOS developer', worksFor: { '@id': ORG_ID }, sameAs: ['https://x.com/SergiuszBuilds', 'https://www.threads.com/@sergio_mrpl'] };
 
 // Key guides linked from every home page (EN + translations). Home links are the strongest crawl signal we control.

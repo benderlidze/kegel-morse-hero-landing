@@ -7,9 +7,9 @@ export default {
     nav: { home: `Startseite`, articles: `Artikel`, features: `Funktionen`, howto: `Anleitung`, faq: `FAQ`, privacy: `Datenschutz`, about: `Über uns`, editorial: `Redaktionelle Richtlinien`, disclaimer: `Medizinischer Hinweis` }
   },
   home: {
-    title: `Kegel-Übungen für Männer: App für iPhone und Android`,
+    title: `Kegel Morse Hero: Kegel-Übungen für Männer (iPhone)`,
     description: `Kegel Morse Hero ist eine Kegel-Trainer-App für Männer auf iPhone und Android. Anspannen und Entspannen im Morsecode-Rhythmus. Kein Konto, keine Werbung.`,
-    eyebrow: `Beckenbodentraining`, h1: `Kegel-Trainer-App für Männer`, h1span: `auf iPhone und Android`,
+    eyebrow: `Beckenbodentraining`, h1: `Kegel Morse Hero`, h1span: `Kegel-Trainer-App für Männer auf iPhone und Android`,
     lede: `Kegel Morse Hero ist eine Kegel-Trainer-App für Männer auf iPhone und Android. Du spannst an und entspannst im Rhythmus des Morsecodes: Punkte sind kurze Kontraktionen, Striche längere Haltephasen, Pausen sind Erholung. Eine Ringanimation und haptische Hinweise geben den Takt vor. Die App funktioniert offline, ohne Konto, Werbung oder Tracking.`,
     rhythm: ``, how: `So funktioniert es`,
     fine: `Erfordert iOS 17.2 oder neuer. Abo-Pläne; aktuelle Preise stehen im Store.`, priv: `Private Einheiten. Kein Konto, keine Werbung, kein Tracking.`,

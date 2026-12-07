@@ -7,9 +7,9 @@ export default {
     nav: { home: `Strona główna`, articles: `Artykuły`, features: `Funkcje`, howto: `Jak korzystać`, faq: `FAQ`, privacy: `Prywatność`, about: `O projekcie`, editorial: `Zasady redakcyjne`, disclaimer: `Zastrzeżenie medyczne` }
   },
   home: {
-    title: `Ćwiczenia Kegla dla mężczyzn: aplikacja na iPhone i Android`,
+    title: `Kegel Morse Hero: ćwiczenia Kegla dla mężczyzn (iPhone)`,
     description: `Kegel Morse Hero to aplikacja do ćwiczeń Kegla dla mężczyzn na iPhone i Android. Napinaj i rozluźniaj w rytmie Morse'a z wibracjami. Bez konta i reklam.`,
-    eyebrow: `Trening mięśni dna miednicy`, h1: `Aplikacja do ćwiczeń Kegla dla mężczyzn`, h1span: `na iPhone i Android`,
+    eyebrow: `Trening mięśni dna miednicy`, h1: `Kegel Morse Hero`, h1span: `Aplikacja do ćwiczeń Kegla dla mężczyzn na iPhone i Android`,
     lede: `Kegel Morse Hero to aplikacja do ćwiczeń Kegla dla mężczyzn na iPhone i Android. Napinasz i rozluźniasz mięśnie w rytmie alfabetu Morse'a: kropki to krótkie skurcze, kreski to dłuższe napięcia, przerwy to odpoczynek. Animowany pierścień i wibracje wyznaczają tempo. Działa offline, bez konta, reklam i śledzenia.`,
     rhythm: ``, how: `Zobacz, jak to działa`,
     fine: `Wymaga iOS 17.2 lub nowszego. Plany subskrypcyjne; aktualne ceny w sklepie.`, priv: `Prywatne sesje. Bez konta, reklam i śledzenia.`,

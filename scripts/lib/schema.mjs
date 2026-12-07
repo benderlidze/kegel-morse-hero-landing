@@ -17,7 +17,7 @@ export function homeGraph({ pagePath = '/', description = EN_APP_DESCRIPTION, la
     '@graph': [
       ORG_NODE,
       PERSON_NODE,
-      { '@type': 'WebSite', '@id': `${site}/#website`, name: 'Kegel Morse Hero', url: `${site}/`, publisher: { '@id': ORG_ID }, inLanguage: ['en', 'ru', 'pl', 'de', 'es', 'fr', 'uk'] },
+      { '@type': 'WebSite', '@id': `${site}/#website`, name: 'Kegel Morse Hero', alternateName: ['Kegel Morse Hero: Pelvic Floor', 'KMH'], url: `${site}/`, publisher: { '@id': ORG_ID }, inLanguage: ['en', 'ru', 'pl', 'de', 'es', 'fr', 'uk'] },
       {
         '@type': 'MobileApplication', '@id': APP_ID, name: 'Kegel Morse Hero', alternateName: 'Kegel Morse Hero: Pelvic Floor',
         description, url: `${site}${pagePath}`, applicationCategory: 'HealthApplication', applicationSubCategory: 'Fitness',

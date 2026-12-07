@@ -7,9 +7,9 @@ export default {
     nav: { home: `Inicio`, articles: `Artículos`, features: `Funciones`, howto: `Cómo usarla`, faq: `Preguntas frecuentes`, privacy: `Privacidad`, about: `Acerca de`, editorial: `Política editorial`, disclaimer: `Aviso médico` }
   },
   home: {
-    title: `Ejercicios de Kegel para hombres: app para iPhone y Android`,
+    title: `Kegel Morse Hero: ejercicios de Kegel para hombres`,
     description: `Kegel Morse Hero es una app de ejercicios de Kegel para hombres en iPhone y Android. Contrae y relaja al ritmo del código Morse. Sin cuenta ni anuncios.`,
-    eyebrow: `Entrenamiento del suelo pélvico`, h1: `App de ejercicios de Kegel para hombres`, h1span: `en iPhone y Android`,
+    eyebrow: `Entrenamiento del suelo pélvico`, h1: `Kegel Morse Hero`, h1span: `App de ejercicios de Kegel para hombres en iPhone y Android`,
     lede: `Kegel Morse Hero es una app de ejercicios de Kegel para hombres en iPhone y Android. Contraes y relajas al ritmo del código Morse: los puntos son contracciones cortas, las rayas son mantenimientos más largos y los silencios son descanso. Una animación de anillo y las señales hápticas marcan el tiempo. Funciona sin conexión, sin cuenta, anuncios ni rastreo.`,
     rhythm: ``, how: `Mira cómo funciona`,
     fine: `Requiere iOS 17.2 o posterior. Planes de suscripción; consulta la tienda para ver los precios actuales.`, priv: `Sesiones privadas. Sin cuenta, sin anuncios y sin rastreo.`,

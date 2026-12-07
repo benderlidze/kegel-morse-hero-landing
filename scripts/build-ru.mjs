@@ -38,7 +38,7 @@ ${hreflangTags(enPath)}
 <meta property="og:type" content="${type}"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Kegel Morse Hero"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${ogImage}"><meta property="og:image:alt" content="Приложение Kegel Morse Hero для тренировки мышц тазового дна">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(description)}"><meta name="twitter:image" content="${ogImage}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/blog/blog.css">
-${jsonLd}${canonical === `${site}/ru/` || jsonLd.includes('BreadcrumbList') ? '' : breadcrumbLd([['Главная', `${site}/ru/`], [crumbName(title), canonical]])}</head>`;
+${jsonLd}${canonical === `${site}/ru/` || jsonLd.includes('BreadcrumbList') ? '' : breadcrumbLd([['Kegel Morse Hero', `${site}/ru/`], [crumbName(title), canonical]])}</head>`;
 }
 
 let currentEn = '/';
@@ -84,11 +84,11 @@ const homeQa = [
 const qa = (items) => `<div class="qa-list">${items.map(([q, a]) => `<div class="qa-item"><h2>${esc(q)}</h2><p>${esc(a)}</p></div>`).join('')}</div>`;
 const homeDescription = 'Kegel Morse Hero — приложение с упражнениями Кегеля для мужчин на iPhone и Android. Сжимайте и расслабляйтесь в ритме азбуки Морзе. Без аккаунта и рекламы.';
 const homeLd = ld(homeGraph({ pagePath: '/ru/', lang: 'ru', description: 'Приложение с упражнениями Кегеля для мужчин на iPhone и Android. Вы сжимаете и расслабляете мышцы в ритме азбуки Морзе, а кольцо-анимация и вибрация задают темп. Без аккаунта, рекламы и отслеживания, работает офлайн. Приложение по подписке с пробным периодом у годового плана.' }));
-await write('ru', `${head({ title: 'Упражнения Кегеля для мужчин: приложение iPhone и Android', description: homeDescription, path: '/ru/', enPath: '/', extraMeta: '<meta name="apple-itunes-app" content="app-id=6761460873">', jsonLd: homeLd })}<body>${header('home', '/')}
+await write('ru', `${head({ title: 'Kegel Morse Hero: упражнения Кегеля для мужчин', description: homeDescription, path: '/ru/', enPath: '/', extraMeta: '<meta name="apple-itunes-app" content="app-id=6761460873">', jsonLd: homeLd })}<body>${header('home', '/')}
 <main id="main">
 <section class="home-hero"><div class="home-hero-inner">
   <div class="home-hero-copy"><p class="eyebrow">Тренировка мышц тазового дна</p>
-  <h1>Тренажёр упражнений Кегеля для мужчин <span>на iPhone и Android</span></h1>
+  <h1>Kegel Morse Hero <span>Тренажёр упражнений Кегеля для мужчин на iPhone и Android</span></h1>
   <p class="lede">Kegel Morse Hero — приложение-тренажёр Кегеля для мужчин на iPhone и Android. Вы сжимаете и расслабляете мышцы в ритме азбуки Морзе: точки — короткие сокращения, тире — более долгие удержания, паузы — отдых. Кольцо-анимация и вибрация задают темп. Работает офлайн, без аккаунта, рекламы и отслеживания.</p>
   <div class="cta-row">${storeButtons()}<a class="home-how-link" href="/ru/how-to-use/">Как это работает</a></div>
   <p class="fine-print">Требуется iOS 17.2 или новее. Подписки; актуальные цены смотрите в магазине.</p>

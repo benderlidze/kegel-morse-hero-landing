@@ -59,7 +59,7 @@ ${hreflangTags(enPath)}
 <meta property="og:type" content="${type}"><meta property="og:locale" content="${meta.og}"><meta property="og:site_name" content="Kegel Morse Hero"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${ogImage}"><meta property="og:image:alt" content="${esc(u.ogAlt)}">${modified ? `<meta property="article:modified_time" content="${modified}">` : ''}
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(description)}"><meta name="twitter:image" content="${ogImage}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/blog/blog.css">
-${jsonLd}${canonical === `${site}${base}/` || jsonLd.includes('BreadcrumbList') ? '' : breadcrumbLd([[u.nav.home, `${site}${base}/`], [crumbName(title), canonical]])}</head>`;
+${jsonLd}${canonical === `${site}${base}/` || jsonLd.includes('BreadcrumbList') ? '' : breadcrumbLd([['Kegel Morse Hero', `${site}${base}/`], [crumbName(title), canonical]])}</head>`;
   };
 
   const wk = WORKOUTS_PUBLISHED && loadWorkoutsTr(code) ? loadWorkoutsTr(code).ui.navWorkouts : null; // /workouts/ section (content/workouts/i18n/<lang>.json)
@@ -124,13 +124,13 @@ ${homeGuideLinks(code, L.article.h1).map((g) => `<p><a href="${g.href}">${esc(g.
   const cover = `${site}/assets/articles/how-many-kegels-a-day-for-men.webp`;
   const articleLd = ld({ '@context': 'https://schema.org', '@graph': [
     { '@type': 'Article', headline: A.h1, description: A.description, mainEntityOfPage: articleUrl, url: articleUrl, datePublished: '2026-10-18', dateModified: '2026-10-18', author: { '@id': PERSON_ID }, publisher: { '@id': ORG_ID }, image: cover, articleSection: A.category, inLanguage: code }, ORG_NODE, PERSON_NODE,
-    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: u.nav.home, item: `${site}${base}/` }, { '@type': 'ListItem', position: 2, name: u.nav.articles, item: `${site}${base}/articles/` }, { '@type': 'ListItem', position: 3, name: A.h1, item: articleUrl }] },
+    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Kegel Morse Hero', item: `${site}${base}/` }, { '@type': 'ListItem', position: 2, name: u.nav.articles, item: `${site}${base}/articles/` }, { '@type': 'ListItem', position: 3, name: A.h1, item: articleUrl }] },
     { '@type': 'FAQPage', inLanguage: code, mainEntity: A.faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }
   ] });
   const faqHtml = A.faqs.map(([q, a], i) => `<h3 id="faq-${i + 1}">${esc(q)}</h3>\n<p>${esc(a)}</p>`).join('\n');
   const body = A.body.replace('{{FAQ}}', faqHtml).split('{{APPSTORE}}').join(appStore).replace(/<p class="article-cta">[\s\S]*?<\/p>/g, articlePromo());
   await write(`${code}/articles/${ARTICLE_SLUGS[code]}`, `${head({ title: A.title, description: A.description, path: articlePath, enPath: EN_ARTICLE, type: 'article', image: cover, modified: '2026-10-18', jsonLd: articleLd })}<body>${header('articles', EN_ARTICLE)}
-<main id="main"><nav class="breadcrumbs" aria-label="${esc(u.crumbAria)}"><ol><li><a href="${base}/">${esc(u.nav.home)}</a></li><li><a href="${base}/articles/">${esc(u.nav.articles)}</a></li><li aria-current="page">${esc(A.crumb)}</li></ol></nav>
+<main id="main"><nav class="breadcrumbs" aria-label="${esc(u.crumbAria)}"><ol><li><a href="${base}/">Kegel Morse Hero</a></li><li><a href="${base}/articles/">${esc(u.nav.articles)}</a></li><li aria-current="page">${esc(A.crumb)}</li></ol></nav>
 <header class="article-hero"><div class="article-hero-inner"><p class="eyebrow">${esc(A.category)}</p><h1>${esc(A.h1)}</h1><div class="article-meta"><span>${esc(A.reviewed)} <time datetime="2026-08-04">${esc(A.reviewedDate)}</time></span><span>${esc(A.by)} <a href="${base}/about/" rel="author">${AUTHOR_NAME}</a></span><span>${esc(A.evidence)}</span></div></div><img class="article-cover" src="/assets/articles/how-many-kegels-a-day-for-men.webp" width="400" height="220" alt="${esc(A.coverAlt)}" loading="eager"></header>
 <div class="article-layout"><article class="article-body"><blockquote><p><strong>${esc(A.quickLabel)}</strong> ${esc(A.quick)}</p></blockquote>
 ${body}</article><aside class="toc" aria-label="${esc(u.tocTitle)}"><p>${esc(u.tocTitle)}</p><ol>${A.toc.map(([id, label]) => `<li><a href="#${id}">${esc(label)}</a></li>`).join('')}</ol></aside></div>
@@ -216,10 +216,10 @@ ${P.sections.map(([h, p]) => `<section><h2>${esc(h)}</h2><p>${esc(p)}</p></secti
     const toc = rendered.headings.slice(0, 9).map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join('');
     const articleLd = ld({ '@context': 'https://schema.org', '@graph': [
       { '@type': 'Article', headline: h1, description: parsed.data.meta_description, mainEntityOfPage: url, url, datePublished: published, dateModified: modifiedDate, author: { '@id': PERSON_ID }, publisher: { '@id': ORG_ID }, image: coverUrl, articleSection: categoryLabel, inLanguage: code }, ORG_NODE, PERSON_NODE,
-      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: u.nav.home, item: `${site}${base}/` }, { '@type': 'ListItem', position: 2, name: u.nav.articles, item: `${site}${base}/articles/` }, { '@type': 'ListItem', position: 3, name: h1, item: url }] }
+      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Kegel Morse Hero', item: `${site}${base}/` }, { '@type': 'ListItem', position: 2, name: u.nav.articles, item: `${site}${base}/articles/` }, { '@type': 'ListItem', position: 3, name: h1, item: url }] }
     ] });
     await write(`${code}/articles/${slug}`, `${head({ title: parsed.data.meta_title, description: parsed.data.meta_description, path: pagePath, enPath, type: 'article', image: coverUrl, modified: modifiedDate, jsonLd: articleLd })}<body>${header('articles', enPath)}
-<main id="main"><nav class="breadcrumbs" aria-label="${esc(u.crumbAria)}"><ol><li><a href="${base}/">${esc(u.nav.home)}</a></li><li><a href="${base}/articles/">${esc(u.nav.articles)}</a></li><li aria-current="page">${esc(h1)}</li></ol></nav>
+<main id="main"><nav class="breadcrumbs" aria-label="${esc(u.crumbAria)}"><ol><li><a href="${base}/">Kegel Morse Hero</a></li><li><a href="${base}/articles/">${esc(u.nav.articles)}</a></li><li aria-current="page">${esc(h1)}</li></ol></nav>
 <header class="article-hero"><div class="article-hero-inner"><p class="eyebrow">${esc(categoryLabel)}</p><h1>${esc(h1)}</h1><div class="article-meta"><span>${esc(AR.reviewed)} <time datetime="${en.last_reviewed}">${esc(fmtDate(en.last_reviewed))}</time></span><span>${esc(AR.by)} <a href="${base}/about/" rel="author">${AUTHOR_NAME}</a></span><span>${esc(AR.evidence)}</span></div></div><img class="article-cover" src="${cover}" width="400" height="220" alt="" loading="eager"></header>
 <div class="article-layout"><article class="article-body">${rendered.html}</article><aside class="toc" aria-label="${esc(u.tocTitle)}"><p>${esc(u.tocTitle)}</p><ol>${toc}</ol></aside></div>
 ${articleCta}

@@ -73,13 +73,13 @@ const storeBtn = (href, glyph, eyebrow, name) => `<a class="store-btn on-cyan" h
 const EN_STORE = `<span class="store-btns">${storeBtn(appStore, appleGlyph, 'Download on the', 'App Store')}${storeBtn(playBase, playGlyph, 'Get it on', 'Google Play')}</span>`;
 
 function chrome(lang, T) {
-  if (lang === 'en') return { header: EN_HEADER, footer: EN_FOOTER, store: EN_STORE, home: 'Home' };
+  if (lang === 'en') return { header: EN_HEADER, footer: EN_FOOTER, store: EN_STORE, home: 'Kegel Morse Hero' };
   const u = MODS[lang].ui, base = `/${lang}`, play = `${playBase}&hl=${lang}`;
   const btn = (href, glyph, eyebrow, name) => `<a class="store-btn" href="${href}" target="_blank" rel="noopener">${glyph}<span class="store-label"><span class="store-eyebrow">${esc(eyebrow)}</span><span class="store-name">${name}</span></span></a>`;
   const store = `<span class="store-btns">${btn(appStore, appleGlyph, u.storeApple, 'App Store')}${btn(play, playGlyph, u.storePlay, 'Google Play')}</span>`;
   const nav = [[`${base}/`, u.nav.home], [`${base}/articles/`, u.nav.articles], [hubPath(lang), T.navWorkouts], [`${base}/features/`, u.nav.features], [`${base}/how-to-use/`, u.nav.howto], [`${base}/faq/`, u.nav.faq], [`${base}/privacy/`, u.nav.privacy]];
   return {
-    home: u.nav.home, enHub: '/workouts/',
+    home: 'Kegel Morse Hero', enHub: '/workouts/',
     header: (enPath) => `
 <a class="skip-link" href="#main">${esc(u.skip)}</a>
 <header class="site-header"><div class="header-inner">

@@ -192,7 +192,7 @@ function documentHead({ title, description, canonical, type = 'website', modifie
 <meta property="og:type" content="${type}"><meta property="og:site_name" content="Kegel Morse Hero"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${esc(canonical)}"><meta property="og:image" content="${ogImage}"><meta property="og:image:alt" content="Kegel Morse Hero pelvic floor training app">${modified ? `<meta property="article:modified_time" content="${modified}">` : ''}
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(description)}"><meta name="twitter:image" content="${ogImage}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/blog/blog.css">
-${jsonLd}${noindex || canonical === `${site}/` || jsonLd.includes('BreadcrumbList') ? '' : breadcrumbLd([['Home', `${site}/`], [crumbName(title), canonical]])}</head>`;
+${jsonLd}${noindex || canonical === `${site}/` || jsonLd.includes('BreadcrumbList') ? '' : breadcrumbLd([['Kegel Morse Hero', `${site}/`], [crumbName(title), canonical]])}</head>`;
 }
 
 // Deterministic Morse pattern used as cover art per article, so covers differ but are stable across rebuilds.
@@ -267,7 +267,7 @@ for (let index = 0; index < articles.length; index += 1) {
     '@context': 'https://schema.org', '@graph': [
       { '@type': 'Article', headline: article.h1, description: article.meta_description, mainEntityOfPage: article.canonical, url: article.canonical, dateModified: article.last_reviewed, author: { '@id': PERSON_ID }, publisher: { '@id': ORG_ID }, image: ogImage, articleSection: categoryLabel, inLanguage: 'en' },
       ORG_NODE, PERSON_NODE,
-      { '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Articles', item: `${site}/articles/` }, { '@type': 'ListItem', position: 3, name: categoryLabel, item: `${site}/articles/?category=${article.categoryId}` }, { '@type': 'ListItem', position: 4, name: article.h1, item: article.canonical } ] }
+      { '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Kegel Morse Hero', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Articles', item: `${site}/articles/` }, { '@type': 'ListItem', position: 3, name: categoryLabel, item: `${site}/articles/?category=${article.categoryId}` }, { '@type': 'ListItem', position: 4, name: article.h1, item: article.canonical } ] }
     ]
   };
   const previous = articles[(index - 1 + articles.length) % articles.length];
@@ -280,7 +280,7 @@ for (let index = 0; index < articles.length; index += 1) {
     ? `<div class="article-end-cta-shell">${articlePromo()}</div>`
     : '';
   const html = `${documentHead({ title: article.meta_title, description: article.meta_description, canonical: article.canonical, type: 'article', modified: article.last_reviewed, jsonLd, image: article.cover_image ? ogImage : undefined })}<body class="has-dl-bar">${header('articles', showAppPromo)}
-<main id="main"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/articles/">Articles</a></li><li><a href="/articles/#${article.categoryId}">${esc(categoryLabel)}</a></li><li aria-current="page">${esc(article.h1)}</li></ol></nav>
+<main id="main"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Kegel Morse Hero</a></li><li><a href="/articles/">Articles</a></li><li><a href="/articles/#${article.categoryId}">${esc(categoryLabel)}</a></li><li aria-current="page">${esc(article.h1)}</li></ol></nav>
 <header class="article-hero"><div class="article-hero-inner"><p class="eyebrow">${esc(categoryLabel)}</p><h1>${esc(article.h1)}</h1><div class="article-meta"><span>Reviewed <time datetime="${article.last_reviewed}">${new Date(`${article.last_reviewed}T00:00:00Z`).toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'})}</time></span><span>By <a href="/about/" rel="author">${esc(article.author)}</a></span><span>${article.file.startsWith('07-') ? 'Comparison guide' : 'Evidence-aware guide'}</span></div></div><img class="article-cover" src="${cover}" width="400" height="220" alt="" loading="eager"></header>
 <div class="article-layout"><article class="article-body">${rendered.html}</article><aside class="toc" aria-label="On this page"><p>On this page</p><ol>${toc}</ol></aside></div>
 ${articleCta}
@@ -364,7 +364,7 @@ const homeGuideCards = HOME_GUIDES.map((slug, i) => {
 }).join('\n');
 
 const homeHtml = `${documentHead({
-  title: 'Kegel App for Men: Morse Code Pelvic Floor Trainer',
+  title: 'Kegel Morse Hero: Kegel Trainer App for Men (iPhone)',
   description: 'Kegel Morse Hero is a Kegel trainer app for men on iPhone and Android. Squeeze and relax to Morse code rhythms with haptic cues. No account, no ads.',
   canonical: `${site}/`,
   extraMeta: '<meta name="apple-itunes-app" content="app-id=6761460873">',
@@ -373,7 +373,7 @@ const homeHtml = `${documentHead({
 <main id="main">
 <section class="home-hero"><div class="home-hero-inner">
   <div class="home-hero-copy"><p class="eyebrow">Pelvic floor training</p>
-  <h1>Kegel Trainer App for Men <span>on iPhone and Android</span></h1>
+  <h1>Kegel Morse Hero <span>Kegel trainer app for men on iPhone and Android</span></h1>
   <p class="lede">Kegel Morse Hero is a Kegel trainer app for men on iPhone and Android. You squeeze and relax to Morse code rhythms: dots are short squeezes, dashes are longer holds, gaps are rest. A ring animation and haptic cues keep time. It works offline, with no account, ads or tracking.</p>
   <div class="cta-row">${storeButtons()}<a class="home-how-link" href="/how-to-use.html">See how it works</a></div>
   <p class="fine-print">Requires iOS 17.2 or later. Subscription plans; see the store page for current prices.</p>
