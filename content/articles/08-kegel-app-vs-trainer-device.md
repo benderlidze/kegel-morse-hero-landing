@@ -88,6 +88,8 @@ A device can provide useful feedback without being proven to improve every outco
 
 The current [kGoal Boost product page](https://www.kgoal.com/products/kgoal-boost-kegel-trainer-for-men) describes a non-insertable sit-on-top device with contraction feedback and a down-training mode. Check the current price directly because promotions change.
 
+[HOSFU Gen 4](https://www.hosfusmart.com/products/gen-4-pelvic-floor-trainer) is another seated option, used fully clothed. In its Professional Mode, the HOSFU app shows changes in air-cushion pressure as you contract and relax. Shifting your weight also moves the reading, so treat it as a cue, not proof of correct technique. We have not tested it. Disclosure: HOSFU and Kegel Morse Hero link to each other’s sites.
+
 Prices change. More importantly, the categories are not substitutes for one another.
 
 A consumer device cannot perform a urological exam. A basic app cannot measure contraction force. A clinician does more than either tool.
@@ -207,3 +209,4 @@ Kegel Morse Hero is an app-based option for users whose main problem is sticking
 - [Cochrane: Conservative interventions after prostate surgery](https://www.cochrane.org/evidence/CD014799_conservative-interventions-managing-urinary-incontinence-after-prostate-surgery)
 - [Novais et al. 2025: EMG biofeedback after prostatectomy](https://revistas.usp.br/clinics/article/view/239054)
 - [kGoal Boost official product page](https://www.kgoal.com/products/kgoal-boost-kegel-trainer-for-men)
+- [HOSFU Gen 4 official product page](https://www.hosfusmart.com/products/gen-4-pelvic-floor-trainer)
