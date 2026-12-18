@@ -118,7 +118,7 @@ A short routine you can do the day after the feast:
 
 Keep effort moderate, and stop if you feel pain. See [Kegels for erectile dysfunction](https://kegelmorsehero.com/articles/kegels-erectile-dysfunction/).
 
-Kegel Morse Hero can run the timing for you, so you can do it on the sofa after the walk. Morse-code rhythms define the squeezes and holds, haptic cues tell you when to relax, and reminders help if the week gets chaotic. It does not diagnose ED, and it does not guarantee a result.
+Kegel Morse Hero can run the timing for you, so you can do it on the sofa after the walk. Morse-code rhythms define the squeezes and holds, haptic cues tell you when to relax, and reminders help if the week gets chaotic. It does not diagnose ED, and it does not guarantee a result. Other trainers are compared in the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 ## Key takeaways
 

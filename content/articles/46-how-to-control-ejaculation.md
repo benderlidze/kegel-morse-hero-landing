@@ -93,7 +93,7 @@ See a urologist or sexual medicine clinician if premature ejaculation is new, ha
 
 ## Guided Timing for Squeeze and Release
 
-Kegel Morse Hero turns pelvic floor training into Morse-code rhythms: a dot is a quick squeeze, a dash is a longer hold, and the gaps are full relaxation, with haptic cues so you can train discreetly. That makes it easier to practice both the squeeze and the release you need for control. It guides timing only; it does not measure muscle activity or treat premature ejaculation.
+Kegel Morse Hero turns pelvic floor training into Morse-code rhythms: a dot is a quick squeeze, a dash is a longer hold, and the gaps are full relaxation, with haptic cues so you can train discreetly. That makes it easier to practice both the squeeze and the release you need for control. It guides timing only; it does not measure muscle activity or treat premature ejaculation. You can compare other options in the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

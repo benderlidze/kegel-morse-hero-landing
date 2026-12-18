@@ -116,7 +116,7 @@ Cold weather can add to urgency, which is covered in [why you pee more when it i
 
 On a flight you cannot count out loud, and on a drive you cannot stare at a timer. Kegel Morse Hero turns timing into rhythm: short Morse signals mean quick squeezes, long signals mean holds, and pauses are rest, with haptic cues so you can follow them without looking. Choose a speed of 1x, 2x or 3x, and the session history calendar shows which days you trained. Reminders can nudge you before the next leg of the trip.
 
-It does not measure how well your pelvic floor is working, and it is not a substitute for moving around on a long flight. It is a way to turn dead time into a small, quiet habit.
+It does not measure how well your pelvic floor is working, and it is not a substitute for moving around on a long flight. It is a way to turn dead time into a small, quiet habit. For other apps that use haptic cues, see our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 ## Key takeaways
 

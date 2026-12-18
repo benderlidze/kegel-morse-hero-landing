@@ -71,7 +71,7 @@ Get checked if erection problems are new or worsening, if early ejaculation star
 
 ## Train Consistently With Kegel Morse Hero
 
-Kegel Morse Hero guides the timing of your daily pelvic floor sets with Morse-code rhythms: dots for quick squeezes, dashes for longer holds and gaps for full relaxation, with haptics so you can train eyes-free. It helps you stay consistent; it does not measure your muscles or treat premature ejaculation or ED.
+Kegel Morse Hero guides the timing of your daily pelvic floor sets with Morse-code rhythms: dots for quick squeezes, dashes for longer holds and gaps for full relaxation, with haptics so you can train eyes-free. It helps you stay consistent; it does not measure your muscles or treat premature ejaculation or ED. For a side-by-side of other trainers, see the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

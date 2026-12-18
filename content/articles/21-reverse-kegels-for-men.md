@@ -60,7 +60,7 @@ For a technique refresher, see [How to Find Your Pelvic Floor Muscles](/articles
 
 ## Where Guided Training Fits
 
-Kegel Morse Hero provides timing cues for squeeze-and-rest sessions. Use it when strengthening suits your plan; it cannot assess resting muscle tension or replace treatment for pelvic pain.
+Kegel Morse Hero provides timing cues for squeeze-and-rest sessions. Use it when strengthening suits your plan; it cannot assess resting muscle tension or replace treatment for pelvic pain. For other timer options, see the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

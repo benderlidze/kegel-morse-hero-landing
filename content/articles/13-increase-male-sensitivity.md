@@ -111,7 +111,7 @@ Products sold to "boost sensitivity" usually make claims far stronger than the e
 
 ## Use Guided Timing for Squeezes and Full Relaxation
 
-If pelvic floor training is part of your plan, Kegel Morse Hero turns squeeze-and-relax timing into Morse-code rhythms: a dot is a quick squeeze, a dash is a longer hold, and the gaps are full relaxation, with haptic cues so you can train discreetly. It guides timing only. It does not measure muscle activity, increase sensitivity on its own or treat any condition.
+If pelvic floor training is part of your plan, Kegel Morse Hero turns squeeze-and-relax timing into Morse-code rhythms: a dot is a quick squeeze, a dash is a longer hold, and the gaps are full relaxation, with haptic cues so you can train discreetly. It guides timing only. It does not measure muscle activity, increase sensitivity on its own or treat any condition. To see how other trainers handle timing, read our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

@@ -106,7 +106,7 @@ If you are unsure you are using the right muscle, read [How to Find Your Pelvic 
 
 ## How can an app make this easier?
 
-A routine is easier to follow when you do not have to count. Kegel Morse Hero guides sessions with Morse-code rhythms: short signals for quick squeezes, long signals for holds and pauses for relaxation. A ring animation and haptic cues let you follow along without reading small print, and you can start at the slowest speed (1x) and build up. There are reminders and a session calendar. The app does not measure muscle activation or treat any condition, and it is not a substitute for medical advice.
+A routine is easier to follow when you do not have to count. Kegel Morse Hero guides sessions with Morse-code rhythms: short signals for quick squeezes, long signals for holds and pauses for relaxation. A ring animation and haptic cues let you follow along without reading small print, and you can start at the slowest speed (1x) and build up. There are reminders and a session calendar. The app does not measure muscle activation or treat any condition, and it is not a substitute for medical advice. Other apps are compared in our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

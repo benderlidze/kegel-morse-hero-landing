@@ -1,7 +1,7 @@
 ---
 en: how-long-do-kegels-take-to-work-for-men
-meta_title: "Po jakim czasie działają ćwiczenia Kegla u mężczyzn?"
-meta_description: "Niektórzy mężczyźni zauważają pierwsze zmiany po 4–6 tygodniach, a wyraźna poprawa pracy dna miednicy może trwać 3–6 miesięcy. Realistyczny harmonogram."
+meta_title: "Kiedy ćwiczenia Kegla zaczynają działać? Po 4–6 tygodniach"
+meta_description: "Pierwsze zmiany po 4–6 tygodniach, wyraźna poprawa po 3–6 miesiącach. Realistyczny plan tydzień po tygodniu dla mężczyzn i jak sprawdzić postępy."
 slug: po-jakim-czasie-dzialaja-cwiczenia-kegla-mezczyzni
 ---
 

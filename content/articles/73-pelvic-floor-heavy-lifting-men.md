@@ -116,7 +116,7 @@ Doing them on training days is fine, but avoid a hard Kegel session right before
 
 ## Where does an app fit?
 
-If you train in the gym, you are already used to tracking sets. Kegel Morse Hero paces pelvic floor sessions with Morse-code rhythms: short signals for quick squeezes, long signals for holds, and pauses for full relaxation, with haptic cues so you can follow without watching the screen. It has speed settings from 1x to 3x, reminders and a session calendar. It does not measure muscle activation, diagnose leaking or replace a physical therapist.
+If you train in the gym, you are already used to tracking sets. Kegel Morse Hero paces pelvic floor sessions with Morse-code rhythms: short signals for quick squeezes, long signals for holds, and pauses for full relaxation, with haptic cues so you can follow without watching the screen. It has speed settings from 1x to 3x, reminders and a session calendar. It does not measure muscle activation, diagnose leaking or replace a physical therapist. You can compare other trainers in the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

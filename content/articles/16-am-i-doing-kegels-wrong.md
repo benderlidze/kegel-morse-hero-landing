@@ -61,7 +61,7 @@ Lift inward like you're holding in gas, breathe, hold 3 seconds, release fully 3
 
 ## Get Guided Sessions
 
-Kegel Morse Hero guides every session with short squeezes and long holds (Morse code dots and dashes) and built-in rest, so you don't rush, over-train, or lose count.
+Kegel Morse Hero guides every session with short squeezes and long holds (Morse code dots and dashes) and built-in rest, so you don't rush, over-train, or lose count. Other options are covered in [Kegel apps for men compared](/articles/best-kegel-apps-for-men/).
 
 [Download Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

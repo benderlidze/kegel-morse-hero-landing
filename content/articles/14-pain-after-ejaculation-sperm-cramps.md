@@ -70,7 +70,7 @@ Groin hernias, urinary stones, nerve problems, and other conditions may produce 
 
 Kegels can help when weakness or poor activation is the problem. They are not an automatic treatment for pelvic pain.
 
-If your pelvic floor is already tight, more contractions may increase pain or make relaxation more difficult. Do not begin an intensive strengthening program until a professional has assessed whether you need strengthening, relaxation, or both.
+If your pelvic floor is already tight, more contractions may increase pain or make relaxation more difficult. Do not begin an intensive strengthening program until a professional has assessed whether you need strengthening, relaxation, or both. If a professional later clears you to train, our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/) covers options that time holds and rests.
 
 ## What You Can Do While Arranging Care
 

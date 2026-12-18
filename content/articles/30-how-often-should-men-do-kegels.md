@@ -93,9 +93,9 @@ Fatigue can mean the dose is too high. Pain and urinary changes can also point t
 
 Pelvic floor training is usually measured in weeks and months, not days. Dynamic Health NHS says coordination may start to improve after two to three weeks, while muscle strengthening can take four to six months.
 
-Do not increase frequency just because nothing dramatic happened in the first week. Track a relevant outcome—such as leakage episodes, pad use, or ability to complete the prescribed holds—rather than judging progress by soreness.
+Do not increase frequency just because nothing dramatic happened in the first week. Track a relevant outcome—such as leakage episodes, pad use, or ability to complete the prescribed holds—rather than judging progress by soreness. An app with a session log can help with this; our [Dr. Kegel app review](/articles/dr-kegel-app-review/) covers one with built-in progress tracking.
 
-For repetition counts, see [How Many Kegels Should a Man Do Per Day?](/articles/how-many-kegels-a-day-for-men/). If you are unsure about technique, read [Am I Doing Kegels Wrong?](/articles/am-i-doing-kegels-wrong/).
+For repetition counts, see [How Many Kegels Should a Man Do Per Day?](/articles/how-many-kegels-a-day-for-men/). If you are unsure about technique, read [Am I Doing Kegels Wrong?](/articles/am-i-doing-kegels-wrong/). If you want an app to keep the schedule, see [Kegel apps for men compared](/articles/best-kegel-apps-for-men/).
 
 ## Frequently Asked Questions
 

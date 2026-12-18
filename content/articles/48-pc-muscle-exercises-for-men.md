@@ -89,7 +89,7 @@ If you cannot feel any lift after a few weeks, a pelvic floor physical therapist
 
 ## Train the Timing With Kegel Morse Hero
 
-Kegel Morse Hero turns PC muscle exercises into Morse-code rhythms: a dot is a quick squeeze, a dash is a longer hold, and the gaps are full relaxation. Ring animation and haptics guide each rep, so you can follow the timing eyes-free at 1x, 2x or 3x speed. It guides timing only; it does not measure your muscles or treat any condition.
+Kegel Morse Hero turns PC muscle exercises into Morse-code rhythms: a dot is a quick squeeze, a dash is a longer hold, and the gaps are full relaxation. Ring animation and haptics guide each rep, so you can follow the timing eyes-free at 1x, 2x or 3x speed. It guides timing only; it does not measure your muscles or treat any condition. See the [best Kegel apps for men](/articles/best-kegel-apps-for-men/) for other trainers.
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

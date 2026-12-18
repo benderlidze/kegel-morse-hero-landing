@@ -107,7 +107,7 @@ Alcohol often makes it harder to stick with habits, so one practical benefit of 
 
 ## Can an app help with the Kegel side?
 
-Kegel Morse Hero turns each session into a Morse-code rhythm: short signals for quick squeezes, long signals for holds and pauses for relaxation. A ring animation and haptic cues let you train discreetly, even on the sofa with the TV on. You get speed settings from 1x to 3x, reminders and a session history calendar. It does not measure muscle activation or treat ED.
+Kegel Morse Hero turns each session into a Morse-code rhythm: short signals for quick squeezes, long signals for holds and pauses for relaxation. A ring animation and haptic cues let you train discreetly, even on the sofa with the TV on. You get speed settings from 1x to 3x, reminders and a session history calendar. It does not measure muscle activation or treat ED. To compare other apps, see the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

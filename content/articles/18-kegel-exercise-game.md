@@ -60,11 +60,11 @@ For example, the word SOS is `... --- ...`: three quick squeezes, three long hol
 
 ## Is a Kegel Game as Effective as Regular Kegels?
 
-The muscle work is the same—contract, hold, release. What changes is how likely you are to keep doing it. Since consistency is what produces results, the version you'll actually stick with is the one that works.
+The muscle work is the same—contract, hold, release. What changes is how likely you are to keep doing it. Since consistency is what produces results, the version you'll actually stick with is the one that works. If a game format appeals to you, see how it fits among the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 ## Try Kegel Morse Hero
 
-Kegel Morse Hero is a pelvic floor trainer built around Morse code: dots and dashes become squeezes and holds, words become workouts, and streaks keep you consistent.
+Kegel Morse Hero is a pelvic floor trainer built around Morse code: dots and dashes become squeezes and holds, words become workouts, and streaks keep you consistent. If you are weighing a bigger subscription app, read our [Dr. Kegel app review](/articles/dr-kegel-app-review/).
 
 [Download Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

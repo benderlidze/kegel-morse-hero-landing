@@ -106,7 +106,7 @@ Do not expect a fixed number of minutes. Do not test yourself with a stopwatch o
 
 ## How can an app help keep the plan on track?
 
-The plan has a lot of small repeats. Kegel Morse Hero paces the pelvic floor part with Morse-code rhythms: short signals for quick squeezes, long signals for holds and pauses for full relaxation. A ring animation and haptic cues mean you do not need to count, with speed settings from 1x to 3x, reminders and a session calendar that shows your completed days. It does not diagnose premature ejaculation, measure muscle activation or guarantee results.
+The plan has a lot of small repeats. Kegel Morse Hero paces the pelvic floor part with Morse-code rhythms: short signals for quick squeezes, long signals for holds and pauses for full relaxation. A ring animation and haptic cues mean you do not need to count, with speed settings from 1x to 3x, reminders and a session calendar that shows your completed days. It does not diagnose premature ejaculation, measure muscle activation or guarantee results. For other trainers, see the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

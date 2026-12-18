@@ -12,9 +12,12 @@ secondary_keywords:
   - "is senses app worth it"
 publish_date: "2026-12-14"
 author: "Sergei Prostokishyn"
-last_reviewed: "2026-12-07"
+last_reviewed: "2026-12-18"
 content_status: "editorially ready; medical review recommended"
 schema_type: "Article"
+review_item: "Senses: Kegel & Sex Health"
+review_rating: "3"
+review_app_url: "https://apps.apple.com/us/app/senses-kegel-sex-health/id1563697753"
 category_slug: "apps"
 category_label: "Apps & Gear"
 cover_image: "senses-app-review.webp"
@@ -24,6 +27,8 @@ localization: "en-only"
 # Senses App Review (2026): Is Senses: Kegel & Sex Health Worth It?
 
 > **Verdict:** Senses: Kegel & Sex Health is a course-and-coaching app about sexual well-being, with a daily Kegel trainer as one part. It has a decent rating (about 4.6 stars from roughly 3,800 US ratings), but the listing says no content is available without a subscription, and it is aimed at adults of any gender, not at men. It suits you if you want guided workshops and mindfulness around intimacy. It is a poor choice if you want a plain Kegel timer.
+>
+> **Our rating: 3 / 5.** An editorial score for value and fit, based on the official listing, prices and features (we did not test the paid program; see the competitor disclosure).
 
 > **Competitor disclosure:** This review is published by the developer of Kegel Morse Hero, a competing app. Facts and prices below come from the official US App Store listing for Senses (developer: Senses Media LTD) checked December 7, 2026. We did not install the paid program for this review.
 

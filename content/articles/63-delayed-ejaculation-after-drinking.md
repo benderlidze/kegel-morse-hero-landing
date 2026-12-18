@@ -115,7 +115,7 @@ Use this on non-drinking days. Keep the focus on relaxation and awareness, not o
 
 Do it once daily for two to four weeks and then reassess. Stop if you feel pain, urgency or a constant gripping sensation.
 
-Kegel Morse Hero can pace steps 3 and 4 with Morse-code rhythms and haptics, so you can follow the pattern without counting. It does not diagnose delayed ejaculation, treat it or guarantee any change. It simply makes a short daily routine easier to keep.
+Kegel Morse Hero can pace steps 3 and 4 with Morse-code rhythms and haptics, so you can follow the pattern without counting. It does not diagnose delayed ejaculation, treat it or guarantee any change. It simply makes a short daily routine easier to keep. Other options are in [Kegel apps for men compared](/articles/best-kegel-apps-for-men/).
 
 ## When Should You See a Doctor?
 

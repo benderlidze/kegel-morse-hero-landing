@@ -75,7 +75,7 @@ If you can't feel the muscles after a couple of weeks, or if Kegels cause pain, 
 
 ## Practice With Kegel Morse Hero
 
-Once you've found the right muscles, Kegel Morse Hero gives you short, guided daily sessions: quick squeezes and long holds become Morse code dots and dashes, so training feels like a game instead of counting.
+Once you've found the right muscles, Kegel Morse Hero gives you short, guided daily sessions: quick squeezes and long holds become Morse code dots and dashes, so training feels like a game instead of counting. Choosing a trainer? Our [best Kegel app for men](/articles/best-kegel-apps-for-men/) guide compares the options.
 
 [Download Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

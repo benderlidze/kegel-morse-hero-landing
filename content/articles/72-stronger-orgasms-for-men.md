@@ -115,7 +115,7 @@ Often the cause is not the muscle at all.
 
 ## How can an app keep the routine going?
 
-The hardest part is consistency. Kegel Morse Hero uses Morse-code rhythms to pace the routine: short signals for quick squeezes, long signals for holds, pauses for relaxation. A ring animation and haptic cues mean you can train discreetly without counting, with speed settings from 1x to 3x, reminders and a session calendar. It does not measure muscle activation, treat any sexual condition or promise stronger orgasms.
+The hardest part is consistency. Kegel Morse Hero uses Morse-code rhythms to pace the routine: short signals for quick squeezes, long signals for holds, pauses for relaxation. A ring animation and haptic cues mean you can train discreetly without counting, with speed settings from 1x to 3x, reminders and a session calendar. It does not measure muscle activation, treat any sexual condition or promise stronger orgasms. Other options appear in our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

@@ -133,7 +133,7 @@ Keep the squeeze at about 50 to 60% effort. Relaxation should last at least as l
 
 The hardest part of a break routine is remembering it while you are in the middle of a movie. Kegel Morse Hero gives you reminders and guides each squeeze and relax with Morse-code rhythms and haptic cues, so you do not need to count or watch the clock. You can choose a speed of 1x, 2x or 3x, and the session history calendar shows when you trained.
 
-It does not assess your pelvic floor, diagnose pain or replace physiotherapy. It is a timer with a rhythm that supports a routine you have already checked is right for you.
+It does not assess your pelvic floor, diagnose pain or replace physiotherapy. It is a timer with a rhythm that supports a routine you have already checked is right for you. If you want to see other apps with reminders, read [Kegel apps for men compared](/articles/best-kegel-apps-for-men/).
 
 ## Key takeaways
 

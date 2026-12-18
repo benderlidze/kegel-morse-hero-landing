@@ -125,7 +125,7 @@ Paying can make sense when an app solves a specific adherence problem:
 
 An app cannot determine whether your pelvic floor is weak, overactive, painful, or poorly coordinated. Stop and get assessed if training causes pelvic pain, urinary hesitancy, worsening urgency, or difficulty relaxing.
 
-For a broader comparison, see [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/). If you are unsure whether you are using the correct muscles, start with [How to Find Your Pelvic Floor Muscles](/articles/how-to-find-pelvic-floor-muscles-men/).
+For a broader comparison, see [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/). For a paid alternative with a broader program, see our [Dr. Kegel app review](/articles/dr-kegel-app-review/). If you are unsure whether you are using the correct muscles, start with [How to Find Your Pelvic Floor Muscles](/articles/how-to-find-pelvic-floor-muscles-men/).
 
 ## Frequently Asked Questions
 

@@ -61,7 +61,7 @@ Persistent numbness, bruising, or pain requires medical advice.
 
 Arousal and orgasm involve the pelvic floor. Repeatedly clenching these muscles for a long time may contribute to fatigue or tension in susceptible people.
 
-After a contraction, allow the pelvic floor to release fully. If edging causes pelvic pain, painful ejaculation, urinary urgency, or difficulty relaxing, take a break and consider evaluation by a pelvic floor physiotherapist. See [Can You Do Too Many Kegels?](/articles/can-you-do-too-many-kegels/) for more on overactive pelvic floor symptoms.
+After a contraction, allow the pelvic floor to release fully. If edging causes pelvic pain, painful ejaculation, urinary urgency, or difficulty relaxing, take a break and consider evaluation by a pelvic floor physiotherapist. See [Can You Do Too Many Kegels?](/articles/can-you-do-too-many-kegels/) for more on overactive pelvic floor symptoms. If a clinician has cleared you for pelvic floor training, the [best Kegel apps for men](/articles/best-kegel-apps-for-men/) lists options that time the rests as well as the squeezes.
 
 ## Performance Pressure
 

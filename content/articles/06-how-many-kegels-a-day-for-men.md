@@ -155,9 +155,9 @@ Practice with an empty or comfortably filled bladder in another position.
 
 A focused session can take only a few minutes.
 
-Longer is not automatically better. A routine that fits your day is more likely to continue for the months muscular adaptation may require.
+Longer is not automatically better. A routine that fits your day is more likely to continue for the months muscular adaptation may require. If you want an app to keep that routine going, see our comparison of the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
-For a discreet workday version, read [How to Do Kegels at Your Desk](https://kegelmorsehero.com/articles/how-to-do-kegels-at-your-desk/).
+For a discreet workday version, read [How to Do Kegels at Your Desk](https://kegelmorsehero.com/articles/how-to-do-kegels-at-your-desk/). If you are weighing an app for the timing, read our [Dr. Kegel app review](/articles/dr-kegel-app-review/) for the pricing and features of one popular option.
 
 For expected timelines, read [How Long Does It Take for Kegels to Work for Men?](https://kegelmorsehero.com/articles/how-long-do-kegels-take-to-work-for-men/).
 

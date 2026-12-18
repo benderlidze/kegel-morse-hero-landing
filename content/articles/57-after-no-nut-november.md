@@ -108,7 +108,7 @@ Stop and get advice if you feel pelvic pain, urgency or a constant gripping feel
 
 The hardest part of any 30-day plan is remembering it on a busy Tuesday. Kegel Morse Hero turns the squeeze and relax pattern into Morse-code rhythms: short signals are quick squeezes, long signals are holds, pauses are rest. A ring animation and haptic feedback guide you, so you can train without watching the screen, and discreetly. You can set the speed to 1x, 2x or 3x, set reminders, and look back at a session history calendar to see which days you trained.
 
-It does not diagnose conditions, measure muscle activity or guarantee results. It is a timer with a rhythm, which is often exactly the thing that is missing.
+It does not diagnose conditions, measure muscle activity or guarantee results. It is a timer with a rhythm, which is often exactly the thing that is missing. If you want to compare other timers, see the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 ## Key takeaways
 

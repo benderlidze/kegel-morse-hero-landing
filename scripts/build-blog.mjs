@@ -270,6 +270,21 @@ for (let index = 0; index < articles.length; index += 1) {
       { '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Kegel Morse Hero', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Articles', item: `${site}/articles/` }, { '@type': 'ListItem', position: 3, name: categoryLabel, item: `${site}/articles/?category=${article.categoryId}` }, { '@type': 'ListItem', position: 4, name: article.h1, item: article.canonical } ] }
     ]
   };
+  // Editorial review of a THIRD-PARTY app (front matter review_item / review_rating / review_app_url) -> Review node for review snippets.
+  // Never for Kegel Morse Hero itself (Google: self-serving reviews are not eligible). The same rating must be visible in the article text.
+  if (article.review_item && article.review_rating) {
+    if (/kegel morse hero/i.test(article.review_item)) throw new Error(`${article.file}: review_item must not be our own app`);
+    structured['@graph'].push({
+      '@type': 'Review',
+      name: article.meta_title,
+      url: article.canonical,
+      datePublished: article.last_reviewed,
+      author: { '@id': PERSON_ID },
+      publisher: { '@id': ORG_ID },
+      reviewRating: { '@type': 'Rating', ratingValue: article.review_rating, bestRating: '5', worstRating: '1' },
+      itemReviewed: { '@type': 'SoftwareApplication', name: article.review_item, operatingSystem: 'iOS', applicationCategory: 'HealthApplication', ...(article.review_app_url ? { url: article.review_app_url } : {}), offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } }
+    });
+  }
   const previous = articles[(index - 1 + articles.length) % articles.length];
   const next = articles[(index + 1) % articles.length];
   const toc = rendered.headings.slice(0, 9).map((heading) => `<li><a href="#${heading.id}">${esc(heading.text)}</a></li>`).join('');

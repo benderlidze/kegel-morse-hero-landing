@@ -93,7 +93,7 @@ The muscle work may be similar, but the experience is different.
 
 For many habits, the difficult part is not understanding what to do. It is returning tomorrow.
 
-Read [How to Remember to Do Kegels Every Day](https://kegelmorsehero.com/articles/how-to-remember-to-do-kegels-every-day/) for the broader habit system.
+Read [How to Remember to Do Kegels Every Day](https://kegelmorsehero.com/articles/how-to-remember-to-do-kegels-every-day/) for the broader habit system. For other apps that use timing and reminders, see [Kegel apps for men compared](/articles/best-kegel-apps-for-men/).
 
 ## What Can You Spell With Kegel Patterns?
 
@@ -140,7 +140,7 @@ Kegel Morse Hero provides:
 - Session history.
 - A discreet format for training without counting aloud.
 
-The app is a delivery tool.
+The app is a delivery tool. If you want to see how a broader paid program compares, read our [Dr. Kegel app review](/articles/dr-kegel-app-review/).
 
 It does not diagnose pelvic floor dysfunction. It cannot tell whether you squeezed the correct muscle. It cannot determine whether your pelvic floor is weak, tight, painful, or poorly coordinated.
 

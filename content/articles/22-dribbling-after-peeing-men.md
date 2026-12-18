@@ -60,7 +60,7 @@ If you cannot urinate, or have severe lower abdominal pain, seek urgent medical 
 
 ## Make Training Easier to Follow
 
-If strengthening is appropriate for you, Kegel Morse Hero can guide squeeze-and-rest timing. It is a practice aid, not a test for the cause of leakage or a promise that symptoms will disappear.
+If strengthening is appropriate for you, Kegel Morse Hero can guide squeeze-and-rest timing. It is a practice aid, not a test for the cause of leakage or a promise that symptoms will disappear. Other options are compared in our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

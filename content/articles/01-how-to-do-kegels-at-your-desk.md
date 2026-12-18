@@ -139,7 +139,7 @@ Use a simple rule:
 
 Do not attach a full session to every coffee, email, or meeting. More reminders can quietly turn into too much training.
 
-For a complete habit system, read [How to Remember to Do Kegels Every Day](https://kegelmorsehero.com/articles/how-to-remember-to-do-kegels-every-day/).
+For a complete habit system, read [How to Remember to Do Kegels Every Day](https://kegelmorsehero.com/articles/how-to-remember-to-do-kegels-every-day/). If you would rather hand the timing to an app, our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/) covers what each one does.
 
 ## What Is a Simple Five-Minute Desk Routine?
 

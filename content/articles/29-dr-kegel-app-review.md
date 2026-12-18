@@ -11,9 +11,12 @@ secondary_keywords:
   - "dr kegel app cost"
   - "dr kegel review 2026"
 author: "Sergei Prostokishyn"
-last_reviewed: "2026-12-07"
+last_reviewed: "2026-12-18"
 content_status: "editorially ready; medical review recommended"
 schema_type: "Article"
+review_item: "Dr. Kegel: for Men's Health"
+review_rating: "3.5"
+review_app_url: "https://apps.apple.com/us/app/dr-kegel-for-mens-health/id1470065487"
 category_slug: "apps"
 category_label: "Apps & Gear"
 cover_image: "best-kegel-apps-for-men.webp"
@@ -28,6 +31,8 @@ cover_image: "best-kegel-apps-for-men.webp"
 > **Alternative:** [Kegel Morse Hero](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873) (our app) is a smaller, focused trainer that times squeeze and relax to Morse-code rhythms with haptics, with no account or ads. It is also a paid subscription app (weekly, monthly, annual with a trial, lifetime), so see the [side-by-side comparison](/articles/kegel-morse-hero-vs-dr-kegel/) before choosing.
 
 > **Verdict:** Dr. Kegel may be worth it for someone who wants a polished, broad men’s wellness program and will use its extra content. It is difficult to justify if you only need a Kegel timer, want a clinician-configured routine, or dislike recurring payments. The official listing says all features require an active subscription.
+>
+> **Our rating: 3.5 / 5.** An editorial score for value and fit, based on the official listing, prices and features (we did not test the paid program; see the competitor disclosure).
 
 > **Competitor disclosure:** This review is published by the developer of Kegel Morse Hero, a competing app. To keep the comparison checkable, factual claims and prices below come from Dr. Kegel’s official US App Store listing, checked on October 28 and re-checked on December 7, 2026. We did not install the paid program for this review.
 

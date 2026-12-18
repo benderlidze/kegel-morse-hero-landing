@@ -72,7 +72,7 @@ Seek prompt care for bleeding, constant abdominal pain, inability to pass gas, v
 
 ## Use the App for the Job It Can Do
 
-Kegel Morse Hero can time squeeze-and-rest practice when strengthening is part of your plan. It is not a constipation treatment and cannot tell whether your pelvic floor is relaxing during a bowel movement.
+Kegel Morse Hero can time squeeze-and-rest practice when strengthening is part of your plan. It is not a constipation treatment and cannot tell whether your pelvic floor is relaxing during a bowel movement. Other options are listed in our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

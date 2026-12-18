@@ -91,7 +91,7 @@ Do not hold your breath or bear down. Stop if anything hurts. For in-the-moment 
 
 ## Train Both Directions With Guided Timing
 
-Kegel Morse Hero turns pelvic floor training into Morse-code rhythms: a dot is a quick squeeze, a dash is a longer hold, and every gap is full relaxation, with haptic cues so you can train discreetly. It guides timing only; it does not measure muscle tension, tell you whether your pelvic floor is weak or tight, or treat premature ejaculation.
+Kegel Morse Hero turns pelvic floor training into Morse-code rhythms: a dot is a quick squeeze, a dash is a longer hold, and every gap is full relaxation, with haptic cues so you can train discreetly. It guides timing only; it does not measure muscle tension, tell you whether your pelvic floor is weak or tight, or treat premature ejaculation. Other apps are compared in our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

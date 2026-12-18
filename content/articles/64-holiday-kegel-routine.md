@@ -126,7 +126,7 @@ Those programs were supervised and used extra methods, so you should not read th
 
 A routine like this needs counting and timing, which is the part that makes people give up. Kegel Morse Hero replaces the count with rhythm. Short Morse signals are quick squeezes, long signals are slow holds, and pauses are rest, with a ring animation and haptic cues so you can train discreetly without looking on the couch. Pick the speed (1x, 2x or 3x), set reminders and open the session history calendar to see which days you did it. Patterns include SOS, HERO and your own custom words.
 
-The app does not measure how well you squeeze or promise a specific outcome. It handles the timing so you do not have to think about it.
+The app does not measure how well you squeeze or promise a specific outcome. It handles the timing so you do not have to think about it. To compare other timer apps, see our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 ## Key takeaways
 

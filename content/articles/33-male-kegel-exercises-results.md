@@ -53,7 +53,7 @@ Pelvic pain, constipation, urinary hesitancy, or worsening symptoms can point to
 - Review every two weeks, not every hour.
 - Keep normal day-to-day variation in perspective.
 
-For frequency guidance, see [How Often Should Men Do Kegels?](/articles/how-often-should-men-do-kegels/).
+For frequency guidance, see [How Often Should Men Do Kegels?](/articles/how-often-should-men-do-kegels/). If you want an app to log sessions for you, see the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 ## When Results Are Not the Goal
 

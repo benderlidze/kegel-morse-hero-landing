@@ -78,7 +78,7 @@ Assessment can distinguish stress leakage, urgency, and emptying problems. Optio
 
 ## Let the App Handle Timing After You Are Cleared
 
-Kegel Morse Hero can guide squeeze-and-rest timing once your surgical team says pelvic floor strengthening is appropriate. It cannot judge wound healing, check catheter problems, measure leakage, or personalize postoperative rehabilitation.
+Kegel Morse Hero can guide squeeze-and-rest timing once your surgical team says pelvic floor strengthening is appropriate. It cannot judge wound healing, check catheter problems, measure leakage, or personalize postoperative rehabilitation. Once you are cleared, our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/) shows how timing apps differ.
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

@@ -1,7 +1,7 @@
 ---
 title: "The Stop-Start Technique: How to Do It, Step by Step"
-meta_title: "The Stop-Start Technique: How to Do It, Step by Step"
-meta_description: "Stop-start technique for men, step by step: solo practice, then with a partner, the squeeze variation, pelvic floor relaxation, and what the evidence says."
+meta_title: "Stop-Start Technique to Last Longer: Step-by-Step Guide"
+meta_description: "How to do the stop-start technique to last longer in bed: solo steps, then with a partner, the squeeze variation, Kegel timing and what studies show."
 slug: "/articles/stop-start-technique/"
 canonical: "https://kegelmorsehero.com/articles/stop-start-technique/"
 primary_keyword: "stop start technique for men"
@@ -89,7 +89,7 @@ See a urologist or sexual medicine clinician if premature ejaculation is new, co
 
 ## Practice the Timing Between Sessions
 
-Kegel Morse Hero guides pelvic floor sessions with Morse-code rhythms: short squeezes, longer holds and full relaxation gaps, with haptic cues so you can train discreetly. It can help you practice the squeeze-and-release skills used during stop-start pauses, and the [Last Longer Routine for Men](https://kegelmorsehero.com/workouts/last-longer-routine-for-men/) puts them into one session. It only guides timing; it does not measure your muscles or treat premature ejaculation.
+Kegel Morse Hero guides pelvic floor sessions with Morse-code rhythms: short squeezes, longer holds and full relaxation gaps, with haptic cues so you can train discreetly. It can help you practice the squeeze-and-release skills used during stop-start pauses, and the [Last Longer Routine for Men](https://kegelmorsehero.com/workouts/last-longer-routine-for-men/) puts them into one session. It only guides timing; it does not measure your muscles or treat premature ejaculation. For other options, see [Kegel apps for men compared](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

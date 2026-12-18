@@ -138,7 +138,7 @@ More is not better.
 
 A common general program uses short planned sessions with full rest between contractions. The exact number should match your ability and any clinical guidance you have received.
 
-Read [How Many Kegels Should a Man Do Per Day?](https://kegelmorsehero.com/articles/how-many-kegels-a-day-for-men/) for a practical starting structure.
+Read [How Many Kegels Should a Man Do Per Day?](https://kegelmorsehero.com/articles/how-many-kegels-a-day-for-men/) for a practical starting structure. If you prefer an app to keep that structure on schedule, see the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 Stop and seek guidance if training causes pelvic pain, urinary urgency, difficulty starting urine, incomplete emptying, or pain after ejaculation. Those symptoms can be associated with an overactive pelvic floor.
 

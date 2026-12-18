@@ -170,7 +170,7 @@ Study participants are not interchangeable with every person reading a blog.
 
 For general training timelines, read [How Long Does It Take for Kegels to Work for Men?](https://kegelmorsehero.com/articles/how-long-do-kegels-take-to-work-for-men/).
 
-For conservative exercise volume, read [How Many Kegels Should a Man Do Per Day?](https://kegelmorsehero.com/articles/how-many-kegels-a-day-for-men/).
+For conservative exercise volume, read [How Many Kegels Should a Man Do Per Day?](https://kegelmorsehero.com/articles/how-many-kegels-a-day-for-men/). To compare apps that time squeezes and rests, see the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 ## Use Guided Timing for Quick Squeezes, Holds, and Relaxation
 

@@ -213,7 +213,7 @@ A better reminder names the action and appears near the chosen context:
 
 > **After you plug in your phone, complete today’s short session.**
 
-Keep one reminder. Multiple alerts teach you that each alert is optional.
+Keep one reminder. Multiple alerts teach you that each alert is optional. If you want an app to handle reminders and tracking, our [Dr. Kegel app review](/articles/dr-kegel-app-review/) looks at one popular paid option.
 
 If you repeatedly dismiss the reminder, change the cue rather than adding more notifications.
 
@@ -231,7 +231,7 @@ Decide in advance:
 
 This is an emergency rule, not a second daily routine.
 
-When normal life returns, return to the normal cue. Do not redesign the system every Monday.
+When normal life returns, return to the normal cue. Do not redesign the system every Monday. If you would rather use an app than a notification alone, see our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 ## Frequently Asked Questions
 

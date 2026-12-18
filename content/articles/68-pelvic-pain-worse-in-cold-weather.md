@@ -99,7 +99,7 @@ Constipation and straining can also keep the pelvic floor tense, so [Constipatio
 
 Only after a clinician has cleared you for training. Pelvic floor work that is relaxation-first means every contraction is followed by a full release, and rest gets as much attention as effort.
 
-Kegel Morse Hero builds sessions from Morse-code rhythms, with short signals for quick squeezes, long signals for holds and pauses for recovery, plus haptic cues and speed settings from 1x to 3x. That structure makes it easier to keep the release phase honest. It does not diagnose or treat pelvic pain, and you should stop if a session makes symptoms worse.
+Kegel Morse Hero builds sessions from Morse-code rhythms, with short signals for quick squeezes, long signals for holds and pauses for recovery, plus haptic cues and speed settings from 1x to 3x. That structure makes it easier to keep the release phase honest. It does not diagnose or treat pelvic pain, and you should stop if a session makes symptoms worse. If your clinician has cleared training, see the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

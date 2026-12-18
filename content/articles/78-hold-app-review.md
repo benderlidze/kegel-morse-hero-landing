@@ -12,9 +12,12 @@ secondary_keywords:
   - "hold app cost"
 publish_date: "2026-12-10"
 author: "Sergei Prostokishyn"
-last_reviewed: "2026-12-07"
+last_reviewed: "2026-12-18"
 content_status: "editorially ready; medical review recommended"
 schema_type: "Article"
+review_item: "HOLD: Last Longer Kegels"
+review_rating: "3"
+review_app_url: "https://apps.apple.com/us/app/hold-last-longer-kegels/id6745149501"
 category_slug: "apps"
 category_label: "Apps & Gear"
 cover_image: "hold-app-review.webp"
@@ -24,6 +27,8 @@ localization: "en-only"
 # HOLD App Review (2026): Is It Worth It?
 
 > **Verdict:** HOLD: Last Longer Kegels is a narrow, short-session app aimed at one goal, lasting longer in bed, with a well-rated listing (about 4.8 stars from roughly 900 US ratings). It may suit you if that goal is exactly why you are doing Kegels and you want a five-minute routine. It is harder to justify if you want a general timer, languages other than English, or a low, simple price.
+>
+> **Our rating: 3 / 5.** An editorial score for value and fit, based on the official listing, prices and features (we did not test the paid program; see the competitor disclosure).
 
 > **Competitor disclosure:** This review is published by the developer of Kegel Morse Hero, a competing app. Facts and prices below come from the official US App Store listing for HOLD (developer: CHRONOS MEDIA LTD) checked December 7, 2026. We did not install the paid program for this review.
 

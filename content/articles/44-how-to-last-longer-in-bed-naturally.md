@@ -102,7 +102,7 @@ See a clinician if short lasting time is new, frequent and distressing, comes wi
 
 ## Make Pelvic Floor Practice a Habit
 
-Pelvic floor training only has a chance to help if you keep doing it. Kegel Morse Hero guides quick squeezes, longer holds, and relaxation gaps with Morse-code rhythms, a ring animation, and haptics, plus reminders and session history. It guides timing only; it does not measure muscle activity, diagnose anything, or treat premature ejaculation.
+Pelvic floor training only has a chance to help if you keep doing it. Kegel Morse Hero guides quick squeezes, longer holds, and relaxation gaps with Morse-code rhythms, a ring animation, and haptics, plus reminders and session history. It guides timing only; it does not measure muscle activity, diagnose anything, or treat premature ejaculation. If you are choosing an app, see our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/) and our [Dr. Kegel app review](/articles/dr-kegel-app-review/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

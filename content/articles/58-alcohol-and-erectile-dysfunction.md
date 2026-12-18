@@ -114,7 +114,7 @@ That trial used physiotherapist-taught exercises, and lifestyle change was part 
 
 Squeeze about 60% effort, breathe normally and relax fully between reps. Stop if you feel pain.
 
-Kegel Morse Hero guides this with Morse-code rhythms: short signals for quick squeezes, long signals for holds, gaps for rest, plus haptic cues so you can train discreetly with your eyes off the screen. It does not diagnose ED or promise results. It is a way to make a daily habit easy to follow.
+Kegel Morse Hero guides this with Morse-code rhythms: short signals for quick squeezes, long signals for holds, gaps for rest, plus haptic cues so you can train discreetly with your eyes off the screen. It does not diagnose ED or promise results. It is a way to make a daily habit easy to follow. For other options, see our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 ## Key takeaways
 

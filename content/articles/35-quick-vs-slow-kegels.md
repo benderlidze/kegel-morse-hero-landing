@@ -35,7 +35,7 @@ The hold ends when the lift fades. Rest fully before repeating. A longer, messie
 
 ## How to Combine Them
 
-A conservative practice set can contain a small number of comfortable slow holds followed by a small number of crisp quick contractions. The exact dose depends on your current ability and symptoms.
+A conservative practice set can contain a small number of comfortable slow holds followed by a small number of crisp quick contractions. The exact dose depends on your current ability and symptoms. If you want an app to time both types, see our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 Keep three rules:
 

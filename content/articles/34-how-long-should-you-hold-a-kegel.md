@@ -49,7 +49,7 @@ Read [Quick Kegels vs Slow Kegels](/articles/quick-vs-slow-kegels/) for the diff
 4. Repeat only while every contraction remains clear.
 5. Add one second to the hold when the current duration is easy for several sessions.
 
-Do not increase hold time, repetition count, and daily frequency all at once. Progress one variable and watch for fatigue or tension.
+Do not increase hold time, repetition count, and daily frequency all at once. Progress one variable and watch for fatigue or tension. Apps that time holds and rests are compared in [Kegel apps for men compared](/articles/best-kegel-apps-for-men/).
 
 ## Signs the Hold Is Too Long
 

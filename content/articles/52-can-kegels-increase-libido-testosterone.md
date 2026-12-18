@@ -77,7 +77,7 @@ Stop and get assessed if you develop pelvic pain, pain after ejaculation or diff
 
 ## Use Guided Timing Without the Hype
 
-Kegel Morse Hero guides pelvic floor timing with Morse-code rhythms: dots for quick squeezes, dashes for longer holds and gaps for full relaxation, with haptic cues for discreet training. It does not measure muscles, raise testosterone or treat any condition. It simply makes a consistent routine easier to follow.
+Kegel Morse Hero guides pelvic floor timing with Morse-code rhythms: dots for quick squeezes, dashes for longer holds and gaps for full relaxation, with haptic cues for discreet training. It does not measure muscles, raise testosterone or treat any condition. It simply makes a consistent routine easier to follow. Other apps are compared in [Kegel apps for men compared](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

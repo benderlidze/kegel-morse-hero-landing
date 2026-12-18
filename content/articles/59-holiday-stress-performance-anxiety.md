@@ -122,7 +122,7 @@ The strengthening side has more evidence. In a randomized trial of 55 men with E
 
 Do it nightly for two weeks. The point is a calmer body and a body awareness habit, not a performance goal.
 
-Kegel Morse Hero can guide steps 3 and 4. Its Morse-code rhythms and haptic cues set the squeeze and rest timing, so you do not count in your head, and you can use it discreetly in bed. It does not diagnose or treat ED. It handles the timing, and your breath handles the calm.
+Kegel Morse Hero can guide steps 3 and 4. Its Morse-code rhythms and haptic cues set the squeeze and rest timing, so you do not count in your head, and you can use it discreetly in bed. It does not diagnose or treat ED. It handles the timing, and your breath handles the calm. Other apps with timing cues are compared in [Kegel apps for men compared](/articles/best-kegel-apps-for-men/).
 
 ## When Should You See a Doctor?
 

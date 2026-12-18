@@ -69,7 +69,7 @@ Book an appointment if repeated night trips disrupt sleep, especially with new u
 
 ## Use a Training App for the Right Job
 
-If pelvic floor strengthening is part of your plan, Kegel Morse Hero can help you follow squeeze-and-rest timing. It does not determine why you wake at night.
+If pelvic floor strengthening is part of your plan, Kegel Morse Hero can help you follow squeeze-and-rest timing. It does not determine why you wake at night. If you are choosing an app, see [Kegel apps for men compared](/articles/best-kegel-apps-for-men/).
 
 For help keeping an appropriate routine consistent, read [How to Remember to Do Kegels](/articles/how-to-remember-to-do-kegels-every-day/).
 

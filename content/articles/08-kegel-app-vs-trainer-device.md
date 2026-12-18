@@ -176,7 +176,7 @@ Use the least expensive tool that solves the actual problem.
 - If you have pain or tension, do not assume strengthening is the answer.
 - If boredom is the problem, choose a delivery format you will repeat.
 
-Read [Best Kegel Apps for Men in 2027](https://kegelmorsehero.com/articles/best-kegel-apps-for-men/) for current app options.
+Read [Best Kegel Apps for Men in 2027](https://kegelmorsehero.com/articles/best-kegel-apps-for-men/) for current app options. For a closer look at one subscription app, see our [Dr. Kegel app review](/articles/dr-kegel-app-review/).
 
 ## Frequently Asked Questions
 

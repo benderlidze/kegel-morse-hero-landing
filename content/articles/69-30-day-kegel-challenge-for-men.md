@@ -109,9 +109,9 @@ If you want more on hold length and volume, read [How Long Should You Hold a Keg
 
 ## Can you track the challenge with an app?
 
-You can use a paper calendar and a phone alarm. Some men find it easier to follow a guided rhythm instead of counting seconds in their head.
+You can use a paper calendar and a phone alarm. Some men find it easier to follow a guided rhythm instead of counting seconds in their head. To see how a paid app with progress tracking handles it, read our [Dr. Kegel app review](/articles/dr-kegel-app-review/).
 
-Kegel Morse Hero guides the squeeze and relax pattern using Morse-code rhythms: short signals for quick squeezes, long signals for holds, and gaps for rest. A ring animation and haptic cues let you train without watching the screen, so you can follow along without staring at a screen. There are speed settings from 1x to 3x, reminders, and a session history calendar that shows which days you completed. It does not measure muscle activation or guarantee results.
+Kegel Morse Hero guides the squeeze and relax pattern using Morse-code rhythms: short signals for quick squeezes, long signals for holds, and gaps for rest. A ring animation and haptic cues let you train without watching the screen, so you can follow along without staring at a screen. There are speed settings from 1x to 3x, reminders, and a session history calendar that shows which days you completed. It does not measure muscle activation or guarantee results. Other apps are compared in [Kegel apps for men compared](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

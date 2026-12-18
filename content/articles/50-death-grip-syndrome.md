@@ -81,7 +81,7 @@ See a doctor soon for sudden genital numbness, and urgently if it comes with leg
 
 ## Use Guided Timing for Squeezes and Full Relaxation
 
-If you add pelvic floor work to your plan, Kegel Morse Hero guides the timing with Morse-code rhythms: quick squeezes for dots, longer holds for dashes and full relaxation in the gaps, with haptics so you can train discreetly. It does not measure muscle activity or treat death grip, ED or delayed ejaculation.
+If you add pelvic floor work to your plan, Kegel Morse Hero guides the timing with Morse-code rhythms: quick squeezes for dots, longer holds for dashes and full relaxation in the gaps, with haptics so you can train discreetly. It does not measure muscle activity or treat death grip, ED or delayed ejaculation. Other options are in our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

@@ -105,7 +105,7 @@ Train on non-drinking days, away from alcohol, and aim for steady progress.
 
 Squeeze only the pelvic floor, not abdomen or thighs, and avoid holding your breath. Go for relaxation as much as squeeze: a pelvic floor that never fully lets go may make control worse. If you feel pain, urgency or a constant gripping feeling, stop and ask a clinician.
 
-Kegel Morse Hero can structure this practice. Morse-code rhythms define short squeezes and long holds, and haptic cues tell you when to relax, so you can train discreetly. The app does not diagnose or treat PE, and it cannot promise a longer time. It simply makes the habit easier to keep for the 12 weeks that research programs tend to use.
+Kegel Morse Hero can structure this practice. Morse-code rhythms define short squeezes and long holds, and haptic cues tell you when to relax, so you can train discreetly. The app does not diagnose or treat PE, and it cannot promise a longer time. It simply makes the habit easier to keep for the 12 weeks that research programs tend to use. You can compare it with other trainers in the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 ## Key takeaways
 

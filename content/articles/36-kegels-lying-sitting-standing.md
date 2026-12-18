@@ -52,7 +52,7 @@ Move back to an easier position if the contraction disappears, you push downward
 
 Changing position cannot correct an overactive pelvic floor, pain condition, urinary obstruction, or a technique you cannot identify. If symptoms persist or worsen, get an assessment rather than cycling through positions.
 
-Try the [5-Minute Kegel Routine for Men](/workouts/kegel-exercises-for-men-5-minute-routine/) for a structured sequence using multiple positions.
+Try the [5-Minute Kegel Routine for Men](/workouts/kegel-exercises-for-men-5-minute-routine/) for a structured sequence using multiple positions. If you want an app to guide each position, see the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 *This article is for general education and is not medical advice. Follow individualized instructions after pelvic or prostate surgery.*
 

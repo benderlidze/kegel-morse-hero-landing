@@ -127,7 +127,7 @@ If you have pelvic pain, tightness or urgency, skip strengthening and get assess
 
 ## How can an app help?
 
-Kegel Morse Hero paces a routine using Morse-code rhythms: short signals for quick squeezes, long signals for holds and gaps for rest. Haptic cues and a ring animation let you train discreetly, and you can pick speeds from 1x to 3x. It has reminders and a session calendar. It does not diagnose or treat ED, measure muscle activation or promise results.
+Kegel Morse Hero paces a routine using Morse-code rhythms: short signals for quick squeezes, long signals for holds and gaps for rest. Haptic cues and a ring animation let you train discreetly, and you can pick speeds from 1x to 3x. It has reminders and a session calendar. It does not diagnose or treat ED, measure muscle activation or promise results. Other options are in [Kegel apps for men compared](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

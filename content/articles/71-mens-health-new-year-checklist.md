@@ -112,7 +112,7 @@ Evidence for sexual function is promising but limited. In a 2004 randomized tria
 
 If you want to try, start with [How to Find Your Pelvic Floor Muscles](https://kegelmorsehero.com/articles/how-to-find-pelvic-floor-muscles-men/) and the [30-Day Kegel Challenge for Men](https://kegelmorsehero.com/articles/30-day-kegel-challenge-for-men/).
 
-Kegel Morse Hero turns the routine into Morse-code rhythms with short signals for quick squeezes, long signals for holds and pauses for rest. Haptic cues and a ring animation let you train discreetly, and a calendar shows your completed sessions. It does not diagnose or treat any condition.
+Kegel Morse Hero turns the routine into Morse-code rhythms with short signals for quick squeezes, long signals for holds and pauses for rest. Haptic cues and a ring animation let you train discreetly, and a calendar shows your completed sessions. It does not diagnose or treat any condition. Other apps are compared in [Kegel apps for men compared](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

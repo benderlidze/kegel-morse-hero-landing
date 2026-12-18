@@ -74,7 +74,7 @@ Stop strengthening and get assessed if you notice pelvic pain, pain after ejacul
 
 ## Follow the Routine With Kegel Morse Hero
 
-Kegel Morse Hero guides squeeze-and-rest timing with Morse-code rhythms: dashes for longer holds, dots for quick squeezes and gaps for full relaxation, with haptics so you can train discreetly morning and evening. Reminders and session history help you stay consistent for the full 12 weeks. It does not measure muscle activity, diagnose ED or treat it.
+Kegel Morse Hero guides squeeze-and-rest timing with Morse-code rhythms: dashes for longer holds, dots for quick squeezes and gaps for full relaxation, with haptics so you can train discreetly morning and evening. Reminders and session history help you stay consistent for the full 12 weeks. It does not measure muscle activity, diagnose ED or treat it. To see other options for a 12-week routine, read [Kegel apps for men compared](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

@@ -114,7 +114,7 @@ Use this if your pattern leans toward weakness (leaks, dribbling) and you have n
 
 Always relax fully between reps. Do not practice by stopping your stream while peeing, except once to find the muscle, since repeating it can interfere with normal emptying.
 
-Kegel Morse Hero can pace the squeeze and release with Morse-code rhythms and haptic cues, so you do not need to count. It does not diagnose bladder or prostate problems. It is a timer with a pattern, useful once a clinician has ruled out anything that needs treatment.
+Kegel Morse Hero can pace the squeeze and release with Morse-code rhythms and haptic cues, so you do not need to count. It does not diagnose bladder or prostate problems. It is a timer with a pattern, useful once a clinician has ruled out anything that needs treatment. Apps are compared in the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 ## Key takeaways
 

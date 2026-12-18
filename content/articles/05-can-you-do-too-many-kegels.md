@@ -184,7 +184,7 @@ Use these rules:
 7. Do not train through pain.
 8. Review symptoms weekly, not obsessively after each rep.
 
-For a conservative daily structure, read [How Many Kegels Should a Man Do Per Day?](https://kegelmorsehero.com/articles/how-many-kegels-a-day-for-men/).
+For a conservative daily structure, read [How Many Kegels Should a Man Do Per Day?](https://kegelmorsehero.com/articles/how-many-kegels-a-day-for-men/). If you want an app to enforce rest between sets, our guide to the [best Kegel app for men](/articles/best-kegel-apps-for-men/) explains the options.
 
 For technique in a seated position, read [How to Do Kegels at Your Desk](https://kegelmorsehero.com/articles/how-to-do-kegels-at-your-desk/).
 

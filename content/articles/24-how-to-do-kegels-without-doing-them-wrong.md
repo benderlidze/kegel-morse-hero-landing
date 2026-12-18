@@ -84,7 +84,7 @@ Stop exercises that cause pain or worsening symptoms. For further reading, see [
 
 ## Let the App Handle Timing
 
-Once you know the movement and strengthening suits your plan, Kegel Morse Hero can guide squeeze-and-rest timing with Morse code patterns. It provides cues; it does not measure your contraction or verify which muscles you use.
+Once you know the movement and strengthening suits your plan, Kegel Morse Hero can guide squeeze-and-rest timing with Morse code patterns. It provides cues; it does not measure your contraction or verify which muscles you use. To compare other apps that provide timing cues, see the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

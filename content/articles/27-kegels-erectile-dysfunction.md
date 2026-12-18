@@ -70,7 +70,7 @@ Get technique checked if you cannot isolate a lift. Pelvic pain or urinary hesit
 
 ## Can an App Help With Timing?
 
-If pelvic floor strengthening is part of your plan, Kegel Morse Hero can make squeeze-and-rest timing easier to follow. It does not diagnose erectile dysfunction, measure muscle activation, or guarantee better erections.
+If pelvic floor strengthening is part of your plan, Kegel Morse Hero can make squeeze-and-rest timing easier to follow. It does not diagnose erectile dysfunction, measure muscle activation, or guarantee better erections. For other timing apps, see the [best Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

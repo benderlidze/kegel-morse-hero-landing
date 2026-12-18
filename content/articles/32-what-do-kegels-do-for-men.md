@@ -93,7 +93,7 @@ Most study programs ran about 12 weeks. Men usually notice better awareness and 
 
 ## Stay Consistent With Guided Timing
 
-The hardest part of Kegels is doing them every day with the right squeeze-and-rest rhythm. Kegel Morse Hero turns training into Morse-code patterns: a dot is a quick squeeze, a dash is a longer hold, and the gaps are full relaxation, with haptic cues so you can train discreetly. It guides timing and tracks your sessions; it does not measure muscle activity or treat any condition.
+The hardest part of Kegels is doing them every day with the right squeeze-and-rest rhythm. Kegel Morse Hero turns training into Morse-code patterns: a dot is a quick squeeze, a dash is a longer hold, and the gaps are full relaxation, with haptic cues so you can train discreetly. It guides timing and tracks your sessions; it does not measure muscle activity or treat any condition. To see how other apps compare, read our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

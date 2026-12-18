@@ -121,7 +121,7 @@ Also see a clinician if short lasting time is new, came with erection problems, 
 
 ## Use Guided Timing for the Plan
 
-Kegel Morse Hero turns quick squeezes, longer holds, and relaxation gaps into Morse-code rhythms, with a ring animation and haptics so you can train without staring at the screen. You can start at 1x speed and move up to 2x or 3x as control improves, and session history shows whether you are keeping the twice-a-day habit. It guides timing only; it does not measure muscle activity, diagnose anything, or treat premature ejaculation.
+Kegel Morse Hero turns quick squeezes, longer holds, and relaxation gaps into Morse-code rhythms, with a ring animation and haptics so you can train without staring at the screen. You can start at 1x speed and move up to 2x or 3x as control improves, and session history shows whether you are keeping the twice-a-day habit. It guides timing only; it does not measure muscle activity, diagnose anything, or treat premature ejaculation. Other trainers are compared in our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 

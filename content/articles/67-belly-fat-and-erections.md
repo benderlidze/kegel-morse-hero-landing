@@ -95,7 +95,7 @@ If you are new to this, start with [How to Find Your Pelvic Floor Muscles](https
 
 The hard part of Kegels is not the squeeze. It is remembering to do them and keeping the rhythm right.
 
-Kegel Morse Hero turns the session into Morse-code patterns: short signals for quick squeezes, long signals for holds, and gaps for full relaxation. A ring animation and haptic cues let you train without watching the screen, and discreetly, with speed settings from 1x to 3x, a session history calendar and reminders. It does not measure muscle activation, treat ED, or cause weight loss.
+Kegel Morse Hero turns the session into Morse-code patterns: short signals for quick squeezes, long signals for holds, and gaps for full relaxation. A ring animation and haptic cues let you train without watching the screen, and discreetly, with speed settings from 1x to 3x, a session history calendar and reminders. It does not measure muscle activation, treat ED, or cause weight loss. Other apps are compared in our [comparison of Kegel apps for men](/articles/best-kegel-apps-for-men/).
 
 [Explore Kegel Morse Hero on the App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
 
