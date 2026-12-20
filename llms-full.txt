@@ -2,7 +2,7 @@
 
 > Kegel Morse Hero is a Kegel / pelvic floor trainer app for iPhone and Android, made for men (also used by women). You squeeze and relax to Morse code rhythms while a ring animation and haptic cues keep time. No account, no ads, no tracking, works offline. Published by KMH Apps (Sergei Prostokishyn).
 
-Last updated: 2026-12-19
+Last updated: 2026-12-20
 
 ## Key facts
 - Platforms: iPhone (iOS 17.2+) and Android
@@ -1315,7 +1315,7 @@ Kegel Morse Hero provides timed holds, rests, and quick contractions through dis
 
 ## Best Kegel Apps for Men in 2027: An Honest Comparison
 URL: https://kegelmorsehero.com/articles/best-kegel-apps-for-men/
-Last reviewed: 2026-12-07
+Last reviewed: 2026-12-20
 
 **Key takeaways (updated December 2026)**
 
@@ -1533,7 +1533,7 @@ Skip it if you want a general-purpose timer, a language other than English, or a
 
 ## Head-to-Head Pages
 
-If you are choosing between two specific apps, read [Kegel Morse Hero vs Dr. Kegel](/articles/kegel-morse-hero-vs-dr-kegel/), the [Dr. Kegel app review](/articles/dr-kegel-app-review/), the [Kegel Men app review](/articles/kegel-men-app-review/), [The Coach app review](/articles/the-coach-app-review/), the [HOLD app review](/articles/hold-app-review/) or the [Kegel Trainer PFM Exercises review](/articles/kegel-trainer-pfm-exercises-app-review/).
+If you are choosing between two specific apps, read [Kegel Morse Hero vs Dr. Kegel](/articles/kegel-morse-hero-vs-dr-kegel/), the [Dr. Kegel app review](/articles/dr-kegel-app-review/), the [Kegel Men app review](/articles/kegel-men-app-review/), [The Coach app review](/articles/the-coach-app-review/), the [HOLD app review](/articles/hold-app-review/), the [Kegel Trainer PFM Exercises review](/articles/kegel-trainer-pfm-exercises-app-review/) or the [Senses app review](/articles/senses-app-review/).
 
 ## What Criteria Matter More Than the App Store Rating?
 
@@ -3430,7 +3430,7 @@ If pelvic floor strengthening is part of your plan, Kegel Morse Hero can make sq
 
 ## Free Kegel Apps for Men vs Paid: What You Actually Get
 URL: https://kegelmorsehero.com/articles/best-free-kegel-app-for-men-no-subscription/
-Last reviewed: 2026-12-07
+Last reviewed: 2026-12-20
 
 > **Quick answer (updated December 2026):** The only men’s Kegel app in this comparison with a clearly usable free mode is Kegel Trainer PFM Exercises, and it also offers an optional Pro subscription. If you want to pay once instead of subscribing, Squeeze Time for Men has a $4.99 Premium upgrade and Squeezy Men is a $4.99 app. Kegel Morse Hero, the app behind this site, is not free: it is a paid app with weekly, monthly and annual subscriptions (the annual plan has a free trial) and a one-time lifetime purchase. If you need a free or subscription-free app, it is not the answer. If a timer keeps you consistent, a free app may be all you need.
 
@@ -3477,6 +3477,8 @@ Choose it if you want:
 - Reminders and simple streak tracking.
 
 Skip it if seeing an optional subscription at all is a deal-breaker, if you specifically want a male-focused program, or if a clinician has prescribed a highly specific rehabilitation routine.
+
+For its prices, limits and what the Pro upgrade adds, read our full [Kegel Trainer PFM Exercises review](/articles/kegel-trainer-pfm-exercises-app-review/). To see all paid and free options side by side, go to [Best Kegel Apps for Men](/articles/best-kegel-apps-for-men/).
 
 ## Best One-Time Upgrade: Squeeze Time for Men
 
@@ -3686,7 +3688,7 @@ It is probably not worth it if you:
 | Subscription required | Yes, according to listing | Depends on app |
 | Best for | A broad daily program | Timing a known routine |
 
-If you mainly want to avoid recurring fees, see [Best Free Kegel Apps for Men Without a Subscription](/articles/best-free-kegel-app-for-men-no-subscription/). For the wider market, read [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/).
+If you mainly want to avoid recurring fees, see [Best Free Kegel Apps for Men Without a Subscription](/articles/best-free-kegel-app-for-men-no-subscription/). For the wider market, read [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/). Other apps we reviewed: [The Coach](/articles/the-coach-app-review/), [HOLD](/articles/hold-app-review/), [Senses](/articles/senses-app-review/) and the free [Kegel Trainer PFM Exercises](/articles/kegel-trainer-pfm-exercises-app-review/).
 
 ## Frequently Asked Questions
 
@@ -7647,7 +7649,7 @@ It is probably not worth it if you:
 | Privacy label | Lists sensitive info among data used to track you | Listing says no data collected; no account, no ads |
 | Best for | A guided, structured men's wellness program | A private, rhythm-based Kegel timer |
 
-Kegel Morse Hero is our app, so weigh that comparison with care. Both are paid apps. For another side-by-side, see [Kegel Morse Hero vs Dr. Kegel](/articles/kegel-morse-hero-vs-dr-kegel/) and the [Dr. Kegel app review](/articles/dr-kegel-app-review/). For the wider market, read [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/).
+Kegel Morse Hero is our app, so weigh that comparison with care. Both are paid apps. For another side-by-side, see [Kegel Morse Hero vs Dr. Kegel](/articles/kegel-morse-hero-vs-dr-kegel/) and the [Dr. Kegel app review](/articles/dr-kegel-app-review/). For the wider market, read [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/). If you would rather not pay at all, see the [best free Kegel app for men](/articles/best-free-kegel-app-for-men-no-subscription/).
 
 ## Frequently Asked Questions
 
@@ -7791,7 +7793,7 @@ Studies show pelvic floor training helped many men with lifelong premature ejacu
 | Privacy label | Lists usage data among data used to track you | Listing says no data collected; no account, no ads |
 | Best for | A single-goal, short, lasting-longer routine | A private, rhythm-based Kegel timer |
 
-Kegel Morse Hero is our app, so weigh that comparison with care. Both are paid apps. For a longer comparison with another app, see [Kegel Morse Hero vs Dr. Kegel](/articles/kegel-morse-hero-vs-dr-kegel/), and for the wider market read [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/).
+Kegel Morse Hero is our app, so weigh that comparison with care. Both are paid apps. For a longer comparison with another app, see [Kegel Morse Hero vs Dr. Kegel](/articles/kegel-morse-hero-vs-dr-kegel/), and for the wider market read [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/). Before paying, compare it with our [Dr. Kegel app review](/articles/dr-kegel-app-review/) and the [best free Kegel app for men](/articles/best-free-kegel-app-for-men-no-subscription/).
 
 ## Frequently Asked Questions
 
@@ -8090,7 +8092,7 @@ It is probably not worth it if you:
 | Privacy label | Identifiers and usage data among data used to track you | Listing says no data collected; no account, no ads |
 | Best for | Guided intimacy and mindfulness content | A private, rhythm-based Kegel timer |
 
-Kegel Morse Hero is our app, so weigh that comparison with care. Both are paid apps. For comparisons with men-focused programs, see [Kegel Morse Hero vs Dr. Kegel](/articles/kegel-morse-hero-vs-dr-kegel/), the [Dr. Kegel app review](/articles/dr-kegel-app-review/) and [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/).
+Kegel Morse Hero is our app, so weigh that comparison with care. Both are paid apps. For comparisons with men-focused programs, see [Kegel Morse Hero vs Dr. Kegel](/articles/kegel-morse-hero-vs-dr-kegel/), the [Dr. Kegel app review](/articles/dr-kegel-app-review/) and [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/). If you would rather not pay at all, see the [best free Kegel app for men](/articles/best-free-kegel-app-for-men-no-subscription/).
 
 ## Frequently Asked Questions
 

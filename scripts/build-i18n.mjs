@@ -5,7 +5,7 @@ import { writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readFileSync } from 'node:fs';
-import { site, LANGS, ARTICLE_SLUGS, EN_ARTICLE, EN_ARTICLES, MD_TRANSLATIONS, HAND_BUILT_ARTICLE, homeGuideLinks, ORG_ID, PERSON_ID, ORG_NODE, PERSON_NODE, STUDIO_NAME, AUTHOR_NAME, alternatesFor, hreflangTags, langRow, LANG_MENU } from './i18n/routes.mjs';
+import { site, LANGS, ARTICLE_SLUGS, EN_ARTICLE, EN_ARTICLES, MD_TRANSLATIONS, LOCAL_ARTICLES, HAND_BUILT_ARTICLE, homeGuideLinks, ORG_ID, PERSON_ID, ORG_NODE, PERSON_NODE, STUDIO_NAME, AUTHOR_NAME, alternatesFor, hreflangTags, langRow, LANG_MENU } from './i18n/routes.mjs';
 import { articleCtaMarkup, createRenderer, parseFrontMatter } from './lib/markdown.mjs';
 import { seoTitle, seoDesc, breadcrumbLd, crumbName } from './lib/seo.mjs';
 import { gitDates } from './lib/gitdates.mjs';
@@ -188,7 +188,9 @@ ${P.sections.map(([h, p]) => `<section><h2>${esc(h)}</h2><p>${esc(p)}</p></secti
   const AR = L.article;
   const cards = [];
   let mdCount = 0;
-  for (const en of EN_ARTICLES) {
+  // English-sourced translations first, then this language's local-only articles (no English page, no hreflang).
+  const localItems = (LOCAL_ARTICLES[code] || []).map((a) => ({ ...a, local: true, translation: { slug: a.slug, file: a.file } }));
+  for (const en of [...EN_ARTICLES, ...localItems]) {
     // No cover yet (new EN article): use the site-wide image instead of a broken /assets/articles/undefined.
     const cover = en.cover_image ? `/assets/articles/${en.cover_image}` : '/assets/og-image.png';
     const categoryLabel = extra.categories[en.category_slug] || extra.categories.technique;
@@ -196,7 +198,7 @@ ${P.sections.map(([h, p]) => `<section><h2>${esc(h)}</h2><p>${esc(p)}</p></secti
       cards.push({ href: `${base}/articles/${ARTICLE_SLUGS[code]}/`, cover, category: AR.category, title: AR.h1, description: AR.description, reviewed: `${AR.reviewed} ${AR.reviewedDate}` });
       continue;
     }
-    const translation = MD_TRANSLATIONS[en.slug]?.[code];
+    const translation = en.local ? en.translation : MD_TRANSLATIONS[en.slug]?.[code];
     if (!translation) continue;
     const parsed = parseFrontMatter(readFileSync(translation.file, 'utf8'));
     const h1 = parsed.body.match(/^#\s+(.+)$/m)?.[1] || parsed.data.meta_title;
@@ -208,23 +210,24 @@ ${P.sections.map(([h, p]) => `<section><h2>${esc(h)}</h2><p>${esc(p)}</p></secti
     const slug = translation.slug;
     const pagePath = `${base}/articles/${slug}/`;
     const url = `${site}${pagePath}`;
-    const enPath = `/articles/${en.slug}/`;
+    const enPath = en.local ? null : `/articles/${en.slug}/`; // null: no hreflang alternates
+    const navPath = enPath || '/articles/'; // header/footer English + language links fall back to the article hubs
     const reviewedText = `${AR.reviewed} ${fmtDate(en.last_reviewed)}`;
     const dates = gitDates(translation.file); // real first/last change of this translation
-    const published = dates.first || '2026-10-18', modifiedDate = dates.last || published;
+    const published = dates.first || (en.local ? en.last_reviewed : '2026-10-18'), modifiedDate = dates.last || published;
     const coverUrl = `${site}${cover}`;
     const toc = rendered.headings.slice(0, 9).map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join('');
     const articleLd = ld({ '@context': 'https://schema.org', '@graph': [
       { '@type': 'Article', headline: h1, description: parsed.data.meta_description, mainEntityOfPage: url, url, datePublished: published, dateModified: modifiedDate, author: { '@id': PERSON_ID }, publisher: { '@id': ORG_ID }, image: coverUrl, articleSection: categoryLabel, inLanguage: code }, ORG_NODE, PERSON_NODE,
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Kegel Morse Hero', item: `${site}${base}/` }, { '@type': 'ListItem', position: 2, name: u.nav.articles, item: `${site}${base}/articles/` }, { '@type': 'ListItem', position: 3, name: h1, item: url }] }
     ] });
-    await write(`${code}/articles/${slug}`, `${head({ title: parsed.data.meta_title, description: parsed.data.meta_description, path: pagePath, enPath, type: 'article', image: coverUrl, modified: modifiedDate, jsonLd: articleLd })}<body>${header('articles', enPath)}
+    await write(`${code}/articles/${slug}`, `${head({ title: parsed.data.meta_title, description: parsed.data.meta_description, path: pagePath, enPath, type: 'article', image: coverUrl, modified: modifiedDate, jsonLd: articleLd })}<body>${header('articles', navPath)}
 <main id="main"><nav class="breadcrumbs" aria-label="${esc(u.crumbAria)}"><ol><li><a href="${base}/">Kegel Morse Hero</a></li><li><a href="${base}/articles/">${esc(u.nav.articles)}</a></li><li aria-current="page">${esc(h1)}</li></ol></nav>
 <header class="article-hero"><div class="article-hero-inner"><p class="eyebrow">${esc(categoryLabel)}</p><h1>${esc(h1)}</h1><div class="article-meta"><span>${esc(AR.reviewed)} <time datetime="${en.last_reviewed}">${esc(fmtDate(en.last_reviewed))}</time></span><span>${esc(AR.by)} <a href="${base}/about/" rel="author">${AUTHOR_NAME}</a></span><span>${esc(AR.evidence)}</span></div></div><img class="article-cover" src="${cover}" width="400" height="220" alt="" loading="eager"></header>
 <div class="article-layout"><article class="article-body">${rendered.html}</article><aside class="toc" aria-label="${esc(u.tocTitle)}"><p>${esc(u.tocTitle)}</p><ol>${toc}</ol></aside></div>
 ${articleCta}
 
-<div class="disclaimer-shell"><p class="medical-disclaimer"><strong>${esc(AR.disclaimerLabel)}</strong> ${esc(AR.disclaimerText)} <a href="${base}/medical-disclaimer/">${esc(AR.disclaimerLink)}</a></p></div></main>${footer(enPath)}</body></html>`);
+<div class="disclaimer-shell"><p class="medical-disclaimer"><strong>${esc(AR.disclaimerLabel)}</strong> ${esc(AR.disclaimerText)} <a href="${base}/medical-disclaimer/">${esc(AR.disclaimerLink)}</a></p></div></main>${footer(navPath)}</body></html>`);
     cards.push({ href: pagePath, cover, category: categoryLabel, title: h1, description: parsed.data.meta_description, reviewed: reviewedText });
     mdCount += 1;
   }

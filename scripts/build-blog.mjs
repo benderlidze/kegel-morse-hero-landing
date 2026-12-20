@@ -410,7 +410,7 @@ const homeHtml = `${documentHead({
 <img class="shot" src="/assets/screenshot-detail.webp" alt="Kegel Morse Hero detailed training view with ring animation" width="884" height="1920" loading="lazy" decoding="async"></div>
 </section>
 <section class="cta-banner"><div class="cta-banner-inner"><h2>Download Kegel Morse Hero — on iPhone and Android</h2><p>Start your first session in seconds. Subscription app; the annual plan includes a free trial.</p><div class="cta-row">${storeButtons('on-cyan')}</div></div></section>
-</main>${footer()}</body></html>`;
+</main>${footer().replace('</nav>', `</nav>\n  <p class="listed-on" style="margin:.8rem 0 0"><a href="https://twelve.tools" target="_blank"><img src="https://twelve.tools/badge0-white.svg" alt="Featured on Twelve Tools" width="200" height="54" loading="lazy"></a></p>\n  <p class="listed-on" style="margin:.6rem 0 0"><a href="https://fazier.com/launches/kegelmorsehero.com" target="_blank"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=light" width="250" alt="Fazier badge" /></a></p>`)}</body></html>`;
 await writeFile(path.join(root, 'index.html'), tagAppStoreLinks(homeHtml, ctForPath('/')), 'utf8');
 
 // --- Features page ---

@@ -173,6 +173,9 @@ ${jsonLd}${breadcrumbLd([[C.home, `${site}${homeHref}`], [T.navWorkouts, `${site
   // Optional "exercise + Kegel" block near the top of an exercise page (guide.combo: { h2, intro, steps[], note, cta }).
   const comboHtml = (c) => (c ? `<section class="wk-how wk-combo"><h2>${esc(c.h2)}</h2><p>${esc(c.intro)}</p><ol class="wk-cues">${c.steps.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>${c.note ? `<p class="wk-tip">${esc(c.note)}</p>` : ''}<p>${esc(c.cta)}</p>${C.store}</section>` : '');
 
+  // Optional progression plan on an exercise page (guide.plan: { h2, intro, weeks[] }).
+  const planHtml = (pl) => (pl ? `<section class="wk-how wk-plan"><h2>${esc(pl.h2)}</h2><p>${esc(pl.intro)}</p><ol class="wk-cues">${pl.weeks.map((x) => `<li>${esc(x)}</li>`).join('')}</ol></section>` : '');
+
   function programPage(p0) {
     const p = prog(p0), ch = p0.character, path_ = programPath(lang, p0.slug), enPath = programPath('en', p0.slug);
     const items = p0.items.map((id) => [id, ex(id)]);
@@ -242,7 +245,7 @@ ${crumbs(e.name)}
 <header class="wk-hero"><p class="eyebrow">${esc(fill(T.exerciseEyebrow, { reps: e.reps }))}</p><h1>${esc(g?.h1 || fill(T.exerciseH1, { name: e.name }))}</h1><p class="lede">${esc(e.short)}.</p></header>
 <figure class="wk-figure big">${img(id, e, 'anatomy', false)}${e.single ? '' : `<figcaption><span>${esc(T.start)}</span><span>${esc(T.finish)}</span></figcaption>`}</figure>
 ${works(e)}
-${g?.intro ? `<p class="wk-guide-intro">${esc(g.intro)}</p>` : ''}${comboHtml(g?.combo)}
+${g?.intro ? `<p class="wk-guide-intro">${esc(g.intro)}</p>` : ''}${comboHtml(g?.combo)}${planHtml(g?.plan)}
 <section class="wk-how"><h2>${esc(T.howToDo)}</h2><ol class="wk-cues">${e.cues.map((c) => `<li>${esc(c)}</li>`).join('')}</ol><p class="wk-slide-reps">${esc(e.reps)}</p>
 ${g?.mistakes?.length ? '' : mistake(e)}
 ${tip(e)}</section>

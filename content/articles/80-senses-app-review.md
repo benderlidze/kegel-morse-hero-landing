@@ -138,7 +138,7 @@ It is probably not worth it if you:
 | Privacy label | Identifiers and usage data among data used to track you | Listing says no data collected; no account, no ads |
 | Best for | Guided intimacy and mindfulness content | A private, rhythm-based Kegel timer |
 
-Kegel Morse Hero is our app, so weigh that comparison with care. Both are paid apps. For comparisons with men-focused programs, see [Kegel Morse Hero vs Dr. Kegel](/articles/kegel-morse-hero-vs-dr-kegel/), the [Dr. Kegel app review](/articles/dr-kegel-app-review/) and [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/).
+Kegel Morse Hero is our app, so weigh that comparison with care. Both are paid apps. For comparisons with men-focused programs, see [Kegel Morse Hero vs Dr. Kegel](/articles/kegel-morse-hero-vs-dr-kegel/), the [Dr. Kegel app review](/articles/dr-kegel-app-review/) and [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/). If you would rather not pay at all, see the [best free Kegel app for men](/articles/best-free-kegel-app-for-men-no-subscription/).
 
 ## Frequently Asked Questions
 

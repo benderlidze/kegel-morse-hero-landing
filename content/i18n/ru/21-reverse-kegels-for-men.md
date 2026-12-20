@@ -59,6 +59,12 @@ slug: obratnye-uprazhneniya-kegelya-dlya-muzhchin
 
 Чтобы освежить технику, прочитайте [«Как найти мышцы тазового дна у мужчин»](/articles/how-to-find-pelvic-floor-muscles-men/). Если вас больше всего волнует погоня за повторениями, прочитайте [«Можно ли делать слишком много упражнений Кегеля?»](/articles/can-you-do-too-many-kegels/).
 
+## Читайте также
+
+- [Обратный Кегель при простатите и хронической тазовой боли](/ru/articles/obratnyy-kegel-pri-prostatite-i-tazovoy-boli/)
+- [Обратный Кегель и преждевременная эякуляция: что известно](/ru/articles/obratnyy-kegel-i-prezhdevremennaya-eyakulyatsiya/)
+- [Упражнения на расслабление тазового дна: лёжа, сидя, с дыханием](/ru/articles/obratnyy-kegel-uprazhneniya-na-rasslablenie-tazovogo-dna/)
+
 ## Где уместны занятия с подсказками
 
 Kegel Morse Hero задаёт время сжатия и отдыха. Используйте его, когда укрепление подходит вашему плану; он не может оценить напряжение мышц в покое и не заменяет лечение боли в тазу.

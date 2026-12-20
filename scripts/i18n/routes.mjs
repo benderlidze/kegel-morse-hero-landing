@@ -60,6 +60,19 @@ for (const lang of Object.keys(LANGS)) {
     (MD_TRANSLATIONS[data.en] ||= {})[lang] = { slug: data.slug, file: path.join(dir, file) };
   }
 }
+// Local-only articles (front matter `localization: "local-only"`, no `en:`): written for one language only, no English source,
+// no hreflang alternates. Built by build-i18n.mjs into /<lang>/articles/<slug>/ and listed in that language's hub and the sitemap.
+export const LOCAL_ARTICLES = {}; // lang -> [{ slug, file, ...front matter }]
+for (const lang of Object.keys(LANGS)) {
+  const dir = path.join(root, 'content', 'i18n', lang);
+  if (!existsSync(dir)) continue;
+  for (const file of readdirSync(dir).filter((f) => f.endsWith('.md')).sort()) {
+    const data = frontMatter(path.join(dir, file));
+    if (data.localization !== 'local-only' || data.en || !data.slug) continue;
+    if (!isPublished(data)) continue;
+    (LOCAL_ARTICLES[lang] ||= []).push({ ...data, file: path.join(dir, file) });
+  }
+}
 // Brand entity for JSON-LD: one Organization (#org) and one Person author (#author), referenced by @id from every article.
 export const ORG_ID = `${site}/#org`;
 export const PERSON_ID = `${site}/#author`;
@@ -152,7 +165,8 @@ export const langRow = (enPath, current) => {
   return `<p class="lang-row" style="display:flex;flex-wrap:wrap;gap:.35rem .9rem;margin:.6rem 0 0;font-size:.85rem">${items.map(([l, name, href]) => `<a href="${href}" hreflang="${l}" lang="${l}">${name}</a>`).join('')}</p>`;
 };
 
-export const localizedPaths = () => Object.keys(LANGS).flatMap((l) => Object.values(PAGES).map((f) => f(l))).filter(Boolean);
+export const localizedPaths = () => [...Object.keys(LANGS).flatMap((l) => Object.values(PAGES).map((f) => f(l))).filter(Boolean),
+  ...Object.entries(LOCAL_ARTICLES).flatMap(([l, list]) => list.map((a) => `/${l}/articles/${a.slug}/`))];
 
 // Header language dropdown. No per-page plumbing: a tiny script builds the list from the page's own hreflang <link> tags,
 // so every page links to the same page in the other languages. Without JS it degrades to a link to /languages/.
