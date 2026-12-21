@@ -164,6 +164,8 @@ ${jsonLd}${breadcrumbLd([[C.home, `${site}${homeHref}`], [T.navWorkouts, `${site
       g.feel && sec(GL.feel, `<p>${esc(g.feel)}</p>`),
       g.mistakes?.length && sec(GL.mistakes, `<ul class="wk-guide-list">${g.mistakes.map((m) => `<li><b>${esc(m.wrong)}.</b> ${esc(m.right)}</li>`).join('')}</ul>`),
       (g.easier || g.harder) && sec(GL.variations, `${g.easier ? `<p><b>${esc(GL.easier)}</b> ${esc(g.easier)}</p>` : ''}${g.harder ? `<p><b>${esc(GL.harder)}</b> ${esc(g.harder)}</p>` : ''}`),
+      // optional outbound link right after the easier/harder section (guide.link: { text, anchor, href }); the href is the same in every language
+      g.link?.href && `<p class="wk-link">${esc(g.link.text)} <a href="${esc(g.link.href)}">${esc(g.link.anchor)}</a></p>`,
       g.who && sec(GL.who, `<p>${esc(g.who)}</p>`),
       g.skip && sec(GL.skip, `<p>${esc(g.skip)}</p>`),
       g.faq?.length && sec(GL.faq, `<div class="qa-list">${g.faq.map((f) => `<div class="qa-item"><h3>${esc(f.q)}</h3><p>${esc(f.a)}</p></div>`).join('')}</div>`),

@@ -1,5 +1,5 @@
 {
-  "description": "Glute bridge guide: lift your hips to build glutes and hamstrings that support the pelvis, how it should feel, mistakes, easier and harder versions.",
+  "description": "Glute bridge at home: how to do it, how it should feel, single-leg and marching versions, and whether 50 glute bridges a day is safe and how to progress.",
   "intro": "The glute bridge strengthens the glutes and hamstrings around the back of the pelvis. It does not train the pelvic floor directly, but strong hips support the pelvis, and a gentle Kegel as you lift links the two.",
   "feel": "You should feel your buttocks and the back of your thighs working, with a line from knees to shoulders at the top. Your lower back feels neutral, not pinched. Watch for breath holding, pressing your head down or hamstring cramps. If you feel it mostly in your lower back, lift a little lower and squeeze your glutes more.",
   "mistakes": [
@@ -17,7 +17,12 @@
     }
   ],
   "easier": "Lift only halfway, or do fewer reps with a short rest between each.",
-  "harder": "Hold the top for 3 to 5 seconds, slow the lowering, or move on to the bridge march or single-leg bridge.",
+  "harder": "Hold the top for 3 to 5 seconds and slow the lowering. Then try a marching glute bridge: hold the top and lift one foot a few inches, then the other, without letting your hips drop. Next comes the single-leg glute bridge at home: one foot on the floor, the other knee pulled toward your chest. When 15 slow reps per side feel easy, add weight.",
+  "link": {
+    "text": "Ready to add load? The weighted version, with technique and how heavy to go:",
+    "anchor": "barbell glute bridge (weighted version)",
+    "href": "https://www.weight-training-exercises.com/barbell-glute-bridge.html"
+  },
   "who": "Desk workers with weak or stiff hips, beginners, and people over 40 who want hip strength for daily movement.",
   "skip": "Modify or skip after recent back, hip or abdominal surgery, with a hernia, or if back pain worsens with the lift. In later pregnancy, lying flat may be uncomfortable, so ask your doctor or physiotherapist. Stop if it hurts.",
   "faq": [
@@ -28,6 +33,28 @@
     {
       "q": "Why do I feel bridges in my lower back?",
       "a": "Usually the back arches at the top or the glutes are not doing enough. Keep your ribs down, lift a little lower and squeeze your buttocks."
+    },
+    {
+      "q": "Is it OK to do 50 glute bridges a day?",
+      "a": "For most healthy adults, yes. Bodyweight bridges are low load. Split them into sets, keep good form, and take a day off if your hips or back feel sore. To keep progressing, make the reps harder rather than doing more of them."
+    },
+    {
+      "q": "How do I do glute bridges at home?",
+      "a": "Lie on a mat with your knees bent and feet flat, hip-width apart. Press through your heels, lift your hips until your knees, hips and shoulders line up, squeeze your glutes, then lower slowly. No equipment needed."
+    },
+    {
+      "q": "Are single-leg glute bridges better?",
+      "a": "They're harder: one leg lifts the same body weight, so each side works about twice as hard. Use them once 20 slow two-leg bridges feel easy. They also show if one side is weaker."
     }
-  ]
+  ],
+  "plan": {
+    "h2": "50 glute bridges a day: a safe 30-day challenge",
+    "intro": "Fifty bodyweight glute bridges a day is safe for most healthy adults: the load is low and the hips recover quickly. Split the reps into sets, lower slowly and stop if your back or hips hurt. Doing the same 50 easy reps for months stops building strength, so make each week a little harder.",
+    "weeks": [
+      "Days 1–7: 5 sets of 10, with a 1-second squeeze at the top. Rest 30–60 seconds between sets.",
+      "Days 8–14: 2 sets of 25, with a 3-second hold at the top of every fifth rep.",
+      "Days 15–21: 30 regular bridges plus 10 marching bridges (5 per leg), all with slow lowering.",
+      "Days 22–30: 30 regular bridges plus 10 single-leg bridges per side. Take one easy day a week if your hips feel tired. After day 30, keep 3 sessions a week and add a band or a weight instead of more reps."
+    ]
+  }
 }
