@@ -12,7 +12,7 @@ secondary_keywords:
   - "kegels for weightlifters"
   - "squat pelvic floor men"
   - "bracing and pelvic floor"
-publish_date: "2027-01-05"
+publish_date: "2027-02-16"
 author: "Sergei Prostokishyn"
 last_reviewed: "2026-12-01"
 content_status: "editorially ready; medical review recommended"

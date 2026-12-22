@@ -128,6 +128,7 @@ function markdown(body) {
       output.push(`<h${level} id="${id}">${inline(text)}</h${level}>`);
       continue;
     }
+    if (line === '>') { flush(); continue; } // blank line inside a quote
     if (line.startsWith('> ')) {
       flush();
       output.push(`<blockquote><p>${inline(line.slice(2))}</p></blockquote>`);

@@ -2,7 +2,7 @@
 
 > Kegel Morse Hero is a Kegel / pelvic floor trainer app for iPhone and Android, made for men (also used by women). You squeeze and relax to Morse code rhythms while a ring animation and haptic cues keep time. No account, no ads, no tracking, works offline. Published by KMH Apps (Sergei Prostokishyn).
 
-Last updated: 2026-12-20
+Last updated: 2026-12-22
 
 ## Key facts
 - Platforms: iPhone (iOS 17.2+) and Android
@@ -1315,7 +1315,7 @@ Kegel Morse Hero provides timed holds, rests, and quick contractions through dis
 
 ## Best Kegel Apps for Men in 2027: An Honest Comparison
 URL: https://kegelmorsehero.com/articles/best-kegel-apps-for-men/
-Last reviewed: 2026-12-20
+Last reviewed: 2026-12-22
 
 **Key takeaways (updated December 2026)**
 
@@ -3575,11 +3575,11 @@ Use the timing and program given by your surgical or physiotherapy team. Squeezy
 
 ## Dr. Kegel App Review: Is It Legit and Worth the Cost?
 URL: https://kegelmorsehero.com/articles/dr-kegel-app-review/
-Last reviewed: 2026-12-18
+Last reviewed: 2026-12-22
 
 > **Quick answer (updated December 2026):** Dr. Kegel is a real, established app, but it is a subscription product: the US App Store listing says all features require an active subscription.
-> **Price:** the US listing shows $4.99 weekly, $9.99 for a week with a 7-day trial, $12.99 or $19.99 monthly, $29.99 for 3 months, and yearly offers from $29.99 to $59.99. Prices as listed on the App Store on December 7, 2026; your purchase sheet is the final price.
-> **Is it legit?** Yes, in the sense that it is a working, widely used app: about 48,000 US ratings at 4.8 stars. Ratings are not medical proof, and its “84% reported improvements” line is a company survey, not an independent trial.
+> **Price:** the US listing shows $4.99 weekly, $9.99 for a week with a 7-day trial, $12.99 or $19.99 monthly, $29.99 for 3 months, and yearly offers from $29.99 to $59.99. Prices as listed on the App Store on December 22, 2026; your purchase sheet is the final price.
+> **Is it legit?** Yes, in the sense that it is a working, widely used app: about 49,000 US ratings at 4.8 stars. Ratings are not medical proof, and its “84% reported improvements” line is a company survey, not an independent trial.
 > **Who it suits:** people who want a guided, progressive men’s wellness program with extra content and are fine with recurring billing. **Who should skip it:** anyone who only needs a Kegel timer or wants a one-time purchase.
 > **Alternative:** [Kegel Morse Hero](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873) (our app) is a smaller, focused trainer that times squeeze and relax to Morse-code rhythms with haptics, with no account or ads. It is also a paid subscription app (weekly, monthly, annual with a trial, lifetime), so see the [side-by-side comparison](/articles/kegel-morse-hero-vs-dr-kegel/) before choosing.
 
@@ -3587,7 +3587,7 @@ Last reviewed: 2026-12-18
 >
 > **Our rating: 3.5 / 5.** An editorial score for value and fit, based on the official listing, prices and features (we did not test the paid program; see the competitor disclosure).
 
-> **Competitor disclosure:** This review is published by the developer of Kegel Morse Hero, a competing app. To keep the comparison checkable, factual claims and prices below come from Dr. Kegel’s official US App Store listing, checked on October 28 and re-checked on December 7, 2026. We did not install the paid program for this review.
+> **Competitor disclosure:** This review is published by the developer of Kegel Morse Hero, a competing app. To keep the comparison checkable, factual claims and prices below come from Dr. Kegel’s official US App Store listing, checked on October 28 and re-checked on December 22, 2026. We did not install the paid program for this review.
 
 Dr. Kegel is more than a contraction timer. It combines a progressive pelvic floor plan with groin exercises, progress tracking, mental wellness material, daily lifestyle challenges, and a short-form education library.
 
@@ -3612,13 +3612,15 @@ If you already have a routine from a pelvic floor physiotherapist, however, auto
 
 The US App Store listing shows multiple in-app purchase offers, including:
 
-| Offer shown | Listed price |
-|---|---:|
-| Weekly | $4.99 |
-| 1 month | $12.99 or $19.99, depending on offer |
-| 3 months | $29.99 |
-| 1 year | Several offers from $29.99 to $59.99 |
-| 1 week with a 7-day trial | $9.99 |
+| Offer shown | Listed price | If you keep it for a year |
+|---|---:|---:|
+| Weekly | $4.99 | about $259 |
+| 1 month | $12.99 or $19.99, depending on offer | about $156 or $240 |
+| 3 months | $29.99 | about $120 |
+| 1 year | $29.99, $56.99 or $59.99, depending on offer | $29.99 to $59.99 |
+| 1 week with a 7-day trial | $9.99 | about $519 if it renews weekly at that price |
+
+The last column is our own arithmetic from the listed prices, not a figure from the developer.
 
 The exact offer shown in your app may differ by country, promotion, or account. Read the Apple purchase sheet before confirming because it states the billing period, trial, price, and renewal terms that apply to you.
 
@@ -3636,7 +3638,7 @@ People who value progress graphs, challenges, education, and general wellness co
 
 ### It has a large public track record
 
-The US App Store currently shows about 48,000 ratings and an average of 4.8 stars. A rating cannot prove medical effectiveness, but it does show that the product has been used and reviewed at scale.
+The US App Store currently shows about 49,000 ratings and an average of 4.8 stars. A rating cannot prove medical effectiveness, but it does show that the product has been used and reviewed at scale.
 
 ## What to Consider Before Subscribing
 
@@ -3644,7 +3646,7 @@ The US App Store currently shows about 48,000 ratings and an average of 4.8 star
 
 Several weekly, monthly, and annual products appear in the listing. Compare the actual annual cost instead of choosing based on the smallest number shown on a paywall.
 
-At $4.99 per week, for example, a full year would cost far more than the listed annual plans.
+At $4.99 per week, for example, a full year comes to about $259, more than four times the most expensive annual plan in the listing.
 
 ### The app makes strong outcome claims
 
@@ -3691,6 +3693,14 @@ It is probably not worth it if you:
 If you mainly want to avoid recurring fees, see [Best Free Kegel Apps for Men Without a Subscription](/articles/best-free-kegel-app-for-men-no-subscription/). For the wider market, read [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/). Other apps we reviewed: [The Coach](/articles/the-coach-app-review/), [HOLD](/articles/hold-app-review/), [Senses](/articles/senses-app-review/) and the free [Kegel Trainer PFM Exercises](/articles/kegel-trainer-pfm-exercises-app-review/).
 
 ## Frequently Asked Questions
+
+### Is Dr. Kegel legit or a scam?
+
+It is a real app from an established developer (ApperCut), with about 49,000 US ratings at 4.8 stars. The usual risk with any app like this is not fraud but paying for a plan you did not mean to choose, so check the billing period and renewal price on the Apple purchase sheet.
+
+### How much does Dr. Kegel cost per year?
+
+The US listing shows yearly offers of $29.99, $56.99 and $59.99. Paying $4.99 weekly for a full year would come to about $259. Which offer you see can depend on your country and promotion.
 
 ### Is Dr. Kegel free?
 

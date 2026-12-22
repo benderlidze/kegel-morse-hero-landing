@@ -12,7 +12,7 @@ secondary_keywords:
   - "kegels for stronger orgasm"
   - "pelvic floor orgasm men"
   - "more intense orgasm"
-publish_date: "2027-01-02"
+publish_date: "2027-02-09"
 author: "Sergei Prostokishyn"
 last_reviewed: "2026-12-01"
 content_status: "editorially ready; medical review recommended"

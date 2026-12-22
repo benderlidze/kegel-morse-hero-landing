@@ -12,7 +12,7 @@ secondary_keywords:
   - "dry january benefits men"
   - "dry january erectile function"
   - "dry january sex"
-publish_date: "2026-12-29"
+publish_date: "2026-12-30"
 author: "Sergei Prostokishyn"
 last_reviewed: "2026-12-01"
 content_status: "editorially ready; medical review recommended"

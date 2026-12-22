@@ -12,7 +12,7 @@ secondary_keywords:
   - "ED at 25"
   - "erectile dysfunction young men causes"
   - "why can't I get hard at 30"
-publish_date: "2027-01-15"
+publish_date: "2027-02-23"
 author: "Sergei Prostokishyn"
 last_reviewed: "2026-12-01"
 content_status: "editorially ready; medical review recommended"

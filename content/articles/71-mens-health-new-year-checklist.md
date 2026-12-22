@@ -12,7 +12,7 @@ secondary_keywords:
   - "men's health check up"
   - "health screenings for men by age"
   - "new year health goals men"
-publish_date: "2026-12-30"
+publish_date: "2027-01-05"
 author: "Sergei Prostokishyn"
 last_reviewed: "2026-12-01"
 content_status: "editorially ready; medical review recommended"
