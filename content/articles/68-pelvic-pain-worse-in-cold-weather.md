@@ -12,7 +12,7 @@ secondary_keywords:
   - "chronic prostatitis winter"
   - "pelvic floor pain cold"
   - "CPPS flare up"
-publish_date: "2027-01-26"
+publish_date: "2027-01-18"
 author: "Sergei Prostokishyn"
 last_reviewed: "2026-12-01"
 content_status: "editorially ready; medical review recommended"

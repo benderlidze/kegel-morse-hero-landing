@@ -12,7 +12,7 @@ secondary_keywords:
   - "4 week plan to last longer"
   - "last longer by valentine's day"
   - "premature ejaculation exercises plan"
-publish_date: "2027-01-12"
+publish_date: "2027-01-04"
 author: "Sergei Prostokishyn"
 last_reviewed: "2026-12-01"
 content_status: "editorially ready; medical review recommended"

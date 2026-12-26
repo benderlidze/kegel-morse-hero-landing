@@ -12,7 +12,7 @@ secondary_keywords:
   - "weight gain and erectile dysfunction"
   - "holiday weight gain men"
   - "lose belly fat improve erection"
-publish_date: "2027-01-19"
+publish_date: "2027-01-08"
 author: "Sergei Prostokishyn"
 last_reviewed: "2026-12-01"
 content_status: "editorially ready; medical review recommended"

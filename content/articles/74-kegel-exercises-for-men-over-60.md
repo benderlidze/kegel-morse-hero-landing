@@ -12,7 +12,7 @@ secondary_keywords:
   - "pelvic floor exercises older men"
   - "kegels for seniors men"
   - "bladder control older men"
-publish_date: "2027-02-02"
+publish_date: "2027-01-06"
 author: "Sergei Prostokishyn"
 last_reviewed: "2026-12-01"
 content_status: "editorially ready; medical review recommended"
