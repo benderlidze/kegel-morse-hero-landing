@@ -9,6 +9,7 @@ import { gitDates } from './lib/gitdates.mjs';
 import { TODAY, isPublished, unlinkUnpublished } from './lib/publish.mjs';
 import { existsSync } from 'node:fs';
 import { tagAppStoreLinks, withCampaign, ctForPath } from './lib/appstore.mjs';
+import { dlBar } from './lib/dlbar.mjs';
 const SMART_BANNER = '<meta name="apple-itunes-app" content="app-id=6761460873">';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -28,7 +29,7 @@ const storeLinks = (ct) => ({
   play: `<a class="store-btn" href="${playStore}" target="_blank" rel="noopener">${playGlyph}<span class="store-label"><span class="store-eyebrow">Get it on</span><span class="store-name">Google Play</span></span></a>`
 });
 const introDownload = (slug) => { const l = storeLinks(`${slug}-intro`); return `<div class="dl-inline" role="complementary" aria-label="Download Kegel Morse Hero"><p class="dl-inline-text"><strong>Kegel Morse Hero</strong> turns Kegels into Morse-code rhythms with haptic cues. Private, offline, no account or ads. Subscription app for iPhone and Android.</p><span class="store-btns">${l.apple}${l.play}</span></div>`; };
-const stickyDownload = (slug) => `<div class="dl-bar" role="complementary" aria-label="Download Kegel Morse Hero"><a class="dl-bar-btn dl-bar-apple" href="${withCampaign(appStore, `${slug}-bar`)}" target="_blank" rel="noopener">${appleGlyph}<span>App Store</span></a><a class="dl-bar-btn dl-bar-play" href="${playStore}" target="_blank" rel="noopener">${playGlyph}<span>Google Play</span></a></div>`;
+const stickyDownload = (slug) => dlBar({ lang: 'en', appStore, playStore, ct: `${slug}-bar` });
 const withIntroDownload = (html, slug) => {
   const firstH2 = html.indexOf('<h2');
   if (firstH2 < 0 || html.slice(0, firstH2).includes('class="article-cta"')) return html; // no section break, or a CTA already sits in the intro

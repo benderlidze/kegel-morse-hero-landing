@@ -11,6 +11,7 @@ import { seoTitle, seoDesc, breadcrumbLd, crumbName } from './lib/seo.mjs';
 import { gitDates } from './lib/gitdates.mjs';
 import { homeGraph } from './lib/schema.mjs';
 import { tagAppStoreLinks, ctForPath } from './lib/appstore.mjs';
+import { dlBar } from './lib/dlbar.mjs';
 const SMART_BANNER = '<meta name="apple-itunes-app" content="app-id=6761460873">';
 import uiExtra from './i18n/ui-extra.mjs';
 import { loadTr as loadWorkoutsTr, PUBLISH as WORKOUTS_PUBLISHED, hubPath as workoutsHub } from './lib/workouts-data.mjs';
@@ -43,6 +44,7 @@ async function buildLang(code, L) {
   const storeBtn = (href, glyph, eyebrow, name, variant) => `<a class="store-btn${variant ? ` ${variant}` : ''}" href="${href}" target="_blank" rel="noopener">${glyph}<span class="store-label"><span class="store-eyebrow">${eyebrow}</span><span class="store-name">${name}</span></span></a>`;
   const storeButtons = (variant = '') => `<span class="store-btns">${storeBtn(appStore, appleGlyph, u.storeApple, 'App Store', variant)}${storeBtn(play, playGlyph, u.storePlay, 'Google Play', variant)}</span>`;
   const store = `<div class="center-cta">${storeButtons()}</div>`;
+  const stickyBar = (pagePath) => dlBar({ lang: code, appStore, playStore: play, ct: `${ctForPath(pagePath)}-bar` });
   const articlePromo = () => articleCtaMarkup({ cta: extra.articleCta, appStore, playStore: play });
 
   const head = ({ title, description, path: pagePath, enPath, type = 'website', image, extraMeta = '', jsonLd = '', modified = '' }) => {
@@ -129,13 +131,13 @@ ${homeGuideLinks(code, L.article.h1).map((g) => `<p><a href="${g.href}">${esc(g.
   ] });
   const faqHtml = A.faqs.map(([q, a], i) => `<h3 id="faq-${i + 1}">${esc(q)}</h3>\n<p>${esc(a)}</p>`).join('\n');
   const body = A.body.replace('{{FAQ}}', faqHtml).split('{{APPSTORE}}').join(appStore).replace(/<p class="article-cta">[\s\S]*?<\/p>/g, articlePromo());
-  await write(`${code}/articles/${ARTICLE_SLUGS[code]}`, `${head({ title: A.title, description: A.description, path: articlePath, enPath: EN_ARTICLE, type: 'article', image: cover, modified: '2026-10-18', jsonLd: articleLd })}<body>${header('articles', EN_ARTICLE)}
+  await write(`${code}/articles/${ARTICLE_SLUGS[code]}`, `${head({ title: A.title, description: A.description, path: articlePath, enPath: EN_ARTICLE, type: 'article', image: cover, modified: '2026-10-18', jsonLd: articleLd })}<body class="has-dl-bar">${header('articles', EN_ARTICLE)}
 <main id="main"><nav class="breadcrumbs" aria-label="${esc(u.crumbAria)}"><ol><li><a href="${base}/">Kegel Morse Hero</a></li><li><a href="${base}/articles/">${esc(u.nav.articles)}</a></li><li aria-current="page">${esc(A.crumb)}</li></ol></nav>
 <header class="article-hero"><div class="article-hero-inner"><p class="eyebrow">${esc(A.category)}</p><h1>${esc(A.h1)}</h1><div class="article-meta"><span>${esc(A.reviewed)} <time datetime="2026-08-04">${esc(A.reviewedDate)}</time></span><span>${esc(A.by)} <a href="${base}/about/" rel="author">${AUTHOR_NAME}</a></span><span>${esc(A.evidence)}</span></div></div><img class="article-cover" src="/assets/articles/how-many-kegels-a-day-for-men.webp" width="400" height="220" alt="${esc(A.coverAlt)}" loading="eager"></header>
 <div class="article-layout"><article class="article-body"><blockquote><p><strong>${esc(A.quickLabel)}</strong> ${esc(A.quick)}</p></blockquote>
 ${body}</article><aside class="toc" aria-label="${esc(u.tocTitle)}"><p>${esc(u.tocTitle)}</p><ol>${A.toc.map(([id, label]) => `<li><a href="#${id}">${esc(label)}</a></li>`).join('')}</ol></aside></div>
 
-<div class="disclaimer-shell"><p class="medical-disclaimer"><strong>${esc(A.disclaimerLabel)}</strong> ${esc(A.disclaimerText)} <a href="${base}/medical-disclaimer/">${esc(A.disclaimerLink)}</a></p></div></main>${footer(EN_ARTICLE)}</body></html>`);
+<div class="disclaimer-shell"><p class="medical-disclaimer"><strong>${esc(A.disclaimerLabel)}</strong> ${esc(A.disclaimerText)} <a href="${base}/medical-disclaimer/">${esc(A.disclaimerLink)}</a></p></div></main>${footer(EN_ARTICLE)}${stickyBar(articlePath)}</body></html>`);
 
   // --- Features ---
   const F = L.features;
@@ -221,13 +223,13 @@ ${P.sections.map(([h, p]) => `<section><h2>${esc(h)}</h2><p>${esc(p)}</p></secti
       { '@type': 'Article', headline: h1, description: parsed.data.meta_description, mainEntityOfPage: url, url, datePublished: published, dateModified: modifiedDate, author: { '@id': PERSON_ID }, publisher: { '@id': ORG_ID }, image: coverUrl, articleSection: categoryLabel, inLanguage: code }, ORG_NODE, PERSON_NODE,
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Kegel Morse Hero', item: `${site}${base}/` }, { '@type': 'ListItem', position: 2, name: u.nav.articles, item: `${site}${base}/articles/` }, { '@type': 'ListItem', position: 3, name: h1, item: url }] }
     ] });
-    await write(`${code}/articles/${slug}`, `${head({ title: parsed.data.meta_title, description: parsed.data.meta_description, path: pagePath, enPath, type: 'article', image: coverUrl, modified: modifiedDate, jsonLd: articleLd })}<body>${header('articles', navPath)}
+    await write(`${code}/articles/${slug}`, `${head({ title: parsed.data.meta_title, description: parsed.data.meta_description, path: pagePath, enPath, type: 'article', image: coverUrl, modified: modifiedDate, jsonLd: articleLd })}<body class="has-dl-bar">${header('articles', navPath)}
 <main id="main"><nav class="breadcrumbs" aria-label="${esc(u.crumbAria)}"><ol><li><a href="${base}/">Kegel Morse Hero</a></li><li><a href="${base}/articles/">${esc(u.nav.articles)}</a></li><li aria-current="page">${esc(h1)}</li></ol></nav>
 <header class="article-hero"><div class="article-hero-inner"><p class="eyebrow">${esc(categoryLabel)}</p><h1>${esc(h1)}</h1><div class="article-meta"><span>${esc(AR.reviewed)} <time datetime="${en.last_reviewed}">${esc(fmtDate(en.last_reviewed))}</time></span><span>${esc(AR.by)} <a href="${base}/about/" rel="author">${AUTHOR_NAME}</a></span><span>${esc(AR.evidence)}</span></div></div><img class="article-cover" src="${cover}" width="400" height="220" alt="" loading="eager"></header>
 <div class="article-layout"><article class="article-body">${rendered.html}</article><aside class="toc" aria-label="${esc(u.tocTitle)}"><p>${esc(u.tocTitle)}</p><ol>${toc}</ol></aside></div>
 ${articleCta}
 
-<div class="disclaimer-shell"><p class="medical-disclaimer"><strong>${esc(AR.disclaimerLabel)}</strong> ${esc(AR.disclaimerText)} <a href="${base}/medical-disclaimer/">${esc(AR.disclaimerLink)}</a></p></div></main>${footer(navPath)}</body></html>`);
+<div class="disclaimer-shell"><p class="medical-disclaimer"><strong>${esc(AR.disclaimerLabel)}</strong> ${esc(AR.disclaimerText)} <a href="${base}/medical-disclaimer/">${esc(AR.disclaimerLink)}</a></p></div></main>${footer(navPath)}${stickyBar(pagePath)}</body></html>`);
     cards.push({ href: pagePath, cover, category: categoryLabel, title: h1, description: parsed.data.meta_description, reviewed: reviewedText });
     mdCount += 1;
   }

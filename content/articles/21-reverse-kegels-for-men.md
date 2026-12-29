@@ -1,7 +1,7 @@
 ---
 title: "Reverse Kegels for Men: The Skill You Miss When You Only Squeeze"
-meta_title: "Reverse Kegels for Men: Learn to Let Go"
-meta_description: "Always squeezing? Learn what reverse Kegels mean, how gentle breathing helps pelvic floor relaxation, and when men should seek a professional assessment."
+meta_title: "Reverse Kegel for Men: How to Do It, Step by Step"
+meta_description: "How to do a reverse kegel for men in 5 gentle steps: breathe, soften, never push down. Plus when to pause and see a pelvic health specialist."
 slug: "/articles/reverse-kegels-for-men/"
 canonical: "https://kegelmorsehero.com/articles/reverse-kegels-for-men/"
 primary_keyword: "reverse kegels for men"
