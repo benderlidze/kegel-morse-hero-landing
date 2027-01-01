@@ -1,6 +1,6 @@
 ---
 en: dr-kegel-app-review
-meta_title: "Recenzja Dr. Kegel: cena i czy warto? (2026)"
+meta_title: "Recenzja Dr. Kegel: cena i czy warto? (2027)"
 meta_description: "Czy Dr. Kegel jest wiarygodna? To prawdziwa, wysoko oceniana aplikacja, ale wszystkie funkcje są płatne: od 4,99 USD/tydz. Ceny, plusy, minusy."
 slug: recenzja-aplikacji-dr-kegel
 ---

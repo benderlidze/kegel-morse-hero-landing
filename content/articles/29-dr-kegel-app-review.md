@@ -1,6 +1,6 @@
 ---
-title: "Dr. Kegel App Review: Cost & Is It Legit? (2026)"
-meta_title: "Dr. Kegel App Review 2026: Is It Worth $4.99/Week?"
+title: "Dr. Kegel App Review: Cost & Is It Legit? (2027)"
+meta_title: "Dr. Kegel App Review 2027: Is It Worth $4.99/Week?"
 meta_description: "Honest Dr. Kegel review: what you get, real subscription prices from $4.99/week, pros, cons and cheaper or free alternatives. Updated Dec 2026."
 slug: "/articles/dr-kegel-app-review/"
 canonical: "https://kegelmorsehero.com/articles/dr-kegel-app-review/"
