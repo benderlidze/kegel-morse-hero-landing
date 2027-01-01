@@ -3578,34 +3578,32 @@ Use the timing and program given by your surgical or physiotherapy team. Squeezy
 
 ## Dr. Kegel App Review: Is It Legit and Worth the Cost?
 URL: https://kegelmorsehero.com/articles/dr-kegel-app-review/
-Last reviewed: 2026-12-22
+Last reviewed: 2027-01-01
 
-> **Quick answer (updated December 2026):** Dr. Kegel is a real, established app, but it is a subscription product: the US App Store listing says all features require an active subscription.
-> **Price:** the US listing shows $4.99 weekly, $9.99 for a week with a 7-day trial, $12.99 or $19.99 monthly, $29.99 for 3 months, and yearly offers from $29.99 to $59.99. Prices as listed on the App Store on December 22, 2026; your purchase sheet is the final price.
+> **Is the Dr. Kegel app worth it?** It can be, if you want a guided plan that adjusts its difficulty, plus groin workouts, progress graphs and short lessons, and you accept a subscription. It is hard to justify if you only need a Kegel timer or want to pay once. All features require an active subscription.
+>
+> **Price (updated January 2027):** the US listing shows $4.99 weekly, $9.99 for a week with a 7-day trial, $12.99 or $19.99 monthly, $29.99 for 3 months, and yearly offers from $29.99 to $59.99. Prices as listed on the App Store on January 1, 2027; your purchase sheet is the final price.
 > **Is it legit?** Yes, in the sense that it is a working, widely used app: about 49,000 US ratings at 4.8 stars. Ratings are not medical proof, and its “84% reported improvements” line is a company survey, not an independent trial.
-> **Who it suits:** people who want a guided, progressive men’s wellness program with extra content and are fine with recurring billing. **Who should skip it:** anyone who only needs a Kegel timer or wants a one-time purchase.
-> **Alternative:** [Kegel Morse Hero](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873) (our app) is a smaller, focused trainer that times squeeze and relax to Morse-code rhythms with haptics, with no account or ads. It is also a paid subscription app (weekly, monthly, annual with a trial, lifetime), so see the [side-by-side comparison](/articles/kegel-morse-hero-vs-dr-kegel/) before choosing.
-
-> **Verdict:** Dr. Kegel may be worth it for someone who wants a polished, broad men’s wellness program and will use its extra content. It is difficult to justify if you only need a Kegel timer, want a clinician-configured routine, or dislike recurring payments. The official listing says all features require an active subscription.
+> **Alternative:** our own app, [Kegel Morse Hero](#kegel-morse-hero-as-an-alternative), described below.
 >
 > **Our rating: 3.5 / 5.** An editorial score for value and fit, based on the official listing, prices and features (we did not test the paid program; see the competitor disclosure).
 
-> **Competitor disclosure:** This review is published by the developer of Kegel Morse Hero, a competing app. To keep the comparison checkable, factual claims and prices below come from Dr. Kegel’s official US App Store listing, checked on October 28 and re-checked on December 22, 2026. We did not install the paid program for this review.
+> **Competitor disclosure:** This review is published by the developer of Kegel Morse Hero, a competing app. To keep the comparison checkable, factual claims and prices below come from Dr. Kegel’s official US App Store listing, checked on October 28, 2026 and re-checked on January 1, 2027. We did not install the paid program for this review.
 
 Dr. Kegel is more than a contraction timer. It combines a progressive pelvic floor plan with groin exercises, progress tracking, mental wellness material, daily lifestyle challenges, and a short-form education library.
 
 That breadth is both its main strength and the reason the subscription may be unnecessary for some users.
 
-## What Does Dr. Kegel Include?
+## What Does the Dr. Kegel App Teach You?
 
-The official listing describes six main areas:
+Mainly how to follow a Kegel routine, with some men's health education around it. The official listing describes six parts:
 
-1. A step-by-step Kegel training plan with automatically adjusted difficulty.
-2. Vibration-guided sessions designed to be completed discreetly.
-3. Additional groin workouts.
-4. Progress measurements and graphs.
-5. “Mind Cleaner” mental wellness exercises and daily challenges.
-6. Illustrated two-minute educational stories about men’s health, relationships, and nutrition.
+1. **Kegel training:** contract the pelvic floor muscles to the rhythm of your phone's vibration, in a step-by-step plan that adjusts its difficulty. The listing says sessions take 5 minutes a day.
+2. **Groin fitness:** extra exercises for the groin area.
+3. **Progress tracker:** take measurements and read them as graphs.
+4. **Mind Cleaner:** a psychological technique for stress and anxiety.
+5. **Daily challenges:** simple tasks about physical and mental health, social life and eating habits.
+6. **Insights library:** two-minute illustrated stories on men's health, relationships and nutrition.
 
 If you want one app to provide a daily program and a large amount of surrounding content, that package is more substantial than a basic timer.
 
@@ -3693,6 +3691,23 @@ It is probably not worth it if you:
 | Subscription required | Yes, according to listing | Depends on app |
 | Best for | A broad daily program | Timing a known routine |
 
+## Kegel Morse Hero as an Alternative
+
+> **Disclosure:** Kegel Morse Hero is our app, and it competes with Dr. Kegel.
+
+It may suit you if you want short guided sessions, rhythm training set to Morse code words, and the option to pay once. After a few questions you get a personal 90-day plan with morning, midday and evening sessions of a few minutes each, illustrated exercises and a short lesson on finding the right muscle. It is available for [iPhone](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873) (iOS 17.2 or later) and [Android](https://play.google.com/store/apps/details?id=com.serhii.KegelMorseHero).
+
+It needs a paid plan. US in-app prices as listed on January 1, 2027:
+
+- Weekly: $1.99, $3.99 or $4.99.
+- Monthly: $2.99.
+- Annual: $14.99, $29.99 or $34.99.
+- Lifetime, one payment: $29.99, $32.99 or $49.99.
+
+The offer you see can differ. Some iPhone plans include a trial, and Google Play lists a 3-day trial on the annual plan. Its privacy label lists purchases, identifiers and usage data as data used to track you, so compare both labels.
+
+Dr. Kegel is the better choice if you want groin workouts, progress graphs and a library of lessons, if a large rating base matters to you (ours has very few ratings), or if your iPhone runs an iOS version older than 17.2. For details, see [Kegel Morse Hero vs Dr. Kegel](/articles/kegel-morse-hero-vs-dr-kegel/). If you are deciding between The Coach and Dr. Kegel, compare the yearly cost, not the first price on the paywall.
+
 If you mainly want to avoid recurring fees, see [Best Free Kegel Apps for Men Without a Subscription](/articles/best-free-kegel-app-for-men-no-subscription/). For the wider market, read [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/). Other apps we reviewed: [The Coach](/articles/the-coach-app-review/), [HOLD](/articles/hold-app-review/), [Senses](/articles/senses-app-review/) and the free [Kegel Trainer PFM Exercises](/articles/kegel-trainer-pfm-exercises-app-review/).
 
 ## Frequently Asked Questions
@@ -3726,6 +3741,8 @@ No. Pelvic floor training can be part of treatment for selected men, but symptom
 ## Sources and Listings
 
 - [Dr. Kegel — US App Store](https://apps.apple.com/us/app/dr-kegel-for-mens-health/id1470065487)
+- [Kegel Morse Hero, US App Store](https://apps.apple.com/us/app/kegel-morse-hero-pelvic-floor/id6761460873)
+- [Kegel Morse Hero, Google Play](https://play.google.com/store/apps/details?id=com.serhii.KegelMorseHero)
 - [Apple Support: If you want to cancel a subscription from Apple](https://support.apple.com/en-us/118428)
 - [Dorey et al.: Randomised controlled trial of pelvic floor muscle exercises for erectile dysfunction](https://pmc.ncbi.nlm.nih.gov/articles/PMC1324914/)
 - [Pastore et al.: Pelvic floor muscle rehabilitation for lifelong premature ejaculation](https://pmc.ncbi.nlm.nih.gov/articles/PMC4003840/)
@@ -8110,7 +8127,7 @@ It is probably not worth it if you:
 | Privacy label | Lists sensitive info among data used to track you | Listing says no data collected; no account, no ads |
 | Best for | A guided, structured men's wellness program | A private, rhythm-based Kegel timer |
 
-Kegel Morse Hero is our app, so weigh that comparison with care. Both are paid apps. For another side-by-side, see [Kegel Morse Hero vs Dr. Kegel](/articles/kegel-morse-hero-vs-dr-kegel/) and the [Dr. Kegel app review](/articles/dr-kegel-app-review/). For the wider market, read [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/). If you would rather not pay at all, see the [best free Kegel app for men](/articles/best-free-kegel-app-for-men-no-subscription/).
+Kegel Morse Hero is our app, so weigh that comparison with care. Both are paid apps. If you are deciding between The Coach and Dr. Kegel, compare the yearly cost, not the first price on the paywall. For another side-by-side, see [Kegel Morse Hero vs Dr. Kegel](/articles/kegel-morse-hero-vs-dr-kegel/) and the [Dr. Kegel app review](/articles/dr-kegel-app-review/). For the wider market, read [Best Kegel Apps for Men in 2027](/articles/best-kegel-apps-for-men/). If you would rather not pay at all, see the [best free Kegel app for men](/articles/best-free-kegel-app-for-men-no-subscription/).
 
 ## Frequently Asked Questions
 

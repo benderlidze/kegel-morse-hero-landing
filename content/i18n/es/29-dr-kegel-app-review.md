@@ -3,6 +3,7 @@ en: dr-kegel-app-review
 meta_title: "Dr. Kegel opiniones 2027: precio, pros y contras"
 meta_description: "Opiniones y reseña honesta de Dr. Kegel: qué incluye, cuánto cuesta la suscripción, ventajas, pegas y alternativas gratis. Actualizada en diciembre de 2026."
 slug: resena-app-dr-kegel
+last_reviewed: "2026-12-22"
 ---
 
 # Reseña de la app Dr. Kegel: ¿merece la pena la suscripción?

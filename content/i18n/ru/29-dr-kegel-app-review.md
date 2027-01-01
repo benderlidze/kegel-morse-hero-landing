@@ -3,6 +3,7 @@ en: dr-kegel-app-review
 meta_title: "Обзор Dr. Kegel: цена и стоит ли платить? (2027)"
 meta_description: "Dr. Kegel — настоящее приложение с высоким рейтингом, но все функции платные: от $4,99 в неделю. Цены, плюсы, минусы и альтернативы."
 slug: obzor-prilozheniya-dr-kegel
+last_reviewed: "2026-12-22"
 ---
 
 # Обзор Dr. Kegel: можно ли доверять и стоит ли платить?

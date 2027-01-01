@@ -3,6 +3,7 @@ en: dr-kegel-app-review
 meta_title: "Dr.-Kegel-App im Test: Kosten & seriös? (2027)"
 meta_description: "Ist Dr. Kegel seriös? Eine echte, gut bewertete App, aber alle Funktionen kosten Abo: ab 4,99 $/Woche. Preise, Vor- und Nachteile, Alternativen."
 slug: dr-kegel-app-test
+last_reviewed: "2026-12-22"
 ---
 
 # Dr.-Kegel-App im Test: Seriös und sein Geld wert?

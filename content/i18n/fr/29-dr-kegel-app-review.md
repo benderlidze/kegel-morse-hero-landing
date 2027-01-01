@@ -3,6 +3,7 @@ en: dr-kegel-app-review
 meta_title: "Avis appli Dr. Kegel : l'abonnement en vaut-il la peine ?"
 meta_description: "Dr. Kegel : contenu, prix actuels, confidentialité, points forts et limites. Ce qu'il faut savoir avant de vous abonner en 2026."
 slug: avis-appli-dr-kegel
+last_reviewed: "2026-12-22"
 ---
 
 # Avis sur l'appli Dr. Kegel : l'abonnement vaut-il le prix ?

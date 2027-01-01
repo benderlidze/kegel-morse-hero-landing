@@ -214,7 +214,8 @@ ${P.sections.map(([h, p]) => `<section><h2>${esc(h)}</h2><p>${esc(p)}</p></secti
     const url = `${site}${pagePath}`;
     const enPath = en.local ? null : `/articles/${en.slug}/`; // null: no hreflang alternates
     const navPath = enPath || '/articles/'; // header/footer English + language links fall back to the article hubs
-    const reviewedText = `${AR.reviewed} ${fmtDate(en.last_reviewed)}`;
+    const lastReviewed = parsed.data.last_reviewed || en.last_reviewed; // a translation not re-checked with the English text keeps its own date
+    const reviewedText = `${AR.reviewed} ${fmtDate(lastReviewed)}`;
     const dates = gitDates(translation.file); // real first/last change of this translation
     const published = dates.first || (en.local ? en.last_reviewed : '2026-10-18'), modifiedDate = dates.last || published;
     const coverUrl = `${site}${cover}`;
@@ -225,7 +226,7 @@ ${P.sections.map(([h, p]) => `<section><h2>${esc(h)}</h2><p>${esc(p)}</p></secti
     ] });
     await write(`${code}/articles/${slug}`, `${head({ title: parsed.data.meta_title, description: parsed.data.meta_description, path: pagePath, enPath, type: 'article', image: coverUrl, modified: modifiedDate, jsonLd: articleLd })}<body class="has-dl-bar">${header('articles', navPath)}
 <main id="main"><nav class="breadcrumbs" aria-label="${esc(u.crumbAria)}"><ol><li><a href="${base}/">Kegel Morse Hero</a></li><li><a href="${base}/articles/">${esc(u.nav.articles)}</a></li><li aria-current="page">${esc(h1)}</li></ol></nav>
-<header class="article-hero"><div class="article-hero-inner"><p class="eyebrow">${esc(categoryLabel)}</p><h1>${esc(h1)}</h1><div class="article-meta"><span>${esc(AR.reviewed)} <time datetime="${en.last_reviewed}">${esc(fmtDate(en.last_reviewed))}</time></span><span>${esc(AR.by)} <a href="${base}/about/" rel="author">${AUTHOR_NAME}</a></span><span>${esc(AR.evidence)}</span></div></div><img class="article-cover" src="${cover}" width="400" height="220" alt="" loading="eager"></header>
+<header class="article-hero"><div class="article-hero-inner"><p class="eyebrow">${esc(categoryLabel)}</p><h1>${esc(h1)}</h1><div class="article-meta"><span>${esc(AR.reviewed)} <time datetime="${lastReviewed}">${esc(fmtDate(lastReviewed))}</time></span><span>${esc(AR.by)} <a href="${base}/about/" rel="author">${AUTHOR_NAME}</a></span><span>${esc(AR.evidence)}</span></div></div><img class="article-cover" src="${cover}" width="400" height="220" alt="" loading="eager"></header>
 <div class="article-layout"><article class="article-body">${rendered.html}</article><aside class="toc" aria-label="${esc(u.tocTitle)}"><p>${esc(u.tocTitle)}</p><ol>${toc}</ol></aside></div>
 ${articleCta}
 

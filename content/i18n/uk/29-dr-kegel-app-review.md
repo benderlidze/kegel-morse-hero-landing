@@ -3,6 +3,7 @@ en: dr-kegel-app-review
 meta_title: "Огляд Dr. Kegel 2027: ціна, переваги та недоліки"
 meta_description: "Незалежний погляд на функції Dr. Kegel, актуальні ціни підписки, етикетку конфіденційності, сильні й слабкі сторони перед тим, як платити."
 slug: ohlyad-zastosunku-dr-kegel
+last_reviewed: "2026-12-22"
 ---
 
 # Огляд Dr. Kegel: чи вартий застосунок своєї підписки?
